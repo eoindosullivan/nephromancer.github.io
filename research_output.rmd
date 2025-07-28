@@ -62,9 +62,20 @@ kable(researchers, format = "html", escape = FALSE, table.attr = "style='width:1
 ```{r, echo=FALSE}
 searchstring<-"(Kidney Health Service[Affiliation]) OR (Eoin O'Sullivan) OR (Eoin Daniel O'Sullivan) OR (0000-0002-7709-6595) OR (Monica Ng) OR (0000-0002-0431-9110) OR (Palamuthusingam D) OR (0000-0003-1505-3482) OR (Mon SY) OR (Dwarakanathan Ranganathan) OR (0000-0002-7709-6595) OR (0000-0002-0431-9110) OR (0000-0003-1505-3482) OR (0000-0003-4342-5300) OR (0000-0003-1215-1773) or (0000-0002-6294-0060) or (0000-0003-4342-5300)or (0000-0002-6294-0060) or (0000-0001-6145-1591) or (0000-0002-7870-5073) or (0000-0002-6024-7684) or (0000-0003-1215-1773) or (0000-0003-3142-9195) or (0000-0003-1656-2385) or (0000-0003-0752-4651)"
 
-search <- entrez_search(db = "pubmed",
-                              term = searchstring, retmax=5000,use_post=TRUE,web_history =T)
-multi_summs <- entrez_summary(db="pubmed", id=search$ids)
+upload <- entrez_post(db="pubmed",id=searchstring)
+# Perform the search using web history
+search <- entrez_search(
+  db = "pubmed",
+  term = searchstring,
+  retmax = 5000,
+  use_history = TRUE
+)
+
+# Get summaries for all results using web_history (no 414 error!)
+multi_summs <- entrez_summary(db = "pubmed", web_history = search$web_history)
+
+# Extract titles or other metadata
+titles <- extract_from_esummary(multi_summs, "title")
 library(ggplot2)
 search_year <- function(year, term){
     query <- paste(term, "AND (", year, "[PDAT])")

@@ -8,6 +8,9 @@ output:
         - GA_Script.html
         - language.html
 ---
+<center>
+  <img src="images/nephronexus_logo.jpg" alt="Nephronexus Logo" style="max-height:120px;">
+</center>
 
 <style>
 /* Hide navbar completely */

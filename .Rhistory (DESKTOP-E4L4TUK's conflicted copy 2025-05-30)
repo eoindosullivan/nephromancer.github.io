@@ -1,0 +1,176 @@
+install.packages("fontawesome")
+<center>![](images/wizard.png){width=25%}</center>
+install.package(bs_theme)
+install.packages(bs_theme)
+install.packages(bslib)
+2000*(180/365)*(1.5/4)
+2000*(600/365)*(1.5/4)
+2000*(365/365)*(1.5/4)
+2000*(365/365)*(2/4)
+2000*(365/365)*(2/3)
+2000*(365/365)*(2/2)
+x%%3 == 0
+for (x in 1:100) {
+if (x%%3 == 0 & x%%7 == 0) {
+print(x)
+}
+}
+for (x in 1:100) {
+if (x%%3 == 0) {
+print(x)
+}
+}
+for (x in 1:1000) {
+if (x%%3 == 0 or x%%7 == 0) {
+print(x)
+}
+}
+for (x in 1:1000) {
+if (x%%3 == 0 else if x%%7 == 0) {
+print(x)
+}
+}
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+sum(for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}  )
+sum(for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}  )
+y<-for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y<-for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+y <- for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+y <- for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+y <- for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y <- for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y <- for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+y <-
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+y <-
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+y
+result <- vector("numeric")
+result
+install.packages(magicfor)
+library(magicfor)
+magic_for(print, silent = TRUE)
+library(magicfor)
+magic_for(print, silent = TRUE)
+install.package(magicfor)
+install.packages(magicfor)
+install.packages("magicfor")
+install.packages("magicfor")
+library(magicfor)
+magic_for(print, silent = TRUE)
+install.packages("magicfor")
+library(magicfor)
+magic_for(print, silent = TRUE)
+install.packages("magicfor")
+install.packages("magicfor")
+library(magicfor)
+magic_for(print, silent = TRUE)
+install.packages("magicfor")
+install.packages("magicfor")
+library(magicfor)
+magic_for(print, silent = TRUE)
+install.packages("magicfor")
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+result
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+x
+#result
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+x
+#result
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+# DKD
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+for (x in 1:1000) {
+if (x%%3 == 0 else if x%%7 == 0) {
+print(x)
+}
+}
+for (x in 1:1000) {
+if (x%%3 == 0) {print(x)}
+else if (x%%7 == 0) {print(x)}
+}
+# FSGS
+log10(1)
+log10(2)
+log10(5)
+log10(10)
+log10(100)
+load("C:/Users/eoind/Dropbox/R projects/nephromancer.github.io/.RData")
+ge.wd()
+get.wd()
+getwd()
+pwd(0)
+pwd
+pwd()
+path
+-   **Gastrointestinal Disorders**: Chronic diarrhoea (e.g., bowel disease), malabsorption, intestinal surgery, bariatric surgery
