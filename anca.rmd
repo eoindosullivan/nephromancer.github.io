@@ -150,9 +150,6 @@ Source: <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628710/>( adapted)
     -   OR of being PR3 increases from South to North i.e with decreasing [UV radiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6365766/)
     
 
-## ANCA & anti GBM dual positive
-
-Renal Outcomes more similar to Anti GBM
 
 
 **Immune complex**
@@ -195,6 +192,54 @@ Infectious
 -   Fungal
 
 
+## AAV +
+
+
+### ANCA & anti GBM dual positive
+
+-   ~5% of all AAV cases are also GBM positive.
+-   32% of GBM are ANCA +
+-   Renal Outcomes and survival more similar to Anti GBM - bad outcomes
+-   severe AKI typically
+-   50% have Alveolar haemorrhage
+-   30% of other manifestations e.g. ear, nose ,throat, joints.
+-   72% MPO, 20% PR3.
+-   triple positive very rare - 2.9% of recent case series of dual positives.
+-   Always check both simultaneously! Dont try to be clever, just do it.
+
+[Review: Autoimmun Rev 2021](https://pubmed.ncbi.nlm.nih.gov/34242834/)
+
+### ANCA in Infective Endocaritis
+
+**ANCA positivity does not exclude infection in as cause of AKI in IE**  
+
+-   18–43% of infective endocarditis (IE) patients are ANCA-positive, most often cytoplasmic ANCA/anti-PR3.  
+-   Clinical features, renal involvement, and serology can mimic ANCA-associated vasculitis (AAV).  
+-    Maintain suspicion for underlying infection even with positive ANCA, especially if blood cultures are pending or renal function is worsening.
+
+**Interesting phenotype in case series - not typical AAV**
+
+-   79% Males, 89% consistutional, 64% new murmer(Low! - and only 79% had vegetations, but 89% had an organism)
+-   differentiation from AAV: 44% splenomegaly, 38% cutaneous
+-   38% Cryos, 68% hypocomplementaemia, 72% AKI, 82% haematurioa, 59% thrombocytopaenia.
+-   TITRES: Median increase was 4.5 times the upper reference limit with 50% of titres falling between 2.6 and 8.5 times the upper reference limit, and 40% of cases having titers below 4 times the upper reference limit
+
+**Antibiotics are the therapeutic cornerstone; use immunosuppression cautiously** 
+
+-   All patients received antibiotics; 39% also received immunosuppressants (often due to suspected vasculitis).  
+-   Many ANCA-associated symptoms resolved or stabilised with antibiotics alone.  
+-   ANCA titres became negative in 69% during follow-up; no persistent AAV developed.  
+
+
+**The Almighty Biopsy**  
+
+-   51% crescentic, 18% proliferative.
+-   immune complexes in 59%!! while showing pauci-immune glomerulonephritis in 37%.
+-   does that mean it was all infection related, or could it be superimposed?
+-   I suggest very cautious approach to immunosupression, usually best to watch-and-wait as long as possible
+
+[Review: Clinical Rheumatol. 2022](https://pubmed.ncbi.nlm.nih.gov/35732985/) 
+
 ## Treatment
 
 Don’t wait for a biopsy to start treatment if unwell and convincing clinical picture
@@ -206,7 +251,27 @@ Don’t wait for a biopsy to start treatment if unwell and convincing clinical p
 -   Sclerosis is a poor prognostic sign
 -   **Do not withhold** induction on the basis of unfavourable histology as recovery despite seemingly advanced disease is possible
 
-## Initial induction
+### Induction
+
+<br>
+<style>
+div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
+</style>
+<div class = "blue">
+        
+Increasingly at Metro North we use the [Imperial protocol](https://pubmed.ncbi.nlm.nih.gov/34560140/) of Ritux and CTX combination.
+
+-   CTX IV 10mg/kg, max 750mg. Day 0,14.
+-   CTX IV 500mg week 4,6,8,10.
+-   Ritux 1g day 7,14.
+-   Add daily PEX for 7 days if life threatening disease. Use 4.5 or 5% HAS or FFP if bleeding risk, 60mls/kg (max 4L)
+-   from week 12, start maintenance aza 2mg/kg or MMF 1g daily.
+-   wean pred to 10mg by week 20, or use avacopan.
+-   Please refer to our protocol on the intranet.
+
+</div>
+<br>
+
 
 
 
@@ -234,7 +299,13 @@ Don’t wait for a biopsy to start treatment if unwell and convincing clinical p
 **Dose**
 ![Source: KDIGO24 ](images/AAV IS regimes.jpg)
 
-## Maintanence
+
+### Avacopan
+
+Start within first month, 30mg bd for 12 months, wean pred to zero by 4-6 weeks.
+Monitor LFTs closely, derangments not uncommon. Note cyp4a interactions (NB azoles). vanishing bile duct reported. Consider staggering the initiation of other hepatotoxic meds such as valgan and cotrim to allow accurate assessment.
+
+### Maintanence
 
 **Remission:** (BVAS=0, stable or improved eGFR, may have persistent urine changes)
 
@@ -259,21 +330,21 @@ If still on HD at 3 months – consider discontinuation if no manifestations
 
 ![Source: KDIGO24 ](images/pexivas_steroid_taper.jpg)
 
+
 ## Relapse & Refractory
 
 -   Relapse risk: GPA, PR3, ENT, multiple organs, history of relapse, residual ANCA positive, rise in ANCA, IS withdrawal.
 -   [Urinary changes](https://www.kidney-international.org/article/S0085-2538(23)00168-0/abstract) - large cohort of patients with AAV, persistent proteinuria after induction therapy was associated with death/kidney failure ([HR] 3.06, 95% CI 1.09-8.59) and kidney relapse (HR 2.22, 1.16-4.24, whereas persistent haematuria was an independent predictor of kidney relapse (HR 2.16, 1.13-4.11.)
 -   Ritux best for relapse ([RAVE](https://pubmed.ncbi.nlm.nih.gov/26621483/))
--   Refractory: try the ritux/cylo option not initially used. PEX if tricky.
+-   Refractory: try the ritux/cylo option not initially used. 
+-   Obinutuzumab is the new kid on the block, looks very promising in lupus.
 
-## Tips
+## Clinical Pearls
 
 -   Tx: Remission for 6 months. ANCA persistence no barrier.
 -   Relapse rate post tx 0.02-0.03 per patient year
 -   50% have persistent haemato/proteinuria
 -   Histological activity is unlikely in the absence of haematuria
--   5% GBM +
--   32% of GBM are ANCA +
 
 
 ### Post remission rising in ANCA
