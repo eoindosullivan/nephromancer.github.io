@@ -1,0 +1,69 @@
+---
+title: "PBS"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+  
+  # PBS prescribing cheat sheet
+  
+  **Last checked: 26 August 2026**
+  
+  A quick reference for commonly prescribed renal and transplant medications.
+
+**PBS listings change. Check the current PBS if there is any doubt, particularly for initial authority prescriptions or increased quantities/repeats.**
+  
+  Dose information below is a practical reference only. Transplant immunosuppression should be adjusted according to drug levels, local protocols and clinical circumstances.
+
+---
+  
+  # Transplant & immunosupression
+  
+  | Drug | Usual dose | PBS item | Max quantity | Repeats | Authority code | PBS / practical note |
+  |---|---|---:|---:|---:|---:|---|
+  | **Tacrolimus IR 1 mg** | Dose to trough, usually BD | **9560E** | 200 caps | 5 | **5569** | S100 HSD Public. Management of rejection following organ/tissue transplantation. |
+  | **Mycophenolate mofetil 500 mg** | Usually **1 g BD** | **9502D** | 300 tabs | 5 | **5795** renal transplant | S100 HSD Public. Management of renal allograft rejection. |
+  | **Mycophenolate sodium 360 mg** | Usually **720 mg BD** | **9504F** | 240 tabs | 5 | **4084** renal transplant; **4095** lupus nephritis | S100 HSD Public. Renal transplant prophylaxis or WHO class III/IV/V lupus nephritis. |
+  | **Ciclosporin 100 mg** | Dose to trough, usually BD | **5636P** | 120 caps | 5 | **6643** transplant; **6631** nephrotic syndrome | S100 HSD Public. Multiple other indications also exist. |
+  | **Everolimus 1 mg** | Dose to trough, usually BD | **5737Y** | 240 tabs | 5 | **5795** renal transplant | S100 HSD Public. Renal allograft rejection. |
+  | **Sirolimus 1 mg** | Dose to trough, usually daily | **9549N** | 200 tabs | 5 | **5795** | S100 HSD Public. Renal allograft rejection. |
+  | **Azathioprine 50 mg** | Usually **1–2 mg/kg/day** | **2687K** | 100 tabs | 5 | Nil | General Schedule, unrestricted. |
+  | **Valganciclovir 450 mg** | Prophylaxis usually **900 mg daily**; treatment **900 mg BD** if normal renal function | **9569P** | 120 tabs | 5 | **15800 / 15814** | S100 HSD Public. CMV infection/disease. **Renally adjust.** Two PBS streamlined restrictions exist — select the applicable code. |
+  
+  ### Transplant notes
+  
+  **Tacrolimus:** the item above is the 1 mg immediate-release preparation. Other strengths/formulations have different PBS item numbers. Dose according to trough and transplant protocol.
+
+**Mycophenolate:** MMF 1 g BD is approximately equivalent to enteric mycophenolate sodium 720 mg BD. Do not interchange mg-for-mg.
+
+**Valganciclovir:** always dose according to kidney function. The 900 mg doses above are normal-renal-function reference doses only.
+
+---
+  
+  # Renal specific drugs
+  
+  | Drug | Usual dose | PBS item | Max quantity | Repeats | Authority code | PBS / practical note |
+  |---|---|---:|---:|---:|---:|---|
+  | **Finerenone 10 mg** | 10–20 mg daily according to eGFR/K | **13335W** | 28 tabs | 5 | **14097** | CKD with type 2 diabetes. |
+  | **Finerenone 20 mg** | 20 mg daily if appropriate | **13316W** | 28 tabs | 5 | **14097** | Same restriction. Monitor K and renal function. |
+  | **Patiromer 8.4 g** | Usually start **8.4 g daily**, titrate to K | **13609G** continuing | 30 sachets | 5 | **14327** | Chronic hyperkalaemia — continuing treatment. Initial PBS treatment requires a non-streamlined authority. |
+  | **Tolvaptan 45/15 mg** | 45 mg AM + 15 mg ~8 h later; uptitrate as tolerated | **11600M** continuing | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. Initial authority item **11602P**. |
+  | **Tolvaptan 60/30 mg** | 60 mg AM + 30 mg later | **11593E** | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. |
+  | **Tolvaptan 90/30 mg** | 90 mg AM + 30 mg later | **11596H** | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. Aim for highest tolerated dose. |
+  | **Cinacalcet 30 mg** | Usually start **30 mg daily**, titrate | **11887P** continuing | 56 tabs | 5 | **10067** | S100 HSD Public. Secondary hyperparathyroidism, continuing treatment. Initial 30 mg item **5621W** requires authority. |
+  | **Avacopan 10 mg** | **30 mg BD** | **14605Q** | 180 caps | 5 | Authority required | ANCA-associated vasculitis, induction treatment. Not streamlined. |
+  
+---
+  
+  # Hot TIPS
+  
+  - **Tacrolimus:** `9560E` / code `5569`
+- **MMF 500:** `9502D` / code `5795`
+- **Myfortic 360:** `9504F` / code `4084` transplant or `4095` lupus
+- **Valganciclovir:** `9569P`
+- **Finerenone:** code `14097`
+- **Patiromer continuing:** code `14327`
+- **Tolvaptan continuing:** code `8288`
+- **Cinacalcet continuing:** code `10067`
+- **Ozempic:** 1.34mg/ml 5 repeats `authortiy required - DM2 `

@@ -96,6 +96,8 @@ left:
         href: ./project2.html
   - text: "DRUGS"
     menu:
+      - text: "PBS cheat sheet"
+        href: ./PBS.html
       - text: "Anticoagulation"
         href: ./anticoagulation.html
       - text: "PJP"

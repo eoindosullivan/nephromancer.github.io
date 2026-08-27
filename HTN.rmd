@@ -32,9 +32,13 @@ The timing of meds probably [doesnt matter](https://www.thelancet.com/journals/l
 
 **Betablockers**
 
+-  excellent NephJC explores a target trial emulation  [here ](https://www.nephjc.com/news/targetrial-betablokers?ss_source=sscampaigns&ss_campaign_id=6a8df6bcb5b8f00cb8d53375&ss_email_id=6a8e09613c07a9691547578e&ss_campaign_name=MERCURI-2%3A+Did+SGLT2i+Actually+Fix+AKI%2C+or+Just+the+Urine+Output%3F&ss_campaign_sent_date=2026-08-25T21%3A30%3A22Z) - concludes non dialysisable options are best: PBS options include [Carvedilol 6.25mg - restriction mild/mod HD](https://www.pbs.gov.au/search?term=carvedilol&criteria-values=drug%2Cprogram).[Labetolol 100mg](https://www.pbs.gov.au/medicine/search?term=1566K-13887X). 
+-  metoprolol, atenolol, and bisoprolol are dialysed.
 -   In HD patients, observational data suggest mortality benefit to Metoprolol vs Carvedolol, and less hypotensive events ( carvedolol has vasodilating effects thus biggest BP drop) [AJKD 2018](https://www.ajkd.org/article/S0272-6386(18)30544-4/abstract).
 -   In non HD, probably ok to use carvidolol as first choice, avoid [atenolol](https://www.escardio.org/Journals/E-Journal-of-Cardiology-Practice/Volume-8/Betablockers-in-hypertension-acquiring-a-balanced-view) which has less mortality benefit in meta-analysis. 
--   In this non HD context, ESC speculate that carvedilol may have less or no metabolic SE, thus the risks of bblockers may be less with them. 
+-   In this non HD context, ESC speculate that carvedilol may have less or no metabolic SE, thus the risks of bblockers may be less with them.
+-  remains a bit controversial overall. Id suggest if BP not low, give carvedilol a try first if possible.
+
 
 **Diuretics** 
 
