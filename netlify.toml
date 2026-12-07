@@ -1,0 +1,11 @@
+[[redirects]]
+  from = "https://nephronexus.com/*"
+  to = "https://www.renalmedicine.net/nephronexus"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.nephronexus.com/*"
+  to = "https://www.renalmedicine.net/nephronexus"
+  status = 301
+  force = true
