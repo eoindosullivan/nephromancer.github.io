@@ -8,48 +8,61 @@ output:
 
 # IgAN
 
+<div class = "blue">
+**TLDR**
+
+* New target (KDIGO 2025): get proteinuria **<0.5 g/day, ideally <0.3**. The old "treat if >1 g" threshold is gone. Most patients are at risk of kidney failure in their lifetime, even with "mild" proteinuria.
+* Think about two things at once: the **immune drive** (the abnormal IgA and immune complexes) and the **consequences** (hyperfiltration, proteinuria, scarring).
+* Consequences: max RAASi (or sparsentan instead of the ARB), SGLT2i, BP control. Do this fast, it's not just a "run-in" anymore.
+* Immune drive: Nefecon (targeted-release budesonide) or low-dose steroids (TESTING) for those at risk of progression. The APRIL/BAFF drugs and complement inhibitors are coming, with 2-year eGFR data now out.
+* The pipeline is moving fast. Check the Metro North [trials page](Trials.html) before committing someone to steroids. Talk to Trials team.
+</div>
+<br>
+
 -   Most common type of glomerulonephritis
 -   1.5 of 100,000 individuals per year
 -   2:1 M:F in North America, 1:1 in Asia
 -   1-3% of all cases of end stage kidney disease
--   The prevalence is highest in Asian countries - 30% of all kidney biopsies (and 45% of glomerulonephritis cases) cultural biopsy practice a factor?
+-   The prevalence is highest in Asian countries: 30% of all kidney biopsies (and 45% of glomerulonephritis cases). Cultural biopsy practice a factor?
 -   5% of biopsies in the United States and Europe.
--   Classic presentation: microscopic hematuria, asympomatic, picked up on screening
--   Atypical & Non-Specific presentations can be tricky: abdominal pain, hypertension, and proteinuria.
+-   Classic presentation: microscopic haematuria, asymptomatic, picked up on screening
+-   Atypical & non-specific presentations can be tricky: abdominal pain, hypertension, and proteinuria.
 -   HSP spectrum
 -   Large variability in outcomes:
     -   10-year risk of ESKD \~ 30-40% worldwide
-    -   10 year risk of ESKD \~ 10% if normal eGFR at presentation
+    -   10-year risk of ESKD \~ 10% if normal eGFR at presentation
     -   Risk prediction important, see below.
     
 ### Secondary IgA
--     IBD, Coelic, cirhossis, chronic infection (HIV), some malignancies
+-     IBD, coeliac, cirrhosis, chronic infection (HIV), some malignancies
 
 # Pathology
 
 -   Abnormal glycosylation of IgA
--   Abnormal IgA is galactose-deficient and consequently recognized by anti-glycan IgG or IgA1 antibodies
--   These immune complexes deposit in mesangium causing injury
+-   Abnormal IgA is galactose-deficient (Gd-IgA1) and consequently recognised by anti-glycan IgG or IgA1 antibodies
+-   These immune complexes deposit in the mesangium, causing injury
+-   APRIL and BAFF are the cytokines that keep the IgA-producing B cells and plasma cells going. That's the target of the new drugs (sibeprenlimab, atacicept, povetacicept).
+-   Complement (alternative and lectin pathways) amplifies the damage. That's the target of iptacopan.
 
 # Risk Stratification
 
 **Established risk factors**
 
 -   Male sex
--   Proteinuria \>1 g/d
+-   Proteinuria (any persistent proteinuria ≥0.5 g/day matters, per KDIGO 2025)
 -   Hypertension
 -   Reduced GFR
--   Hyperuricemia
+-   Hyperuricaemia
 
-[Back of the Envelope method](https://www.nejm.org/doi/full/10.1056/NEJMra1206793)
+**Back of the envelope method** ([Wyatt & Julian, NEJM, 2013](https://www.nejm.org/doi/full/10.1056/NEJMra1206793))
 
 Consider:
 
 -   Proteinuria \> 1 g per day
 -   HTN (\>140/90 mm Hg)
--   “severe” histologic lesions on the basis of glomerular, vascular, tubular, and interstitial features.
+-   “Severe” histologic lesions on the basis of glomerular, vascular, tubular, and interstitial features.
 
-20-year survival without RRT = 96% if no risk factors 36% with 3.
+20-year survival without RRT = 96% if no risk factors, 36% with 3.
 
 **Histological methods**
 
@@ -57,46 +70,44 @@ Consider:
 
 *Useful for research but less useful for clinical decisions*
 
-[MEST-C scoring - The Oxford Study]( <https://pubmed.ncbi.nlm.nih.gov/27612994/>)
+MEST scoring, the Oxford Classification ([Cattran et al, KI, 2009](https://pubmed.ncbi.nlm.nih.gov/19571791/))
 
--   **M**esangial hypercellularity; diffuse, involving greater than 50% of glomeruli
+-   **M**esangial hypercellularity: diffuse, involving greater than 50% of glomeruli
 -   **E**ndocapillary hypercellularity: any, even if limited to a single loop of a single glomerulus
 -   **S**egmental sclerosis: any
 -   **T**ubular atrophy and interstitial fibrosis: 25-50% cortex, \>50% of cortex
 
 Mesangial hypercellularity, endocapillary hypercellularity, and crescent formation are histopathologic indicators of activity, while segmental sclerosis and tubular atrophy indicate chronicity. E is worst.
 
-[Crescents added in 2019](https://pubmed.ncbi.nlm.nih.gov/27612994/)
+Crescents were added in the 2016 update ([Trimarchi et al, KI, 2017](https://pubmed.ncbi.nlm.nih.gov/28341274/))
 
 -   C0 (no crescents)
 -   C1 (crescents \< 25% gloms), identifying patients at increased risk of poor outcome without immunosuppression
 -   C2 (crescents \>25% gloms), identifying patients at even greater risk of progression, even with immunosuppression
 -   Fibrous (\<10% cells and ≥90% matrix) crescents don’t count (fibrocellular are ok)
 
-If you are C2, HRs for a (composite outcome of either ESRD or ≥50% reduction in eGFR; increased rate of eGFR decline) was of 3.26 (95% CI, 1.47 to 7.34; P=0.004) in untreated and and 2.43 (95% CI, 1.17 to 5.06) if treated with Immunosuppression. Not particularly different!
+If you are C2, the HR for the composite outcome (ESRD or ≥50% reduction in eGFR) was 3.26 (95% CI, 1.47 to 7.34; P=0.004) in the untreated and 2.43 (95% CI, 1.17 to 5.06) if treated with immunosuppression. Not particularly different! ([Haas et al, JASN, 2017](https://pubmed.ncbi.nlm.nih.gov/27612994/))
 
-M, S crescents enhance ability to predict outcomes only in patients who had not received immunosupression. [Nice NephJC](<http://www.nephjc.com/news/2016/10/16/do-crescents-matter-for-iga-nephropathy>)
+M, S and crescents enhance the ability to predict outcomes only in patients who had not received immunosuppression. [Nice NephJC](http://www.nephjc.com/news/2016/10/16/do-crescents-matter-for-iga-nephropathy)
 
 ## VALIGA
 
-[VALIGA](<https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184028/>)
-
-*European validation of Oxford study*
+*European validation of the Oxford study* ([Coppo et al, KI, 2014](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4184028/))
 
 -   1147 patients \| 13 European countries \| median follow-up of 4.7 years
 -   86% ACEi/ARB, 42% steroids/IS
 
-MST = predict loss of renal function
+MST = predicts loss of renal function
 
-If eGFR \<30, MT = predict loss of renal function
+If eGFR \<30, MT = predicts loss of renal function
 
-If Proteinuria \<0.5/day, ME = predict rise in proteinuria to 1-2g/day
+If proteinuria \<0.5/day, ME = predicts rise in proteinuria to 1-2g/day
 
-As with Oxford, MST enhance ability to predict outcomes only in patients who had not received immunosupression
+As with Oxford, MST enhance the ability to predict outcomes only in patients who had not received immunosuppression
 
 ## Prediction models
 
-[International IgA Nephropathy Network Prediction models](<https://pubmed.ncbi.nlm.nih.gov/30980653/>)
+International IgA Nephropathy Network prediction models ([Barbour et al, JAMA Intern Med, 2019](https://pubmed.ncbi.nlm.nih.gov/30980653/))
 
 Parameters:
 
@@ -109,13 +120,13 @@ Parameters:
 -   Use of immunosuppression
 -   Pathologic variables (MEST-score)
 
-**Generalizability** 
+**Generalisability** 
 
--   Adult patients, no pediatric patients.
+-   Adult patients, no paediatric patients.
 
 -   White, Chinese and Japanese patients only
 
--   Biopsy-proven IgA nephropathy only so the full models cannot be applied in patients who have not undergone biopsy.
+-   Biopsy-proven IgA nephropathy only, so the full models cannot be applied in patients who have not undergone biopsy.
 
 - Needs to be applied at the time of bx only
 
@@ -125,41 +136,43 @@ Parameters:
 
 **GWAS**
 
-[IgA GWAS](<https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1002765>)
+IgA GWAS ([Kiryluk et al, PLoS Genet, 2012](https://journals.plos.org/plosgenetics/article?id=10.1371%2Fjournal.pgen.1002765))
 
-Risk genes increase as you move West to East but ultimately only explain \~7% of overall risk.
+Risk genes increase as you move west to east but ultimately only explain \~7% of overall risk.
 
-Interesting implications for variable of “Race” in data and what it really is capturing – at times, these risk genes, but also captures range of diverse and ill-defined cultural/socioeconomic patterns.
+Interesting implications for the variable of “race” in data and what it is really capturing. At times these risk genes, but it also captures a range of diverse and ill-defined cultural/socioeconomic patterns.
 
-Not entirely clear what relationship “race” has to IGAN, possibly worse outcomes in “Chinese” populations but unclear if that applies to Chinese Nationals or those with Chinese heritage in other countries. No evidence of differential treatment effects.
+Not entirely clear what relationship “race” has to IgAN, possibly worse outcomes in “Chinese” populations but unclear if that applies to Chinese nationals or those with Chinese heritage in other countries. No evidence of differential treatment effects.
 
 # Treatment
 
--   If proteinuria, optimise long term ACE-i/ARB to max tolerated
+**KDIGO 2025 in a nutshell** ([Executive summary, KI, 2025](https://pubmed.ncbi.nlm.nih.gov/40975525/))
 
--   Threshold for starting per KDIGO \>1g/d
-
--   BP \<130/80
+-   Target proteinuria <0.5 g/day, ideally <0.3 g/day
+-   Treat the consequences: max tolerated ACEi/ARB (or sparsentan, a dual endothelin/angiotensin receptor antagonist, in place of the ARB), SGLT2i, BP control, lifestyle
+-   Treat the immune drive in those at risk of progression: Nefecon, or systemic glucocorticoids (reduced-dose TESTING regimen) if Nefecon isn't available
+-   Don't wait out a long "supportive care run-in" in someone with high proteinuria. Do both at the same time if needed.
+-   BP \<130/80 (lower if tolerated)
 
 ## STOP-IgAN
 
-[STOP-IgAN](<https://www.nejm.org/doi/full/10.1056/NEJMoa1415463>)
+STOP-IgAN ([Rauen et al, NEJM, 2015](https://pubmed.ncbi.nlm.nih.gov/26630142/))
 
-*Heavy Immunosuppression for moderate IgA disease*
+*Heavy immunosuppression for moderate IgA disease*
 
 **Inclusion:**
 
-Bx confirmed IGAN, aged 18-70, proteinuria \>0.75g/d & HTN, eGFR\<90
+Bx confirmed IgAN, aged 18-70, proteinuria \>0.75g/d & HTN, eGFR\<90
 
 **Excluded:**
 
-Secondary IGAN, rapid progression/crescents, previous immunosuppression
+Secondary IgAN, rapid progression/crescents, previous immunosuppression
 
 **Endpoint:**
 
 -   Decrease in eGFR of 15 or remission (Pro/24hrs \<0.2, eGFR decline \<5)
 
-6 months run in to optimise \| **N**= (337) -\>177 randomised over 3 years
+6 month run in to optimise \| **N**= (337) -\>162 randomised over 3 years
 
 **The immunosuppression**
 
@@ -175,158 +188,182 @@ Immunosuppression led to
 
 **Conclusion**
 
--   Probably not super useful in these patients (? Takes longer to demonstrate eGFR improvement?)
--   Doesn’t apply to heavy proteinuria \<35g or rapid progression/crescents who probably need immunosuppression
--   34% of patients had \<0.75g proteinuria per day at six  
-    months, with supportive care alone. Get them on ACEi
+-   Probably not super useful in these patients (? takes longer to demonstrate eGFR improvement?)
+-   Doesn’t apply to heavy proteinuria \>3.5g or rapid progression/crescents, who probably need immunosuppression
+-   34% of patients had \<0.75g proteinuria per day at six months with supportive care alone. Get them on ACEi
 
 ## TESTING 
 
-[TESTING](https://jamanetwork.com/journals/jama/article-abstract/2792252)
+TESTING ([Lv et al, JAMA, 2022](https://pubmed.ncbi.nlm.nih.gov/35579642/))
 
 *Steroids in IgAN: the one that was reimagined half way through due to safety concerns*
 
 **Inclusion:**
 
-Patients with IGAN \>= 1g proteinuria/day, 12 week run in ACEi/ARB
+Patients with IgAN \>= 1g proteinuria/day, 12 week run in ACEi/ARB
 
 **Excluded:**
 
-Secondary IGAN, MCD, \>50% crescents, infection, cancer
+Secondary IgAN, MCD, \>50% crescents, infection, cancer
 
 **Endpoint:**
 
-40% decreased in eGFR/ESKD/death \| ESKD \| Death
+40% decrease in eGFR/ESKD/death \| ESKD \| Death
 
 **The immunosuppression regime:**
 
 **High dose:** 0.6-0.8 mg/kg/d, maximum 48 mg/d, weaning by 8 mg/d/mo; n = 136
 
-**Low dose Regime:** (0.4 mg/kg/day, maximum 32 mg/day) for 2 months, followed by weaning by 4 mg/day/month over 6-9 months, or matching placebo.
+**Low dose regime:** (0.4 mg/kg/day, maximum 32 mg/day) for 2 months, followed by weaning by 4 mg/day/month over 6-9 months, or matching placebo.
 
 & PJP prophylaxis for 12 weeks (cotrim)
 
 **Results**
 
 -   N=503, 5 countries \| mean age 38 \| mean eGFR, 61.5 \| mean proteinuria, 2.46 g/d \| 98% completed trial
--   Chinese heritage well represented \~ 75% (initial funding & recruitment in China/oz)
+-   Chinese heritage well represented \~ 75% (initial funding & recruitment in China/Oz)
 -   60:40 M:F
 -   Methylpred full-dose HR, 0.58 (95% CI, 0.41-0.81); reduced-dose HR, 0.27 (95% CI, 0.11-0.65)
--   SAE were higher in pred obviously, but almost entirely in the high dose infections
--   Proteinuria rebound after initial dip but eGFR maintains benefit - legacy effect?
+-   SAEs were higher with pred obviously, but almost entirely infections in the high dose group
+-   Proteinuria rebound after the initial dip, but eGFR maintains benefit. Legacy effect?
 
 **Conclusion:**
 
-Probably low dose is reasonable in high risk of progression, single regime, I wouldn’t repeat if later “flare” or retreat unless they were exceptionally tolerant of initial regime and rebiopsy showed activity and minimal sclerosis
+Probably low dose is reasonable in those at high risk of progression, as a single course. I wouldn’t repeat it for a later “flare” or retreat unless they were exceptionally tolerant of the initial regime and a rebiopsy showed activity and minimal sclerosis.
 
 **Notes:**
 
-E1, E0 both responded to treatment, despite previous suggestions from MEST 2009
+E1 and E0 both responded to treatment, despite previous suggestions from MEST 2009
 
-Effect was not exclusive to Chinese (questions around Stop IgA suggested their European centres were the reason for lack of efficacy – this appears not to be the case)
+The effect was not exclusive to Chinese patients (questions around STOP-IgAN suggested its European centres were the reason for the lack of efficacy, but this appears not to be the case)
 
-By the end of trial, initial drop in proteinuria has returned to baseline
+By the end of the trial, the initial drop in proteinuria had returned to baseline
 
--   In international cohorts there is a benefit in inducing remission with diminishing returns on duration ending around 3-4 years – i.e. There appears to be a legacy benefit to long term outcomes based on initial proteinuria reduction in international cohorts
--   In clinic, a rising proteinuria probably indicates sclerosis / conversion to DAPA-CKD like phenotype / could be a flare but who knows what to do with that. Prob not immunosuppress anyway
+-   In international cohorts there is a benefit in inducing remission, with diminishing returns on duration ending around 3-4 years, i.e. there appears to be a legacy benefit to long term outcomes based on initial proteinuria reduction
+-   In clinic, a rising proteinuria probably indicates sclerosis / conversion to a DAPA-CKD like phenotype / could be a flare, but who knows what to do with that. Probably not immunosuppress anyway
 
-## NEFIGAN
+## Nefecon (targeted-release budesonide)
 
-[NEFIGAN](<https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(17)30550-0/fulltext>)
+*Oral, enteric coated budesonide, released in the distal ileum where the gut-associated lymphoid tissue (Peyer's patches) is thought to make the abnormal IgA*
 
-*Oral, enteric coated Budesonide in IgA*
+-   Phase 2, NEFIGAN ([Fellström et al, Lancet, 2017](https://pubmed.ncbi.nlm.nih.gov/28363480/)): proteinuria reduction
+-   Phase 3, NefIgArd ([Lafayette et al, Lancet, 2023](https://pubmed.ncbi.nlm.nih.gov/37591292/)): 364 patients, 9 months of Nefecon then off. eGFR benefit at 2 years of ~5 mL/min (time-weighted change -2.5 vs -7.5)
+-   Fewer side effects than systemic steroids due to first pass metabolism, but not none (oedema, BP, acne, glucose)
+-   Expensive. Access in Australia has been limited, so check current PBS/access program status.
 
-Oral option, USA has enteric coated on patent (100k/9 months in US!)
+## Sparsentan and the endothelin antagonists
 
+**PROTECT** ([interim: Heerspink et al, Lancet, 2023](https://pubmed.ncbi.nlm.nih.gov/37015244/); [final: Rovin et al, Lancet, 2023](https://pubmed.ncbi.nlm.nih.gov/37931634/))
 
+*Sparsentan (dual endothelin + angiotensin receptor antagonist) vs irbesartan*
 
-Has less side effects due to first pass metabolism
+-   Biopsy proven IgAN with >1g proteinuria/day. Sparsentan 400mg vs irbesartan 300mg
+-   Interim (week 36): uPCR down 49.8% vs 15.1%, a between-group relative reduction of 41%
+-   Final (2 years): chronic eGFR slope better with sparsentan (-2.7 vs -3.8 mL/min/yr, difference 1.1). The total slope difference was smaller
+-   Replaces the ARB, don't add it on top. Watch for fluid retention and LFTs. Teratogenic.
 
-Evidence that proteinuria reduction in phase 2, but ongoing phase 3 trials to correlate with longer term eGFR changes.
+**ALIGN** ([Heerspink et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/39460694/)): atrasentan (selective endothelin A antagonist) added to RAASi. Proteinuria down 36% more than placebo at 36 weeks. eGFR data pending. A bit more fluid retention.
 
-## PROTECT
+## The new wave: APRIL/BAFF and complement
 
-[PROTECT](<https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(23)00569-X/fulltext>)
+These target the immune drive directly. The phase 3 trials report proteinuria first (interim) and eGFR at 2 years (final). Several now have the 2-year data.
 
-*Sparsentan in IgA - prespecified interim analysis*
+-   **Sibeprenlimab** (anti-APRIL antibody, monthly SC): proteinuria down 51% vs placebo at 9 months ([Perkovic et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/41211929/)). Final 2-year eGFR slope essentially flat (+0.3 vs -4.2 mL/min/yr) ([Rizk et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42911185/))
+-   **Atacicept** (APRIL + BAFF, weekly SC): proteinuria down 42% more than placebo at 36 weeks ([Lafayette et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/41196369/)). eGFR slope -0.6 vs -5.6 mL/min/yr through 2 years ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42911181/))
+-   **Povetacicept** (APRIL + BAFF): proteinuria down ~50% more than placebo at 36 weeks, Gd-IgA1 down 77% ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42912669/)). eGFR data pending.
+-   **Iptacopan** (oral factor B inhibitor, alternative complement): proteinuria down 38% at 9 months ([Perkovic et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/39453772/)). Final 2-year data: eGFR slope -3.1 vs -6.1 mL/min/yr, kidney failure composite 21% vs 34% ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/41910396/)). Needs meningococcal (and pneumococcal) vaccination.
 
-Biopsy proven IGAN with >1g proteinuria /day. 
-
-Sparsentan 400mg vs Irbesartan 300mg
-
-Primary Endpoint: Change from baseline to week 36 uPCR
-
-At week 36, the geometric least squares mean percent change from baseline in urine protein–creatinine ratio was statistically significantly greater in the sparsentan group (–49·8%) than the irbesartan group (–15·1%), resulting in a between-group relative reduction of 41% (least squares mean ratio=0·59; 95% CI 0·51–0·69; p<0·0001)
-
-
+My take: the APRIL/BAFF drugs look like the biggest shift in IgAN treatment in decades, as they hit the disease mechanism with apparently little toxicity. Access and cost in Australia will be the limiting factor for a while. Trials are the best route for now.
 
 ## SGLT2i in IgA
 
--   TESTING are patients in their 30s, heavy proteinuria (2.5g), eGFR in 60s.
--   STOP IgA, Proteinuria 1.5g/day (pre-MEST) – more scarred and less active bx (a lot of S1 on subsequent reanalysis of bx)
--   In contrast [DAPA-CKD subgroup with IgA](<https://www.nejm.org/doi/full/10.1056/NEJMoa2024816>) – 10 years older, 20mls less eGFR, proteinuria \<1g/day (i.e.? burning out/scarred? very small subgroup, only 26 events in subgroup) – Placebo risk of primary outcome \~18% @ 2 years. To get this level of risk given low proteinuria – must have lots of T2 lesions and scarring.
--   Probably most appropriate to use a SGLT2i to somebody who *isn’t* a candidate for immunosuppression, want to augment conservative therapy
--   Immunosuppressive options in early phase \| Flozins for burning out disease
--   Potential downsides: Steroids & SGLT2i -? infection risk, might mask proteinuria and confuse treatment decisions.
+-   TESTING patients are in their 30s, heavy proteinuria (2.5g), eGFR in the 60s.
+-   STOP-IgAN: proteinuria 1.5g/day (pre-MEST), more scarred and less active bx (a lot of S1 on subsequent reanalysis of the bx)
+-   In contrast, the DAPA-CKD IgA subgroup ([Wheeler et al, KI, 2021](https://pubmed.ncbi.nlm.nih.gov/33878338/)) was 10 years older, with 20 mls less eGFR and proteinuria \<1g/day (i.e. burning out/scarred? A very small subgroup, only 26 events). Placebo risk of the primary outcome was \~18% @ 2 years. To get this level of risk given low proteinuria, they must have lots of T2 lesions and scarring.
+-   KDIGO 2025 now recommends SGLT2i as part of supportive care for most people with IgAN and proteinuria, not just the burnt out ones.
+-   Immunosuppressive options in the early phase \| Flozins for everyone, especially burning out disease
+-   Potential downsides: steroids & SGLT2i together may add infection risk, and might mask proteinuria and confuse treatment decisions.
 
 # IgA Vasculitis
 
-*The artist formally known as HSP*
+*The artist formerly known as HSP*
 
--   Skin – 95%
+-   Skin, 95%
     -   a petechial or purpuric rash in dependent areas (typically the buttocks and lower legs)
     -   bullae
     -   oedema
     -   necrosis
     -   In infants, the rash may be limited to the arms or face
     -   BX: leukocytoclastic vasculitis with IgA deposition in the vessels.
--   Gastrointestinal tract - 70%
--   Joints – 70-90%
--   Large joints in legs, appearing late in about 6% ( \>a week post dx) – usually no chronic sequelae
--   Kidneys 40-50%, possibly more as microhematuria present in the majority of patients.
+-   Gastrointestinal tract, 70%
+-   Joints, 70-90%
+-   Large joints in legs, appearing late in about 6% ( \>a week post dx), usually no chronic sequelae
+-   Kidneys 40-50%, possibly more as microhaematuria is present in the majority of patients.
     -   Identical histology to IgAN
-    -   25% microscopic haematirua
+    -   25% microscopic haematuria
     -   Mild proteinuria 15%
     -   CKD develops in 1-2%
     -   Monitor Cr and BP for 6 months post dx
     -   CKD can develop late, notably during pregnancy
 -   Orchitis (in 14% of male patients)
--   central nervous system involvement rare
+-   Central nervous system involvement rare
 
 ### Diagnosis
 
--   Diagnosis of IgA vasculitis is clinical, but in cases in which there is diagnostic uncertainty, it can be confirmed by biopsy of an affected organ. 
+-   Diagnosis of IgA vasculitis is clinical, but in cases where there is diagnostic uncertainty, it can be confirmed by biopsy of an affected organ. 
 
 -   International consensus guidelines require the presence of palpable purpura in addition to abdominal pain, arthritis or arthralgia, renal involvement, or compatible histopathologic evidence. 
 
 -   Elevated IgA levels are neither necessary nor sufficient for diagnosis
--   Type III immune complex diseases such as IgA vasculitis are complement-mediated, plasma complement levels are usually normal.
+-   Although IgA vasculitis is a complement-mediated type III immune complex disease, plasma complement levels are usually normal.
 
 ### Management
 
--   IgA vasculitis is primarily managed with supportive care and monitoring for complications. IgA vasculitis is generally self-limited, with complete resolution of symptoms and no long-term sequelae in the vast majority of cases. 
+-   IgA vasculitis is primarily managed with supportive care and monitoring for complications. It is generally self-limited, with complete resolution of symptoms and no long-term sequelae in the vast majority of cases. 
 
 -   Glucocorticoids are indicated for severe symptoms, especially those involving the gastrointestinal or musculoskeletal systems. 
 
--   A systematic review including mostly retrospective studies and three randomized, placebo-controlled trials showed that glucocorticoids increased the odds of resolution of abdominal pain within 24 hours and suggested renal benefits. 
--   However, the largest randomized trial involving patients with IgA vasculitis showed no evidence that glucocorticoids prevented the development of nephropathy.
+-   A systematic review including mostly retrospective studies and three randomised, placebo-controlled trials showed that glucocorticoids increased the odds of resolution of abdominal pain within 24 hours and suggested renal benefits. 
+-   However, the largest randomised trial in IgA vasculitis showed no evidence that glucocorticoids prevented the development of nephropathy.
 
 
 # NS subtype: MPGN-IgAN
 
-Nephrotic Syndrome in IGAN is rare , [5-15%](https://link.springer.com/article/10.1007/s10238-019-00580-9). usually caused by MCD-IGA (steroids & good prognosis - treat as MCD) or MPGN-IGA. 
+Nephrotic syndrome in IgAN is rare, 5-15% ([Han et al, Clin Exp Med, 2019](https://link.springer.com/article/10.1007/s10238-019-00580-9)). It's usually caused by MCD-IgA (steroids & good prognosis, so treat as MCD) or MPGN-IgA. 
 
-- Of 171 [chinese patients with NS](https://link.springer.com/article/10.1007/s10238-019-00580-9), 5-year renal survival rates were 73.1% and 87.8% in NS and non-NS groups
+- Of 171 Chinese patients with NS, 5-year renal survival rates were 73.1% and 87.8% in the NS and non-NS groups (same paper)
 
--   MPGN-IgAN causes:[Cancer](https://pubmed.ncbi.nlm.nih.gov/39365417/), [infection](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-020-01735-7), [cirrhosis](https://pubmed.ncbi.nlm.nih.gov/30420049/) often paired with infection - very poor prognosis, [Vaccination](https://pubmed.ncbi.nlm.nih.gov/37095451/)
+-   MPGN-IgAN causes: cancer ([Taira et al, CEN Case Rep, 2025](https://pubmed.ncbi.nlm.nih.gov/39365417/)), infection ([Sugimoto et al, BMC Nephrol, 2020](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-020-01735-7)), cirrhosis, often paired with infection, with a very poor prognosis ([Andeen et al, Hum Pathol, 2018](https://pubmed.ncbi.nlm.nih.gov/30420049/)), and vaccination ([Morimoto et al, BMC Nephrol, 2023](https://pubmed.ncbi.nlm.nih.gov/37095451/))
 
--   Treatment: Find underlying cause, +- IS. GCS have a role. Nice retrospective [Shanghai](https://pmc.ncbi.nlm.nih.gov/articles/PMC10689133/) group - NS, MPGN. 1mg/kg/day steroids vs steroids & CTX 1f monthly for 8-12/12, dose 6-8g).n=84. remission 88% vs 52%. 
+-   Treatment: find the underlying cause, +/- IS. GCS have a role. Nice retrospective study from a Shanghai group in NS with MPGN: 1mg/kg/day steroids vs steroids & monthly IV CTX for 8-12 months (total dose 6-8g), n=84. Remission 88% vs 52% ([Du et al, CKJ, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10689133/)). 
 
+# Trials
 
-# MISC IGAN tips
-- 19% recurrance in Tx at 10 years
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [STOP-IgAN](https://pubmed.ncbi.nlm.nih.gov/26630142/) | 2015 | 162 after 6 months of supportive care, proteinuria >0.75 g | More remission with IS, no difference in eGFR loss | Supportive care first. Heavy IS for moderate disease doesn't help |
+| [NEFIGAN](https://pubmed.ncbi.nlm.nih.gov/28363480/) | 2017 | Phase 2, proteinuria ≥0.75 g on RAASi | Targeted-release budesonide cut proteinuria | Proof of concept for gut-targeted therapy |
+| [TESTING](https://pubmed.ncbi.nlm.nih.gov/35579642/) | 2022 | 503, proteinuria ≥1 g, mostly Chinese | Methylpred cut the kidney composite. Reduced dose had far fewer SAEs (HR 0.27) | Low-dose steroids are an option in high risk |
+| [DAPA-CKD IgA subgroup](https://pubmed.ncbi.nlm.nih.gov/33878338/) | 2021 | 270 IgAN in DAPA-CKD | Dapagliflozin cut kidney outcomes | SGLT2i for everyone |
+| [NefIgArd](https://pubmed.ncbi.nlm.nih.gov/37591292/) | 2023 | 364, proteinuria ≥1 g on RAASi | 9 months of Nefecon: eGFR ~5 mL/min better at 2 years | First drug approved to target the disease |
+| [PROTECT](https://pubmed.ncbi.nlm.nih.gov/37931634/) | 2023 | 404, proteinuria ≥1 g | Sparsentan vs irbesartan: more proteinuria reduction, better chronic eGFR slope | Swap the ARB for sparsentan if available |
+| [ALIGN](https://pubmed.ncbi.nlm.nih.gov/39460694/) | 2025 | 340 on max RAASi | Atrasentan cut proteinuria by 36% vs placebo | Another ERA option, eGFR data pending |
+| [APPLAUSE-IgAN](https://pubmed.ncbi.nlm.nih.gov/39453772/) | 2025/26 | 443-477 on max RAASi | Iptacopan: proteinuria down 38%, eGFR slope -3.1 vs -6.1 at 2 years | Complement inhibition works. Vaccinate first |
+| [VISIONARY](https://pubmed.ncbi.nlm.nih.gov/42911185/) | 2026 | 510 | Sibeprenlimab: proteinuria down 51%, eGFR flat over 2 years (+0.3 vs -4.2) | APRIL inhibition looks disease-modifying |
+| [ORIGIN 3](https://pubmed.ncbi.nlm.nih.gov/42911181/) | 2026 | 431 | Atacicept: proteinuria down 42%, eGFR slope -0.6 vs -5.6 | Same story with APRIL + BAFF |
+| [Povetacicept phase 3](https://pubmed.ncbi.nlm.nih.gov/42912669/) | 2026 | 557 (interim on 199) | Proteinuria down ~50% vs placebo, Gd-IgA1 down 77% | eGFR data to come |
+
+<div class = "green">
+**Local tips**
+
+* Check the Metro North [trials page](Trials.html) for IgAN trials before starting steroids. Several of the newer agents have been available through trials.
+* Nefecon, sparsentan and the newer agents have limited PBS access. Check current status before discussing them as an option with patients.
+* If you use TESTING-style steroids: PJP prophylaxis, bone protection, glucose monitoring, and screen for hep B, TB and strongyloides first.
+* Protocols are on the KHS intranet site.
+</div>
+<br>
+
+# MISC IgAN tips
+- 19% recurrence in Tx at 10 years
 - 23% at 15 years
-
-## Tips
--   The main discriminator between IGAN and IGAV are the  cutaneous petechiae or palpable  purpura seen only in IgAV.Biopsy is not reliable way to distinguish.
-
+-   The main discriminator between IgAN and IgAV is the cutaneous petechiae or palpable purpura, seen only in IgAV. Biopsy is not a reliable way to distinguish them.

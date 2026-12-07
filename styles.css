@@ -1,0 +1,15 @@
+/* Shared callout boxes - used across pages as <div class = "blue"> ... </div> */
+
+/* TLDR / key info / formulas */
+div.blue {
+  background-color: #e6f0ff;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+/* Local tips */
+div.green {
+  background-color: #e8f5e9;
+  border-radius: 5px;
+  padding: 20px;
+}

@@ -1,0 +1,108 @@
+---
+title: "CCF & the cardiorenal patient"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* A creatinine rise while you're decongesting someone is usually fine. It's the congestion that hurts the kidney. Don't stop diuresing because the creatinine went up 20% etc, keep going until euvolaemic. dont be afraid of overshooting, we tend to underdo it.
+* Measure the diuretic response early (spot urine Na at 2 hrs, urine output at 6 hrs) and escalate quickly if it's poor.
+* Escalation ladder: double the loop -> add thiazide or even acetazolamide  -> add a flozin. Evidence emerging that earlier thizide is more effective than doubling loop.
+* Get the 4 pillars on board (RAASi/ARNI, beta blocker, MRA, SGLT2i) and keep them on. Fast up-titration saves lives (STRONG-HF).
+* Ultrafiltration is not better than good diuretic therapy (CARRESS-HF).
+</div>
+<br>
+
+## The cardiorenal referral
+
+typically "creatinine is going up on the frusemide infusion, should we stop?", "they're not responding to diuretics", or "can they have dialysis for fluid?".
+
+**First questions**
+
+* Are they actually still congested? JVP, oedema, lungs, weight, imaging/POCUS (IVC, lung B-lines, VExUS if you've got skills, I dont.). 
+* Is the creatinine rising because of **venous congestion** (renal venous hypertension, i.e. the kidney is congested too) or **hypoperfusion** (low output, over-diuresed, hypotension)?
+* If still congested and the creatinine is creeping up -> usually keep going, often harder.
+* If dry, hypotensive or low output -> that's a different problem. Talk to cardiology about inotropes.
+
+**Pseudo-AKI:** a creatinine rise of up to ~30% while they're losing fluid and getting better is not true kidney injury, and in observational data it doesn't carry the bad prognosis that a rise with ongoing congestion does. Persistent congestion at discharge is what predicts readmission.
+
+## Diuretic workflow
+
+<div class = "blue">
+**1. Start**: IV loop at ~2.5x the home oral dose (as IV furosemide). Diuretic-naive: 40-80 mg IV. Bolus or infusion doesn't matter (DOSE).
+20mg not a thing.
+
+**2. Check response early**
+
+* Spot urine Na at **2 hours**: <50-70 mmol/L = poor response
+* Urine output at **6 hours**: <100-150 mL/hr = poor response (depending on context this might be acceptable)
+
+**3. Poor response? Double the loop dose.** Repeat until you hit the ceiling dose (~200-250 mg IV furosemide in CKD is decent, you can go higher and historical data re toxicity would support this, but your nursing/pharmacy colleagues will probably not).
+
+**4. Still poor? Sequential nephron blockade**
+
+* Acetazolamide 500 mg IV daily (ADVOR), acting on the proximal tubule. Great if they're alkalotic.
+* A thiazide, e.g. HCTZ 25-100 mg (CLOROTIC), acting on the distal tubule. Watch K, Na and creatinine closely.
+* SGLT2i if not already on one (EMPULSE).
+
+**5. Still not working?** MAYBE, think about UF or dialysis, but this is often a mess and the CARESS-HF trial was neg (although was front door UF rather than treatment failure UF). This situation carries poor prognosis and requires a careful discussion about goals of care.
+</div>
+<br>
+
+Protocols built around urine Na (PUSH-AHF, ENACT-HF) give more natriuresis and shorter stays. They haven't clearly reduced death or readmission, but they're a sensible way to organise the escalation if you can organise it IRL.
+
+## Loop diuretic pearls
+
+* Loops need to be **secreted** into the tubule lumen to work. In CKD, retained organic anions compete for secretion via OAT1/2, so you need higher doses to get over the threshold. It's not that they "don't work" in CK, just give more (NOT LESS)
+* Diuretic braking: the kidney adapts after each dose (salt retention for hours afterwards). That's why bd or infusion beats a single daily dose, and why a high salt diet sabotages everything. Instruct a ZERO salt diet (not realistic but at least you are being very clear about it)
+* Oral furosemide absorption is variable (~50%) and worse with gut oedema. Bumetanide and torsemide are more reliably absorbed in theory but IRL torsemide didn't beat furosemide for mortality (TRANSFORM-HF). I suspect it makes no different but this is a religious question for some.
+* Albumin + furosemide: sometimes some passing enthusiasm, not much evidence. Maybe in severe hypoalbuminaemia. Maybe. Saw it work once like magic, but usually fails. 
+* Thiazides in low eGFR still work when combined with a loop (it's the combination that matters). Check electrolytes daily, as hypoK and hypoNa can be dramatic.
+
+## GDMT in CKD
+
+* The 4 pillars work in CKD. Most HF trials went down to eGFR 20-30.
+* **Accept a creatinine rise** of up to ~30% when starting/up-titrating ACEi/ARB/ARNI/MRA/SGLT2i. That's haemodynamic change not injury.
+* **HyperK** is the main reason people come off RAASi/MRA. Use a binder, a flozin, diuretics and dietary advice to keep them on (see [K](K.html)).
+* Finerenone has HF data (FINEARTS-HF) as well as CKD data, so it's a good option in the HFpEF + CKD + diabetes patient.
+* SGLT2i: start them in hospital (see [Flozins](flozins.html)).
+
+## Dialysis and the heart failure patient
+
+* **HD patients**: intradialytic hypotension limits UF. Options: more sessions or longer sessions (slower UF rate), cooler dialysate (neg trial in all comers, not trialled in only hypotensives yet), review (stop) antihypertensives around dialysis, and more permissive dry weight assessment. sometimes you just cannot get to the true dry weight and instead need to go for a pragmatic , "functional dry weight"
+* **PD for refractory HF**: observational data suggest fewer hospital days and better symptoms. Gentle continuous UF, no big shifts. Worth considering in the patient with refractory congestion and CKD who wants to stay home. A joint discussion with cardiology and the patient's goals.Will be a little contraversial.
+* **Conservative care** important option. A lot of these patients are old and frail, so make sure the goals of care conversation happens.
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [DOSE](https://pubmed.ncbi.nlm.nih.gov/21366472/) | 2011 | 308 acute HF | Bolus = infusion. High dose (2.5x oral) vs low dose: trend to better symptoms, no difference in creatinine | Don't be shy with the dose. Route doesn't matter. |
+| [CARRESS-HF](https://pubmed.ncbi.nlm.nih.gov/23131078/) | 2012 | 188 acute HF + worsening kidney function + congestion | UF was worse than stepped diuretics (creatinine up, same weight loss, more AEs) | UF is not a shortcut |
+| [STRONG-HF](https://pubmed.ncbi.nlm.nih.gov/36356631/) | 2022 | 1078 post-HF admission | Rapid up-titration of GDMT within 2 weeks cut death/HF readmission at 180 days. Stopped early for benefit | Up-titrate fast after discharge |
+| [EMPULSE](https://pubmed.ncbi.nlm.nih.gov/35228754/) | 2022 | 530 hospitalised acute HF | Empagliflozin started in hospital improved a combined clinical outcome at 90 days | Start the flozin in hospital |
+| [ADVOR](https://pubmed.ncbi.nlm.nih.gov/36027559/) | 2022 | 519 acute HF with volume overload | Acetazolamide + loop: more successful decongestion (42% vs 31%), no difference in death/readmission | Good add-on for decongestion |
+| [CLOROTIC](https://pubmed.ncbi.nlm.nih.gov/36423214/) | 2023 | 230 acute HF (mean age 83) | HCTZ + loop: more weight loss (2.3 vs 1.5 kg at 72 hrs), no difference in breathlessness. More hypoK and creatinine rises | Works, needs close monitoring |
+| [TRANSFORM-HF](https://pubmed.ncbi.nlm.nih.gov/36648467/) | 2023 | 2859 discharged after HF admission | Torsemide vs furosemide: same mortality (26.1% vs 26.2%) | Use whichever loop you like |
+| [PUSH-AHF](https://pubmed.ncbi.nlm.nih.gov/37640861/) | 2023 | 310 acute HF | Urine Na-guided therapy: more natriuresis, no difference in death/readmission | Sensible way to escalate, not a hard outcome winner |
+| [ENACT-HF](https://pubmed.ncbi.nlm.nih.gov/38179728/) | 2024 | 401 acute HF, 29 centres | Protocolised urine Na-guided therapy: more natriuresis, shorter stay (5.8 vs 7.0 days) | Protocols help |
+| [FINEARTS-HF](https://pubmed.ncbi.nlm.nih.gov/39225278/) | 2024 | 6001 HF with EF ≥40% | Finerenone cut total worsening HF events and CV death (rate ratio 0.84). More hyperK | MRA option in HFpEF/HFmrEF |
+
+<div class = "green">
+**Local tips**
+
+* Metolazone isn't routinely stocked. HCTZ or chlorthalidone are the usual thiazides here. I love chlorthalidone for loooong half life and potency.
+* Ask for daily weights to be done properly (same scales, same time, after voiding). Half of "not responding to diuretics" is bad weights. your mileage may vary.
+* Strict fluid restriction alone does little. Salt restriction matters more, and hospital food is salty.
+
+</div>
+<br>
+
+## Key papers & resources
+
+* Peritoneal dialysis in refractory congestive heart failure, a systematic review ([Lu et al, Cardiorenal Med, 2015](https://pubmed.ncbi.nlm.nih.gov/25999963/))
+* See also [K](K.html) for hyperK and RAASi, [Flozins](flozins.html), [Na](na.html) for hyponatraemia in HF

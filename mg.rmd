@@ -1,0 +1,117 @@
+---
+title: "Mg"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+
+<div class = "blue">
+**TLDR**
+
+* The forgotten cation they like to say. Check it in anyone with refractory hypoK or hypoCa, you won't fix either until you fix the Mg.
+* Serum Mg is ~1% of total body Mg. A "normal" level doesn't rule out total body depletion.
+* IV Mg: slow is better than fast (fast = you pee most of it out).
+* Usual suspects: PPIs, CNIs, diuretics, cisplatin, booze, diarrhoea.
+* Hypermag is almost always iatrogenic + reduced GFR. Laxatives and bowel prep in CKD.
+</div>
+<br>
+
+## Physiology 
+
+* Normal serum Mg ~0.7-1.1 mmol/L. Most is in bone and intracellular.
+* Absorption: gut (TRPM6/7 in the distal small bowel and colon). This is where PPIs hit.
+* Kidney: ~60-70% reabsorbed in the **thick ascending limb** (paracellular, claudin 16/19, driven by the lumen-positive voltage from NKCC2), which is why loops waste Mg. Fine-tuning happens in the **DCT** via TRPM6, and this is where thiazides, CNIs and EGFR inhibitors hit.
+
+**Why hypoMg causes hypoK:** Mg normally blocks ROMK channels in the collecting duct. No Mg -> ROMK wide open -> K pours out. You can give all the KCl you want, it goes straight out the other end.
+
+**Why hypoMg causes hypoCa:** impaired PTH release and PTH resistance. Usually only once Mg <0.5.
+
+## HypoMg
+
+### Renal or GI?
+
+<div class = "blue">
+FEMg = (uMg x pCr) / (0.7 x pMg x uCr) x 100
+
+(the 0.7 is because only ~70% of plasma Mg is filtered)
+</div>
+<br>
+
+* FEMg **>2-4%** with low serum Mg = renal wasting.
+* FEMg **<2%** = kidney is holding on appropriately = GI loss or poor intake.
+* Don't measure it while you're giving IV Mg. Obviously.
+
+### Causes
+
+**GI**
+
+* PPIs: class effect, usually after months to years. Resolves within a week or two of stopping and comes back with rechallenge (that's your diagnostic test). An H2 blocker is the usual swap.
+* Diarrhoea, short bowel, high-output stoma, malabsorption, pancreatitis
+* Refeeding
+* Alcohol (both GI and renal)
+
+**Renal**
+
+* Loop and thiazide diuretics
+* CNIs (tacrolimus > cyclosporin) downregulate TRPM6. Near-universal early post transplant.
+* Cisplatin, which can persist for **years**/**Ever** after treatment
+* EGFR inhibitors (cetuximab, panitumumab), as EGF drives TRPM6
+* Aminoglycosides, amphotericin, foscarnet, pentamidine
+* Post-ATN polyuric phase, post-obstructive diuresis
+* Genetic: Gitelman (hypoMg + hypocalciuria + hypoK alkalosis), FHHNC (claudin 16/19: hypoMg + **hyper**calciuria + nephrocalcinosis), HNF1B (renal cysts + diabetes + hypoMg, think of it in the "MODY with cysts" patient)
+
+### Treatment
+
+* **Symptomatic / arrhythmia / torsades / seizure:** MgSO4 10 mmol IV over 10-20 mins, then infusion.
+* **Asymptomatic but low:** MgSO4 10-20 mmol IV over at least 2-4 hours. A fast bolus spikes the serum level and switches off TAL reabsorption, so much of it is excreted. Slow and steady.
+* **Oral:** limited by diarrhoea. Magmin (Mg aspartate) is ~1.5 mmol elemental Mg per tablet, so you'll need a few tds for meaningful repletion. Split the doses.
+* **eGFR <30:** halve the dose, recheck the next day. Easy to overshoot.
+* Refractory renal wasting: amiloride (reduces distal Mg loss, handy in Gitelman and cisplatin). SGLT2i raise serum Mg modestly, a nice side effect in the diabetic transplant patient on tac with a chronically low Mg.
+
+## Transplant pearls
+
+* Expect low Mg in the first few months on tac. Most units supplement.
+* Observational data link early post-tx hypoMg to PTDM. Whether supplementing prevents it is not proven.
+* Persistently low Mg late post-tx on a stable tac level? Check they're not on a PPI they don't need.
+
+## HyperMg
+
+Almost always: reduced GFR + Mg load.
+
+* Mg-containing laxatives and antacids (Epsom salts, Mg hydroxide), Mg-containing bowel prep (e.g. Picoprep) and enemas in CKD. Have a word with your gastro colleagues.
+* MgSO4 infusions in pre-eclampsia (+ any AKI)
+* Lithium, hypothyroid, adrenal insufficiency (mild only)
+
+| Serum Mg (mmol/L) | What you see |
+|---|---|
+| 2-3 | Nausea, flushing, hypotension |
+| 3-5 | Loss of deep tendon reflexes (the bedside monitor in obstetrics), drowsiness |
+| 5-7 | Respiratory depression, paralysis |
+| >7 | Complete heart block, arrest |
+
+**Treatment:** stop the source. IV calcium gluconate (10% 10-20 mL) to antagonise if symptomatic. Fluids +/- loop if the kidneys work. Dialysis if they don't (HD clears it very efficiently).
+
+## Trials
+
+Not a lot of RCTs in Mg land, honestly. The interesting question at the moment is whether Mg protects against vascular calcification in CKD.
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [Sakaguchi et al](https://pubmed.ncbi.nlm.nih.gov/31036759/) | 2019 | CKD3-4, open label, MgO vs control | Less CAC progression, stopped early on interim analysis | Promising but open label and stopped early |
+| [MAGiCAL-CKD](https://pubmed.ncbi.nlm.nih.gov/36749131/) | 2023 | 148 pre-dialysis CKD (median eGFR 25), slow-release Mg hydroxide vs placebo, 12 months | No difference in CAC progression despite higher serum Mg. Loose stools in ~half. | Don't give Mg for calcification outside a trial |
+
+<div class = "green">
+**Local tips**
+
+* MgSO4 ampoules are 10 mmol in 5 mL (49.3%). Check your ward's dilution protocol before writing a rate.
+* If you're writing up "Mg 20 mmol IV" on a ward round, give it over 4+ hours unless there's a reason to rush.
+
+</div>
+<br>
+
+## Key papers & resources
+
+* Magnesium in man: implications for health and disease ([de Baaij et al, Physiol Rev, 2015](https://pubmed.ncbi.nlm.nih.gov/25540137/))
+* [PPIs and hypomagnesaemia: updated systematic review and meta-analysis. Medicine 2019](https://pubmed.ncbi.nlm.nih.gov/30921222/)

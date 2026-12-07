@@ -15,7 +15,7 @@ A collection of oddities I stumbled across in my wanderings
 -   John XXI in 1277 died of crush syndrome
 -   Lots of gout, stones and urosepsis.
 
-[Acute Kidney Injury Following Star Fruit Ingestion: A Case Series](10.1016/j.wem.2020.11.003)
+Acute kidney injury following star fruit ingestion: a case series ([Herath et al, Wilderness Environ Med, 2021](https://doi.org/10.1016/j.wem.2020.11.003))
 
 -   Full of oxalate, crystals in urine. 
 -   Calcium oxalate birefringent under polarised light on the biopsies
@@ -33,7 +33,7 @@ A collection of oddities I stumbled across in my wanderings
 [Cosmic Kidney Disease](https://www.nature.com/articles/s41467-024-49212-1)
 
 -   Spaceflight causes nephrolithiasis: hypercalciuria, decreased phosphorylation of NKCC2  (thus Mg, calcium wasting)
--   increased urinary oxalate - ?gut microbiome, liver production?
+-   increased urinary oxalate: ?gut microbiome, liver production?
 -   Astronauts have reduced diuresis and natriuresis.
 -   SLCO2A1 downreg -( prostgladin transporter)- less reabsorption by CD PC = build up of PgE2 = increase AQP2
 -   TMA and endothelial dysfunction on bx

@@ -1,0 +1,114 @@
+---
+title: "CKD-associated pruritus"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Common and under-recognised. About 1 in 3 HD patients is at least moderately bothered by itch (DOPPS), and severe itch is linked to worse sleep, mood and survival. Ask about it, because patients often don't mention it.
+* Score it (worst itch numeric rating scale, 0-10) so you can tell if treatment works.
+* Basics first: treat dry skin, check dialysis adequacy, phosphate and PTH, and look for other causes.
+* Gabapentinoids at low doses work for many.
+* Difelikefalin (IV after HD) is the first drug designed for it (KALM-1), and it's PBS funded.
+* Antihistamines don't really work, other than to help sleep.
+</div>
+<br>
+
+## Why do they itch?
+
+Not fully understood, and probably several things at once:
+
+* **Immune dysregulation and inflammation** (Th1 cytokines, IL-2, IL-31)
+* **Opioid imbalance:** too much mu-opioid activity relative to kappa-opioid activity. This is why kappa agonists (difelikefalin, nalfurafine) work
+* **Xerosis** (dry skin), extremely common in CKD
+* **Neuropathy:** uraemic and diabetic small fibre neuropathy
+* **Mineral metabolism:** high phosphate, high PTH and calcium deposition probably contribute in some
+
+## Assessment
+
+* **Worst itch NRS** (0-10) over the past 24 hours, or the 5-D itch scale.
+* Impact on sleep, mood and quality of life.
+* **Examine the skin:** xerosis, excoriations, prurigo nodularis, lichenification.
+* **Rule out other causes:**
+
+| Cause | Clues |
+|---|---|
+| Drugs | Opioids, new medications, contrast |
+| Cholestasis | LFTs, hep B/C |
+| Scabies | Burrows, family members itchy, worse at night |
+| Bullous pemphigoid | Elderly, blisters (DPP-4 inhibitors are a trigger) |
+| Dermatological disease | Eczema, psoriasis, contact dermatitis (tapes, dressings) |
+| Iron deficiency, thyroid, haematological | Check iron studies, TSH, FBC |
+| Malignancy | Lymphoma, especially with B symptoms |
+
+## Treatment ladder
+
+<div class = "blue">
+**1. Skin care (everyone)**
+
+* Emollients at least twice a day, ideally high lipid content
+* Short lukewarm showers, soap substitutes, pat dry
+* Short nails, cotton clothes, cool bedroom
+
+**2. Optimise the basics**
+
+* Dialysis adequacy (Kt/V)
+* Phosphate, calcium and PTH
+* Anaemia and iron
+
+**3. Topicals for localised itch**
+
+* Menthol or camphor creams, capsaicin
+
+**4. Gabapentinoids**
+
+* Gabapentin 100 mg after each HD session (or 100 mg at night in non-dialysis CKD), up to ~300 mg.
+* Pregabalin 25-75 mg after HD as an alternative.
+* Watch for drowsiness, dizziness and falls. Start low, they accumulate.
+
+**5. Difelikefalin**
+
+* Peripherally acting kappa-opioid agonist. 0.5 µg/kg IV at the end of each HD session.
+* About half of patients had a ≥3 point drop in itch score vs about 30% with placebo (KALM-1).
+* Side effects: diarrhoea, dizziness, vomiting. Not centrally acting, so little sedation.
+* PBS funded for HD patients with moderate to severe pruritus. Check the current PBS criteria (see the [PBS cheat sheet](pbs.html)).
+
+**6. Other options**
+
+* Narrowband UVB phototherapy (dermatology). The RCT evidence is weak.
+* Sertraline (small trials)
+* Nalfurafine (an oral kappa agonist, only approved in Japan)
+</div>
+<br>
+
+* **Transplant** usually cures it.
+* Severe secondary hyperparathyroidism with refractory itch sometimes improves after parathyroidectomy.
+* In non-dialysis CKD and conservative care, emollients and low-dose gabapentin are the mainstays.
+
+## Trials
+
+| Trial | Year | Population | Result (1 line) | So what? |
+|---|---|---|---|---|
+| [Ko et al, NB-UVB](https://pubmed.ncbi.nlm.nih.gov/21668425/) | 2011 | Refractory uraemic pruritus | Narrowband UVB didn't significantly reduce itch intensity vs control | Phototherapy evidence is weak |
+| [Solak et al](https://pubmed.ncbi.nlm.nih.gov/22909343/) | 2012 | 40 HD patients, crossover | Gabapentin and pregabalin both improved itch and neuropathic pain | Gabapentinoids work |
+| [KALM-1](https://pubmed.ncbi.nlm.nih.gov/31702883/) | 2020 | 378 HD patients with moderate to severe itch | Difelikefalin: ≥3 point improvement in 49% vs 28% placebo | First targeted drug for CKD-aP |
+| [DOPPS pruritus](https://pubmed.ncbi.nlm.nih.gov/33604539/) | 2021 | International HD cohort | 37% at least moderately bothered. Extreme itch linked to higher mortality (HR 1.24), CV and infection events | Ask, and take it seriously |
+
+<div class = "green">
+**Local tips**
+
+* Add an itch score to the HD unit's routine patient-reported symptom review, so it gets picked up.
+* Write gabapentin as **post-dialysis** dosing on HD days. A daily dose in an anuric patient accumulates fast.
+* Refer to dermatology for phototherapy or if the rash doesn't look like CKD-aP.
+* Pruritus and symptom management protocols are on the KHS intranet site. The **KHS Kidney Supportive Care handbook** there is well worth a read too.
+</div>
+<br>
+
+## Key papers & resources
+
+* Uremic pruritus review ([Mettang & Kremer, KI, 2015](https://pubmed.ncbi.nlm.nih.gov/24402092/))
+* See also [Conservative care](conservative.html), [Ca2+ & PO4](renalbone.html)

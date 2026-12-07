@@ -16,9 +16,6 @@ output:
 
 <br>
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 <center> **Notes for the busy Nephrologist** </center>
 <br>
@@ -28,6 +25,12 @@ Please note that official KHS resources such as procedures, policies and forms a
 
 </div>
 <br>
+
+**Recent updates (December 2026)**
+
+* New pages: [H+ & HCO3](acidbase.html), [Mg](mg.html), [CCF](CCF.html), [Anti-GBM](GBM.html), [Flozins](flozins.html), [PD](PD.html), [Home HD](HomeHD.html), [HD Access](HDaccess.html), [CVVH](CVVH.html), [PEX](PEX.html), [CKD checklist](CKDchecklist.html), [Conservative care](conservative.html) and [Pruritus](pruritus.html).
+* Rewritten with TLDRs, trial tables and local tips: [Na](na.html), [K](K.html), [ANCA](anca.html), [DKD](DKD.html) and [IgAN](IGAN.html) (now with the 2025-26 APRIL/BAFF and complement trials).
+* All trial links checked against PubMed and references tidied site-wide.
 
 
 &nbsp;

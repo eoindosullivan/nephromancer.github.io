@@ -1,0 +1,104 @@
+---
+title: "Anti-GBM disease"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* A true nephrology emergency. Start treatment on clinical suspicion + serology, don't wait for the biopsy.
+* Always test ANCA and anti-GBM together. About a third of anti-GBM patients are also ANCA positive.
+* Treatment: PEX + cyclophosphamide + steroids. 
+* Kidney outcome depends almost entirely on how bad things are at presentation. Dialysis-dependent + 100% crescents + no lung involvement = you could consider not treating the kidney.
+* Unlike ANCA, it usually doesn't relapse. The exception is double positives, so treat those like AAV for maintenance.
+* Imlifidase is the exciting new thing, not quite there yet
+</div>
+<br>
+
+## What is it
+
+* Autoantibodies against the NC1 domain of the α3 chain of type IV collagen (α3(IV)NC1), found in the GBM and the alveolar basement membrane. Hence kidney + lung.
+* Biopsy: crescentic GN with **linear IgG** along the GBM. All the crescents tend to be the same age, because it's a single hit, not a smouldering disease like ANCA. The kidney just gets nuked all at once.
+* Goodpasture syndrome = kidney + lung haemorrhage. Goodpasture disease = the anti-GBM antibody disease.
+* Bimodal: young (more often men, more lung haemorrhage) and older (more often women, more kidney-limited).
+* Rare, roughly 1-2 per million per year. 
+
+## Triggers and associations
+
+* Lung haemorrhage is much more common in **smokers** and with inhaled hydrocarbons/solvents, which probably expose the hidden alveolar epitope. Stopping smoking (and vaping) is part of treatment. wear your PPE folks.
+* Post-alemtuzumab (e.g. for MS)
+* Lithotripsy, membranous nephropathy, and other kidney injury, possibly by exposing the epitope
+* Alport patients after transplant can make antibodies against the α5 chain they never had (alloimmune, not autoimmune). Rare, but devastating for the graft.
+
+## Diagnosis
+
+* **Serology**: anti-GBM antibodies by immunoassay. Fast, and good. But false negatives happen (especially with low levels or unusual targets), so if the clinical picture fits, biopsy.
+* **ANCA**: send at the same time. Every time.
+* **Biopsy**: linear IgG on IF is the key finding. Look at crescent age (fresh cellular vs fibrous), as it guides prognosis.
+* **Lungs**: haemoptysis may be absent even with significant bleeding. A falling Hb + infiltrates, or a raised DLCO (if you can get one), should make you think of it. CT chest.
+
+### Atypical anti-GBM
+
+* Linear IgG on biopsy, but no (or very low) circulating antibody on standard assays.
+* Usually milder, slower, older patients, rarely lungs, fewer crescents. Sometimes other IgG subclasses or targets the standard assay doesn't pick up.
+* Outcomes are better, but recurrence after transplant is possible. Treatment is less standardised
+
+## Treatment
+
+<div class = "blue">
+**Standard (KDIGO)**
+
+* **PEX**: daily, 4L exchange with albumin (use FFP if bleeding or post-biopsy). Continue until anti-GBM antibodies are undetectable, usually ~14 days.
+* **Cyclophosphamide**: oral 2-3 mg/kg/day (reduce for age >55-60 and for eGFR) for ~3 months. IV is used too.
+* **Prednisolone**: 1 mg/kg (max ~60-80 mg) after IV methylpred pulses, wean over ~6 months.
+* PJP prophylaxis, gastric protection, bone protection. The usual.
+* **No maintenance needed** for anti-GBM alone. Double positives get AAV-type maintenance.
+</div>
+<br>
+
+* Rituximab instead of (or added to) CYC: case series only, but reasonable if CYC is a problem (fertility (would need to be very high doses already tbh), intolerance).
+* **When not to treat the kidney:** dialysis-dependent + 100% crescents on biopsy + no lung haemorrhage. In Levy's cohort none of these patients came off dialysis. Treat if there's lung involvement regardless, as that's what kills people.
+* Follow anti-GBM levels until negative. Stop PEX when they're gone, not on a fixed day.In very high levels this might be mathematically tricky and take several weeks - discuss.
+
+### Imlifidase
+
+* An enzyme (from *Strep pyogenes*) that cleaves IgG within hours, including anti-GBM antibodies. Already used for desensitisation in transplant.
+* [GOOD-IDES-01](https://pubmed.ncbi.nlm.nih.gov/35260419/): 15 patients with severe disease (10 on dialysis). Antibodies gone at 6 hours. 67% dialysis independent at 6 months vs 18% in historical controls.
+* Single arm, small, but the biggest step forward in this disease in decades. A phase 3 RCT is underway.
+* Not yet standard or easily available. Worth knowing for the exam and the future.
+
+## Transplant
+
+* Wait until antibodies have been negative for at least 6 months before transplanting.
+* Recurrence is rare once antibody negative.
+* Alport patients: see above, and monitor for de novo anti-GBM post-tx.
+
+## Trials and key studies
+
+No large RCTs, it's too rare. Most of what we do comes from cohorts.
+
+| Study | Year | Population | Result (1 line) | So what? |
+|---|---|---|---|---|
+| [Levy et al](https://pubmed.ncbi.nlm.nih.gov/11388816/) | 2001 | 71 patients, Hammersmith, PEX + CYC + pred | Creat <500: 95% kidney survival at 1 yr. Dialysis-dependent: 8%. Dialysis + 100% crescents: 0% | Severity at presentation predicts everything. Treat early. |
+| [McAdoo et al](https://pubmed.ncbi.nlm.nih.gov/28506760/) | 2017 | 37 double positives vs 568 AAV and 41 anti-GBM | Double positives present like anti-GBM (severe kidney, lungs) but relapse like ANCA | Treat acutely like anti-GBM, maintain like AAV |
+| [GOOD-IDES-01](https://pubmed.ncbi.nlm.nih.gov/35260419/) | 2022 | 15 severe anti-GBM, imlifidase + standard care | 67% dialysis independent at 6 months vs 18% historical | Promising. Awaiting phase 3. |
+
+<div class = "green">
+**Local tips**
+
+* Call the on-call apheresis team (haem) early, before the biopsy result if the serology is back. PEX needs a line, a machine, and a nurse. provided over weekends for this indication
+* Ask the lab to expedite anti-GBM and ANCA. They will if you ring.
+* Biopsy and PEX timing: if biopsying, try to do it before starting PEX or use FFP replacement afterwards to reduce bleeding risk.
+* PEX and apheresis referral protocols are on the KHS intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* Anti-GBM disease treatment standard ([McAdoo et al, NDT, 2025](https://pubmed.ncbi.nlm.nih.gov/40973182/))
+* Anti-GBM disease: variant forms and underlying mechanisms ([Kuang et al, KI, 2026](https://pubmed.ncbi.nlm.nih.gov/42167600/))
+* [KDIGO 2021 glomerular diseases guideline](https://kdigo.org/guidelines/gd/)
+* See also [ANCA](anca.html) for the double positives

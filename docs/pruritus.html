@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>CKD-associated pruritus</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">CKD-associated pruritus</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>Common and under-recognised. About 1 in 3 HD patients is at least
+moderately bothered by itch (DOPPS), and severe itch is linked to worse
+sleep, mood and survival. Ask about it, because patients often don’t
+mention it.</li>
+<li>Score it (worst itch numeric rating scale, 0-10) so you can tell if
+treatment works.</li>
+<li>Basics first: treat dry skin, check dialysis adequacy, phosphate and
+PTH, and look for other causes.</li>
+<li>Gabapentinoids at low doses work for many.</li>
+<li>Difelikefalin (IV after HD) is the first drug designed for it
+(KALM-1), and it’s PBS funded.</li>
+<li>Antihistamines don’t really work, other than to help sleep.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="why-do-they-itch" class="section level2">
+<h2>Why do they itch?</h2>
+<p>Not fully understood, and probably several things at once:</p>
+<ul>
+<li><strong>Immune dysregulation and inflammation</strong> (Th1
+cytokines, IL-2, IL-31)</li>
+<li><strong>Opioid imbalance:</strong> too much mu-opioid activity
+relative to kappa-opioid activity. This is why kappa agonists
+(difelikefalin, nalfurafine) work</li>
+<li><strong>Xerosis</strong> (dry skin), extremely common in CKD</li>
+<li><strong>Neuropathy:</strong> uraemic and diabetic small fibre
+neuropathy</li>
+<li><strong>Mineral metabolism:</strong> high phosphate, high PTH and
+calcium deposition probably contribute in some</li>
+</ul>
+</div>
+<div id="assessment" class="section level2">
+<h2>Assessment</h2>
+<ul>
+<li><strong>Worst itch NRS</strong> (0-10) over the past 24 hours, or
+the 5-D itch scale.</li>
+<li>Impact on sleep, mood and quality of life.</li>
+<li><strong>Examine the skin:</strong> xerosis, excoriations, prurigo
+nodularis, lichenification.</li>
+<li><strong>Rule out other causes:</strong></li>
+</ul>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cause</th>
+<th>Clues</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Drugs</td>
+<td>Opioids, new medications, contrast</td>
+</tr>
+<tr class="even">
+<td>Cholestasis</td>
+<td>LFTs, hep B/C</td>
+</tr>
+<tr class="odd">
+<td>Scabies</td>
+<td>Burrows, family members itchy, worse at night</td>
+</tr>
+<tr class="even">
+<td>Bullous pemphigoid</td>
+<td>Elderly, blisters (DPP-4 inhibitors are a trigger)</td>
+</tr>
+<tr class="odd">
+<td>Dermatological disease</td>
+<td>Eczema, psoriasis, contact dermatitis (tapes, dressings)</td>
+</tr>
+<tr class="even">
+<td>Iron deficiency, thyroid, haematological</td>
+<td>Check iron studies, TSH, FBC</td>
+</tr>
+<tr class="odd">
+<td>Malignancy</td>
+<td>Lymphoma, especially with B symptoms</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="treatment-ladder" class="section level2">
+<h2>Treatment ladder</h2>
+<div class="blue">
+<p><strong>1. Skin care (everyone)</strong></p>
+<ul>
+<li>Emollients at least twice a day, ideally high lipid content</li>
+<li>Short lukewarm showers, soap substitutes, pat dry</li>
+<li>Short nails, cotton clothes, cool bedroom</li>
+</ul>
+<p><strong>2. Optimise the basics</strong></p>
+<ul>
+<li>Dialysis adequacy (Kt/V)</li>
+<li>Phosphate, calcium and PTH</li>
+<li>Anaemia and iron</li>
+</ul>
+<p><strong>3. Topicals for localised itch</strong></p>
+<ul>
+<li>Menthol or camphor creams, capsaicin</li>
+</ul>
+<p><strong>4. Gabapentinoids</strong></p>
+<ul>
+<li>Gabapentin 100 mg after each HD session (or 100 mg at night in
+non-dialysis CKD), up to ~300 mg.</li>
+<li>Pregabalin 25-75 mg after HD as an alternative.</li>
+<li>Watch for drowsiness, dizziness and falls. Start low, they
+accumulate.</li>
+</ul>
+<p><strong>5. Difelikefalin</strong></p>
+<ul>
+<li>Peripherally acting kappa-opioid agonist. 0.5 µg/kg IV at the end of
+each HD session.</li>
+<li>About half of patients had a ≥3 point drop in itch score vs about
+30% with placebo (KALM-1).</li>
+<li>Side effects: diarrhoea, dizziness, vomiting. Not centrally acting,
+so little sedation.</li>
+<li>PBS funded for HD patients with moderate to severe pruritus. Check
+the current PBS criteria (see the <a href="pbs.html">PBS cheat
+sheet</a>).</li>
+</ul>
+<p><strong>6. Other options</strong></p>
+<ul>
+<li>Narrowband UVB phototherapy (dermatology). The RCT evidence is
+weak.</li>
+<li>Sertraline (small trials)</li>
+<li>Nalfurafine (an oral kappa agonist, only approved in Japan)</li>
+</ul>
+</div>
+<p><br></p>
+<ul>
+<li><strong>Transplant</strong> usually cures it.</li>
+<li>Severe secondary hyperparathyroidism with refractory itch sometimes
+improves after parathyroidectomy.</li>
+<li>In non-dialysis CKD and conservative care, emollients and low-dose
+gabapentin are the mainstays.</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result (1 line)</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21668425/">Ko et al,
+NB-UVB</a></td>
+<td>2011</td>
+<td>Refractory uraemic pruritus</td>
+<td>Narrowband UVB didn’t significantly reduce itch intensity vs
+control</td>
+<td>Phototherapy evidence is weak</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/22909343/">Solak et
+al</a></td>
+<td>2012</td>
+<td>40 HD patients, crossover</td>
+<td>Gabapentin and pregabalin both improved itch and neuropathic
+pain</td>
+<td>Gabapentinoids work</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31702883/">KALM-1</a></td>
+<td>2020</td>
+<td>378 HD patients with moderate to severe itch</td>
+<td>Difelikefalin: ≥3 point improvement in 49% vs 28% placebo</td>
+<td>First targeted drug for CKD-aP</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/33604539/">DOPPS
+pruritus</a></td>
+<td>2021</td>
+<td>International HD cohort</td>
+<td>37% at least moderately bothered. Extreme itch linked to higher
+mortality (HR 1.24), CV and infection events</td>
+<td>Ask, and take it seriously</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>Add an itch score to the HD unit’s routine patient-reported symptom
+review, so it gets picked up.</li>
+<li>Write gabapentin as <strong>post-dialysis</strong> dosing on HD
+days. A daily dose in an anuric patient accumulates fast.</li>
+<li>Refer to dermatology for phototherapy or if the rash doesn’t look
+like CKD-aP.</li>
+<li>Pruritus and symptom management protocols are on the KHS intranet
+site. The <strong>KHS Kidney Supportive Care handbook</strong> there is
+well worth a read too.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li>Uremic pruritus review (<a
+href="https://pubmed.ncbi.nlm.nih.gov/24402092/">Mettang &amp; Kremer,
+KI, 2015</a>)</li>
+<li>See also <a href="conservative.html">Conservative care</a>, <a
+href="renalbone.html">Ca2+ &amp; PO4</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

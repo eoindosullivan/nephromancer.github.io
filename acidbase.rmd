@@ -1,0 +1,154 @@
+---
+title: "H+ & HCO3"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+
+<div class = "blue">
+**TLDR**
+
+* Do it the same way every time. pH -> primary process -> is compensation appropriate -> anion gap (corrected for albumin) -> delta ratio -> urine if NAGMA. 
+* An abnormal compensation **is** a second disorder, not a "partial" one.
+* Always correct the AG for albumin. Our ward patients are all hypoalbuminaemic and you'll miss a HAGMA otherwise.
+* IV bicarbonate fixes the numbers, not the mortality (BICARICU-2). Oral bicarb in CKD is meh, treat the really low ones.
+</div>
+<br>
+
+## The stepwise approach
+
+1. **pH**: acidaemia (<7.35) or alkalaemia (>7.45)? A normal pH does not mean a normal gas.
+2. **Primary process**: follow the HCO3 and pCO2. Which one explains the pH?
+3. **Compensation**: is it what you'd expect? (table below)
+4. **Anion gap**: Na - (Cl + HCO3). Correct for albumin.
+5. **Delta ratio**: if HAGMA, is there something else hiding?
+6. **Osmolar gap**: if HAGMA and no obvious cause.
+7. **Urine**: urine AG / osmolar gap for NAGMA, urine Cl for metabolic alkalosis.
+
+## Expected compensation
+
+| Primary disorder | Expected compensation |
+|---|---|
+| Metabolic acidosis | pCO2 = 1.5 x HCO3 + 8 (±2), aka **Winter's**. Also, pCO2 ≈ last two digits of pH as a quick check |
+| Metabolic alkalosis | pCO2 rises ~0.7 per 1 mmol/L rise in HCO3 (rarely goes much above 55) |
+| Acute respiratory acidosis | HCO3 up 1 per 10 mmHg rise in pCO2 |
+| Chronic respiratory acidosis | HCO3 up 4 per 10 mmHg rise in pCO2 |
+| Acute respiratory alkalosis | HCO3 down 2 per 10 mmHg drop in pCO2 |
+| Chronic respiratory alkalosis | HCO3 down 5 per 10 mmHg drop in pCO2 |
+
+* Compensation (almost) never overshoots. If the pH is on the "other side", there are two processes.
+* Renal compensation takes 3-5 days. Your COPD patient with a chronic HCO3 of 34 who gets intubated and "normalised" to a pCO2 of 40 is now metabolically alkalotic. 
+
+## Anion gap
+
+* AG = Na - (Cl + HCO3). Normal ~ 8-12 without K (check your own lab's range, analysers vary a fair bit).
+* **Albumin correction:** add 2.5 for every 10 g/L albumin below 40. 
+  + e.g. AG 12, albumin 20 -> corrected AG = 17. That's a HAGMA.
+* Low AG: hypoalbuminaemia, paraproteinaemia (IgG myeloma, cationic proteins), lithium toxicity, bromide. A low AG is a free clue for myeloma, so be suss.
+
+**HAGMA: GOLDMARK**
+
+* **G**lycols (ethylene, propylene. Think of the lorazepam infusion in ITU)
+* **O**xoproline (pyroglutamic acid: paracetamol, malnourished, female, sepsis, CKD. Increasingly recognised and very easy to miss.)
+* **L**-lactate
+* **D**-lactate (short bowel, bacterial overgrowth. The standard lactate assay won't pick it up)
+* **M**ethanol
+* **A**spirin
+* **R**enal failure (usually only once GFR <15-20ish; before that it's mostly NAGMA)
+* **K**etones (including euglycaemic DKA on SGLT2i. Glucose may be totally normal, so check ketones)
+
+**Delta ratio** = (AG - 12) / (24 - HCO3)
+
+| Delta ratio | Interpretation |
+|---|---|
+| <0.4 | Pure NAGMA |
+| 0.4-0.8 | Mixed HAGMA + NAGMA (renal failure, DKA after saline) |
+| 1-2 | Pure HAGMA (lactate ~1.6, DKA closer to 1 due to urinary ketone loss) |
+| >2 | HAGMA + metabolic alkalosis (vomiting) or pre-existing compensated respiratory acidosis |
+
+**Osmolar gap** = measured osm - (2Na + glucose + urea). All in mmol/L. >10 is abnormal, >20 should make you think toxic alcohol. A normal gap does not exclude late ethylene glycol / methanol once metabolised, as by then the AG is up instead. Low threshold to ring tox and the ITU about dialysis.
+
+## NAGMA
+
+Is the kidney the problem or the response?
+
+* **GI loss** (diarrhoea, fistulas, ileal conduit): the kidney responds appropriately with big NH4+ excretion.
+* **Kidney** (RTA, early CKD): can't make enough NH4+.
+* **Iatrogenic**: lots of 0.9% saline. Very common and mostly harmless.
+
+**Urine anion gap** = (Na + K) - Cl
+
+* Negative (Cl high, because NH4Cl being excreted) = kidney working = GI.
+* Positive = not excreting NH4+ = RTA.
+* Breaks down with ketones, hippurate (toluene), high bicarbonaturia, or urine Na <20 (volume depleted). In those, use the urine osmolar gap.
+
+**Urine osmolar gap** = measured uOsm - (2(Na + K) + urea + glucose). Half of this ≈ urine NH4+. NH4+ >40 mmol/L-ish = appropriate.
+
+### RTA
+
+| | Type 1 (distal) | Type 2 (proximal) | Type 4 (hypoaldo) |
+|---|---|---|---|
+| Defect | Can't secrete H+ | Can't reabsorb HCO3 | Low aldo or aldo resistance |
+| K | Low | Low (worse with bicarb Rx) | **High** |
+| Urine pH | >5.5 always | <5.5 once HCO3 below threshold | Usually <5.5 |
+| Stones / nephrocalcinosis | Yes (low citrate) | No | No |
+| HCO3 dose needed | Modest (1-2 mmol/kg/day) | Huge (10-15 mmol/kg/day) | Often just fix K |
+| Classic causes | Sjogrens, lupus, amphotericin, lithium, hereditary | Myeloma light chains, tenofovir, ifosfamide, acetazolamide, Fanconi | Diabetes (hyporeninaemic hypoaldo), ACEi/ARB/MRA, trimethoprim, CNIs, heparin |
+
+* Type 4 is by far the most common one you'll see. It's the diabetic with eGFR 35 and a K of 5.8 on an ACEi.
+* Proximal RTA in an older patient? Think myeloma. Check SFLC and urine for glycosuria with normal BSL, phosphaturia, aminoaciduria (Fanconi).
+* Tacrolimus causes a type 4-like picture in transplant. Trimethoprim (cotrim prophylaxis) adds to it via amiloride-like ENaC block.
+
+## Metabolic alkalosis
+
+Needs two things: something to generate it and something stopping the kidney fixing it (volume depletion, hypoK, hypoCl, aldo).
+
+**Urine Cl** is the key test (urine Na is unreliable here because bicarbonaturia drags Na out).
+
+* **Urine Cl <20** = Cl responsive. Vomiting, NG losses, post-diuretic, contraction. Give saline (and KCl).
+* **Urine Cl >20 + HTN** = mineralocorticoid excess. See the [K page](K.html) for primary hyperaldo, Liddles, licorice, etc.
+* **Urine Cl >20 + normal/low BP** = current diuretics, Bartter, Gitelman (hypoMg, hypocalciuria). Diuretic and laxative abuse are much more common than Bartter or Gitelman, so a urine diuretic screen is worth doing.
+
+Don't forget milk-alkali (calcium carbonate supplements + AKI + hyperCa). It's making a comeback with all the OTC calcium.
+
+## Bicarbonate in CKD
+
+* KDIGO 2024 suggests considering treatment (drugs +/- diet) to stop the HCO3 drifting below ~18. Above that the evidence is thin.
+* Sodibic 840mg = 10 mmol of HCO3 per capsule. Typical start 1-2 caps bd. Watch Na load, BP, oedema.
+* Fruit & veg (base-producing diet) works about as well as bicarb in small trials and may help BP. Watch the K though.
+* Summary of the trials below: the small, open-label ones were positive, and the bigger, blinded ones weren't. probably best to just treat the really acidotic (<18?), don't stress over 20-22.
+
+## IV bicarbonate in AKI / ITU
+
+* BICAR-ICU (2018) showed nothing overall but a hint of benefit in the AKI subgroup. BICARICU-2 went and tested exactly that group and found no mortality benefit.
+* It did reduce/delay dialysis though (KRT 35% vs 50%). Price is extra fluid and some hyperNa.
+* reasonable as a bridge in the acidotic AKI patient to buy time or maybe avoid dialysis. Not a mortality drug. 8.4% is hypertonic (1 mmol/mL), so it's a sodium load too.
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [de Brito-Ashurst](https://pubmed.ncbi.nlm.nih.gov/19608703/) | 2009 | 134 CKD4, HCO3 16-20, single centre, open label | Slower eGFR decline, fewer reaching ESKD | Started the whole thing. Small and unblinded. |
+| [UBI](https://pubmed.ncbi.nlm.nih.gov/31598912/) | 2019 | 740 CKD3-5, Italy, open label | Slower creatinine doubling with bicarb | Supportive but open label |
+| [BiCARB](https://pubmed.ncbi.nlm.nih.gov/32568065/) | 2020 | 300 aged 60+, CKD4-5, HCO3 <22, placebo-controlled | No benefit on physical function, more AEs | Don't bother in the mildly acidotic elderly |
+| [VALOR-CKD](https://journals.lww.com/jasn/abstract/2024/03000/valor_ckd__a_multicenter,_randomized,_double_blind.7.aspx) | 2024 | 1480 CKD, eGFR ~29, HCO3 ~17.5, veverimer vs placebo | No difference in CKD progression (HR 0.99) | Placebo arm HCO3 stayed ~21, so poor separation. Question still open, drug is dead. |
+| [Preserve-Transplant](https://pubmed.ncbi.nlm.nih.gov/36708734/) | 2023 | 240 tx recipients >1 yr post, HCO3 ≤22, placebo-controlled, 2 years | No difference in eGFR slope despite HCO3 going up | No need to chase HCO3 in tx for graft function |
+| [BICAR-ICU](https://pubmed.ncbi.nlm.nih.gov/29910040/) | 2018 | 389 ITU, pH ≤7.2 | No difference overall, signal in AKI stratum | Hypothesis generating |
+| [BICARICU-2](https://jamanetwork.com/journals/jama/fullarticle/2840824) | 2025 | 640 ITU, pH ≤7.2 & AKI stage 2-3 | 90-day mortality 62.1% vs 61.7%, less KRT (35% vs 50%) | Not a mortality drug, may delay/avoid dialysis |
+
+<div class = "green">
+**Local tips**
+
+* VBG is fine for HCO3 and pH in most ward patients. Spare them the ABG unless you need the pO2 or they're shocked.
+* Lab-reported AG ranges differ between Pathology Queensland and private labs. Check which reference range you're using before calling a HAGMA.
+
+</div>
+<br>
+
+## Key papers & resources
+
+* [KDIGO 2024 CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/), metabolic acidosis section
+* Metabolic acidosis: pathophysiology, diagnosis and management ([Kraut & Madias, Nat Rev Nephrol, 2010](https://pubmed.ncbi.nlm.nih.gov/20308999/))
+* [Pyroglutamate acidosis 2023: a review of 100 cases. Clin Med 2024](https://pubmed.ncbi.nlm.nih.gov/38431210/)

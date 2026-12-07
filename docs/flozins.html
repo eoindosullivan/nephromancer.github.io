@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Flozins (SGLT2 inhibitors)</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Flozins (SGLT2 inhibitors)</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>Probably the biggest thing to happen to CKD since ACEi. Kidney and
+heart protection, with or without diabetes.</li>
+<li>Start if eGFR ≥20 and they have albuminuria, diabetes or HF. Keep
+going until dialysis or transplant. Probably ok to continue, but no good
+evidence just yet, so proceed with caution until then.</li>
+<li>The eGFR dip in the first few weeks is the drug working.
+<strong>Don’t stop it.</strong></li>
+<li>Sick day rules every time you prescribe. Euglycaemic DKA is rare,
+but nasty and easy to miss, as the glucose can be normal. stop pre
+surgery.</li>
+<li>They lower K slightly , uric acid and help Na in SIADH. Nice
+bonus.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="how-they-work-the-nephrology-version" class="section level2">
+<h2>How they work (the nephrology version)</h2>
+<ul>
+<li>Block Na-glucose reabsorption in the proximal tubule -&gt; more Na
+reaches the macula densa -&gt; <strong>tubuloglomerular
+feedback</strong> switches on -&gt; afferent arteriole constricts -&gt;
+intraglomerular pressure drops.</li>
+<li>Basically the opposite end of the glomerulus to ACEi (which dilate
+the efferent). Together they’re additive.</li>
+<li>That pressure drop is why eGFR dips early, and why it protects the
+kidney long term.</li>
+<li>Other bits: mild natriuresis and osmotic diuresis, less proximal
+tubule O2 demand, ketones as a fuel, raised EPO (Hb goes up a bit),
+lower uric acid.</li>
+<li>Glucose lowering is weak once eGFR is &lt;45, but the kidney and
+heart benefit isn’t. Don’t stop it because “it won’t work for their
+sugars”.</li>
+</ul>
+</div>
+<div id="who" class="section level2">
+<h2>Who</h2>
+<p>KDIGO 2024 in a nutshell:</p>
+<ul>
+<li><strong>T2D + CKD, eGFR ≥20</strong> -&gt; yes</li>
+<li><strong>CKD without diabetes, eGFR ≥20, with ACR ≥ ~20
+mg/mmol</strong> -&gt; yes</li>
+<li><strong>Heart failure</strong> (any EF), regardless of ACR -&gt;
+yes</li>
+<li>CKD with eGFR 20-45 and lower ACR -&gt; reasonable, weaker
+evidence</li>
+<li>Once started, continue below eGFR 20 until dialysis or transplant if
+tolerated</li>
+</ul>
+<p><strong>Grey zones / not well studied</strong></p>
+<ul>
+<li>Kidney transplant: mostly observational data, looks safe and
+probably helpful. Many units now use them, especially for PTDM, HF or
+proteinuria. RCTs ongoing.</li>
+<li>Dialysis: RENAL LIFECYCLE (dapagliflozin in advanced CKD, dialysis
+and transplant) is underway. Watch this space.</li>
+<li>ADPKD: excluded from the big trials. Theoretical concern about
+vasopressin (more water excretion -&gt; more ADH -&gt; cyst growth). Not
+routinely used.</li>
+<li>Type 1 diabetes: DKA risk much higher. Only with endocrinology on
+board.</li>
+<li>Active immunosuppression for GN: excluded or under-represented in
+trials. Once the acute storm has passed and they have residual
+proteinuria, I use them.</li>
+</ul>
+</div>
+<div id="starting" class="section level2">
+<h2>Starting</h2>
+<ul>
+<li>Dapagliflozin 10 mg or empagliflozin 10 mg daily. No titration
+needed for the kidney.</li>
+<li>Check eGFR at 2-4 weeks if you’re nervous, but <strong>expect a dip
+of ~3-5 mL/min</strong>. Only worry if it falls &gt;30%, then look for
+volume depletion or another cause (e.g. too much diuretic).</li>
+<li>Elderly on big diuretic doses: consider cutting the loop dose first,
+they may get a bit dry.</li>
+<li>On insulin or a sulfonylurea: may need to reduce to avoid hypos
+(talk to the GP or endo).</li>
+</ul>
+</div>
+<div id="safety" class="section level2">
+<h2>Safety</h2>
+<div class="blue">
+<p><strong>Sick day rules (SADMANS).</strong> Stop if vomiting,
+diarrhoea, not eating and drinking, or acutely unwell:
+<strong>S</strong>ulfonylureas, <strong>A</strong>CEi,
+<strong>D</strong>iuretics, <strong>M</strong>etformin,
+<strong>A</strong>RBs, <strong>N</strong>SAIDs, <strong>S</strong>GLT2i.
+Restart once eating and drinking normally for 24-48 hrs.</p>
+</div>
+<p><br></p>
+<ul>
+<li><strong>Euglycaemic DKA</strong> is the one to know about. Triggers:
+surgery, fasting, acute illness, low-carb/keto diets, alcohol, insulin
+dose reduction. Glucose may be &lt;14. Check ketones in any unwell
+patient on a flozin with a HAGMA (see <a href="acidbase.html">H+ &amp;
+HCO3</a>).</li>
+<li><strong>Surgery / procedures</strong>: withhold beforehand and until
+eating and drinking normally. Follow the current ADS/ANZCA periop
+guidance and the KHS intranet protocol (usually withheld 2-3 days
+before).</li>
+<li><strong>Genital mycotic infections</strong>: common-ish, mostly
+mild. Hygiene advice upfront saves a lot of grief. Fournier’s gangrene
+is rare but real.</li>
+<li><strong>Volume depletion</strong>, mainly in the elderly on
+diuretics.</li>
+<li>Amputation signal was canagliflozin-specific (CANVAS) and not seen
+in later trials.</li>
+</ul>
+</div>
+<div id="bonus-effects" class="section level2">
+<h2>Bonus effects</h2>
+<ul>
+<li>Lower K and less hyperK on RAASi/MRA, which helps you keep those
+going (see <a href="K.html">K</a>)</li>
+<li>Raise Na in SIADH, a useful add-on (see <a
+href="na.html">Na</a>)</li>
+<li>Raise Mg a bit, handy in the tac-treated transplant patient (see <a
+href="mg.html">Mg</a>)</li>
+<li>Hb goes up by ~0.5-1 g/dL and may reduce ESA needs. Don’t mistake it
+for polycythaemia.</li>
+<li>Uric acid falls</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/30990260/">CREDENCE</a></td>
+<td>2019</td>
+<td>4401 T2D + albuminuric CKD (eGFR 30-90)</td>
+<td>Canagliflozin cut kidney failure/doubling creat/renal or CV death by
+30%</td>
+<td>The first kidney outcome trial. Stopped early for benefit.</td>
+</tr>
+<tr class="even">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/32970396/">DAPA-CKD</a></td>
+<td>2020</td>
+<td>4304 CKD (eGFR 25-75, albuminuria), ~1/3 no diabetes</td>
+<td>Dapagliflozin cut kidney outcomes by ~39%, and death too</td>
+<td>Works without diabetes</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/37314722/">EMPA-KIDNEY</a></td>
+<td>2023</td>
+<td>6609 CKD, eGFR 20-45 (any ACR) or 45-90 with ACR ≥200 mg/g</td>
+<td>Empagliflozin cut kidney progression or CV death by 28%</td>
+<td>Widest CKD population, down to eGFR 20</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36351458/">SMART-C
+meta-analysis</a></td>
+<td>2022</td>
+<td>13 trials, ~90,000 people</td>
+<td>Kidney progression down ~37%, similar with or without diabetes</td>
+<td>Class effect, regardless of diabetes</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/36041474/">HF
+meta-analysis</a></td>
+<td>2022</td>
+<td>5 trials (DAPA-HF, EMPEROR-Reduced/Preserved, DELIVER, SOLOIST)</td>
+<td>Fewer CV deaths and HF hospitalisations across the EF range</td>
+<td>Any HF = flozin</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/39453837/">EMPA-KIDNEY
+long-term</a></td>
+<td>2025</td>
+<td>4891 followed up for 2 years after the trial stopped</td>
+<td>Benefit persisted after stopping the drug (overall HR 0.79)</td>
+<td>Legacy effect, every year on it counts. Start early.</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/40470996/">CONFIDENCE</a></td>
+<td>2025</td>
+<td>~800 T2D + CKD, finerenone vs empagliflozin vs both</td>
+<td>Combination cut ACR ~30% more than either alone, no safety
+surprises</td>
+<td>Start both together rather than one at a time</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>Check the current PBS criteria for the CKD indication before
+prescribing (see the <a href="pbs.html">PBS cheat sheet</a>). DO IT
+YOURSELF, dont ask the GP to do your job for you, start the meds
+today.</li>
+<li>Write the sick day rules into the clinic letter and send to patient.
+Most patients haven’t heard of them.</li>
+<li>Pre-op clinics sometimes miss these. If your patient is booked for
+surgery, flag it.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li><a
+href="https://kdigo.org/guidelines/ckd-evaluation-and-management/">KDIGO
+2024 CKD guideline</a></li>
+<li>See also <a href="DKD.html">DKD</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

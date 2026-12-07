@@ -1,0 +1,137 @@
+---
+title: "Peritoneal dialysis"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* PD is a great first dialysis option for a lot of people. It keeps them at home, is gentler  and tends to preserve residual kidney function. 
+* Cloudy bag = peritonitis until proven otherwise. Send the effluent for cell count and culture (in blood culture bottles), then start intraperitoneal (IP) antibiotics covering gram positives and gram negatives straight away & antifungal cover.
+* Residual kidney function is gold. Protect it: avoid nephrotoxins, keep the RAASi, and use diuretics for volume.
+* Adequacy is about the person (symptoms, volume, nutrition, wellbeing), not chasing a Kt/V number (ADEMEX, ISPD 2020).
+* Constipation causes more catheter problems than anything else. Fix the bowels first. 2-3 /day silky smooth.
+</div>
+<br>
+
+## Who is it for?
+
+Almost anyone who wants it and can do it, or has someone to help (assisted PD).
+
+**Real contraindications are few**
+
+* Extensive abdominal adhesions or a "hostile abdomen"
+* No ability to do it and no one to help
+* Known pleuroperitoneal leak
+
+**Relative (think about it, discuss with the PD team)**
+
+* Large hernias (repair first, often at catheter insertion)
+* Big polycystic kidneys
+* Obesity, stomas, recent abdominal surgery
+* Severe lung disease (raised intra-abdominal pressure)
+* Housing, storage space, hygiene
+
+## Modalities
+
+* **CAPD**: manual exchanges, usually 3-4 a day. No machine.
+* **APD**: a cycler overnight, +/- a day dwell. Frees up the day, good for workers and high transporters.
+* **Incremental PD**: start with fewer exchanges if there's good residual function, and step up as it falls. Fewer glucose exposures, less burden, and probably no worse outcomes.
+* **Assisted PD**: a carer, family member or community nurse does the connections. Makes PD possible for frail older patients.
+
+## Solutions
+
+* **Glucose** (1.5%, 2.5%, 4.25%): stronger bags pull more fluid but expose the membrane and the patient to more glucose (weight gain, hyperglycaemia, lipids).
+* **Icodextrin** (Extraneal): for the long dwell (overnight in CAPD, day dwell in APD). Good sustained UF. **Pearl:** its maltose metabolite falsely raises glucose readings on some glucometers (GDH-PQQ strips). People have been given insulin for a "high" sugar and gone hypo. Make sure the ward knows.
+* **Amino acid** (Nutrineal): one bag a day, can help nutrition.
+* **Biocompatible (neutral pH, low GDP) fluids**: may delay anuria and reduce peritonitis (balANZ).
+
+## Prescription & adequacy
+
+* Goal-directed PD (ISPD 2020): agree the goals with the patient. Are they well, euvolaemic, eating, not uraemic, and living the life they want?
+* Total weekly Kt/V ≥1.7 is the traditional minimum, but more isn't better (ADEMEX).
+* **PET** (peritoneal equilibration test) tells you the transport type:
+  + **High transporters** absorb glucose quickly and lose UF on long dwells. Use shorter dwells (APD) and icodextrin for the long dwell.
+  + **Low transporters** need longer dwells, and clearance can be harder once residual function goes.
+* Hypokalaemia is common on PD (often needs a supplement or a more liberal diet). The opposite of HD.
+
+## Peritonitis
+
+<div class = "blue">
+**Diagnosis** (2 of 3, ISPD 2022)
+
+1. Abdominal pain and/or cloudy effluent
+2. Effluent WCC >100/µL with >50% neutrophils (after a dwell of at least 2 hours)
+3. Positive effluent culture
+
+(I think its 200 at MN, will check)
+
+**Workflow**
+
+* Effluent for cell count, gram stain and culture. Inoculate blood culture bottles at the bedside.
+* Start empirical **IP** antibiotics immediately: gram positive cover (vancomycin or a 1st gen cephalosporin) plus gram negative cover (ceftazidime/cefepime or an aminoglycoside). IP beats IV unless they're septic.
+* Antifungal prophylaxis (nystatin or fluconazole) while on antibiotics.
+* Tailor to culture. Duration: **2 weeks** for coagulase-negative staph and culture negative, **3 weeks** for *S. aureus*, gram negatives and enterococcus.
+* Re-check the cell count at day 3-5.
+
+**Catheter out if**
+
+* Refractory: not clearing after 5 days of appropriate antibiotics
+* Fungal peritonitis (remove early)
+* Relapsing or repeat peritonitis with the same organism, or refractory exit site/tunnel infection
+* Polymicrobial gram negatives or anaerobes: think bowel perforation. Get a surgical review.
+</div>
+<br>
+
+* Target unit peritonitis rate ≤0.4 episodes per patient-year (ISPD 2022).
+* Antibiotic prophylaxis before colonoscopy and gynaecological procedures, and drain the abdomen first.
+* Retrain technique after every episode. Most peritonitis is touch contamination.
+
+## Exit site & catheter
+
+* Daily exit site care with a topical antibiotic (mupirocin or gentamicin) at the exit site (ISPD 2023). Honey was no better (HONEYPOT).
+* Exit site infection: redness, pus. Swab, oral antibiotics, at least 2 weeks (3 for *Pseudomonas*).
+* Tunnel infection: often needs the catheter out.
+
+**Mechanical problems**
+
+* **Outflow failure**: constipation (most common, fix it first), catheter migration, omental wrap, fibrin (try heparin in the bag).
+* **Leaks**: pericatheter, abdominal wall, genital. Rest the abdomen or lower the dwell volumes.
+* **Hernias**: repair, then low volume/supine (APD) dwells while it heals.
+* **Hydrothorax**: usually right sided. Pleural fluid glucose much higher than serum is the clue. Stop PD, consider pleurodesis or surgical repair.
+
+## Encapsulating peritoneal sclerosis (EPS)
+
+* Rare but serious. The peritoneum thickens and encases the bowel, causing obstruction and malnutrition.
+* Risk rises with time on PD, and it often presents **after** stopping PD (e.g. after transplant or switching to HD).
+* Suspect it in abdominal pain, vomiting, weight loss and bloody effluent in a long-term PD patient. CT helps.
+* Treatment: nutrition, steroids, tamoxifen (weak evidence), and specialist surgery (enterolysis).
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [ADEMEX](https://pubmed.ncbi.nlm.nih.gov/11961019/) | 2002 | 965 CAPD patients, Mexico | Increasing small solute clearance didn't improve survival | More Kt/V isn't better. Focus on the person |
+| [balANZ](https://pubmed.ncbi.nlm.nih.gov/22440906/) | 2012 | 185 incident PD, ANZ | Biocompatible fluid didn't slow residual function decline on the primary measure, but delayed anuria and reduced peritonitis | Reasonable to use biocompatible fluids |
+| [HONEYPOT](https://pubmed.ncbi.nlm.nih.gov/24119840/) | 2014 | 371 PD patients, ANZ | Exit site honey was no better than nasal mupirocin, and worse in diabetics | Stick with topical antibiotics |
+| [ISPD peritonitis guideline](https://pubmed.ncbi.nlm.nih.gov/35264029/) | 2022 | Guideline | Diagnosis, empirical IP therapy, durations, rate target ≤0.4/yr | The reference for peritonitis |
+| [ISPD prescription recommendations](https://pubmed.ncbi.nlm.nih.gov/32063219/) | 2020 | Guideline | Goal-directed PD over solute targets | Personalise the prescription |
+| [ISPD catheter infection](https://pubmed.ncbi.nlm.nih.gov/37232412/) | 2023 | Guideline | Exit site care, topical antibiotics, treatment of exit/tunnel infections | Daily exit site care with topical antibiotic |
+| [EPS and time on PD](https://pubmed.ncbi.nlm.nih.gov/28676507/) | 2017 | Multinational cohort | EPS risk increases with time on PD | Discuss with long-term PD patients |
+
+<div class = "green">
+**Local tips**
+
+* Get the KPECC/PD team involved early, ideally at the CKD education stage. Training takes a couple of weeks and catheters need time to heal before use.4-6 weeks.
+* After hours peritonitis: the patient should bring the cloudy bag to ED. Send effluent in blood culture bottles, start IP antibiotics per the protocol, and let the ward know, can be tested out of hours always.
+* PD peritonitis, exit site and catheter protocols are on the KHS intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* [ISPD guidelines](https://ispd.org/)
+* See also [HD](HD.html)

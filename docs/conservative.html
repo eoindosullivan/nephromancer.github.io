@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Conservative kidney management &amp; kidney supportive care</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Conservative kidney management &amp; kidney
+supportive care</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>Kidney Supportive Care (KSC), also known as Conservative kidney
+management (CKM - for now, its up against competitors for the acronym)
+is active treatment without dialysis: symptom control, slowing
+progression, planning and support. It is not “doing nothing”.</li>
+<li>In older, frail, multimorbid patients, dialysis may add little or no
+survival (Verberne), and starting it can come with a big loss of
+function (nursing home residents etc, Kurella Tamura).</li>
+<li>Ask the surprise question: “Would I be surprised if this person died
+in the next 12 months?”</li>
+<li>Decisions should be shared and built around what matters to the
+patient. Revisit them over time.</li>
+<li>Kidney supportive care isn’t only for CKM. Dialysis patients with a
+heavy symptom burden need it too.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="who-should-have-the-conversation" class="section level2">
+<h2>Who should have the conversation?</h2>
+<p>Everyone approaching kidney failure should hear about all the
+options: HD, PD, transplant and KSC. It’s especially important for
+people who are:</p>
+<ul>
+<li>Older (especially &gt;80) with significant comorbidity, particularly
+heart disease</li>
+<li>Frail (Clinical Frailty Scale ≥5), cognitively impaired or in
+residential care</li>
+<li>Already struggling with symptoms, function or hospital
+admissions</li>
+<li>Telling you they don’t want dialysis</li>
+<li>Just have the chat, youd be amazed , dont assume anything about
+peoples goals and personal journeys</li>
+</ul>
+</div>
+<div id="prognosis-tools" class="section level2">
+<h2>Prognosis tools</h2>
+<ul>
+<li><strong>Surprise question:</strong> surprisingly useful.</li>
+<li><strong>KFRE:</strong> tells you the risk of reaching kidney
+failure. Many older patients will die before they need dialysis, which
+changes the conversation.Mostly useful to help discharge or deescalate
+risk I find.</li>
+<li><strong>Frailty and function:</strong> Clinical Frailty Scale,
+falls, ADLs.</li>
+<li><strong>Comorbidity:</strong> heart failure and dementia weigh
+heavily in most scenarios.</li>
+</ul>
+</div>
+<div id="the-conversation" class="section level2">
+<h2>The conversation</h2>
+<ul>
+<li>Ask what they know and what matters most to them (being at home,
+avoiding hospital, a family event, staying independent).</li>
+<li>Explain what dialysis would involve in practical terms: 3 sessions a
+week, travel, recovery time, an access operation. Walk them over to the
+unit. Show them real life (people waiting, the machiens etc). Be honest
+and fairminded, no need to colour the tour, some people quite like it,
+some people will run a mile to escape it.</li>
+<li><strong>Best case / worst case</strong> framing helps people picture
+each path.</li>
+<li>Be honest about uncertainty. KSC doesn’t mean dying soon, and many
+people live well for a long time.</li>
+<li>Make it clear that choosing KSC isn’t final, and that they’ll keep
+seeing the team.</li>
+<li>Document it, and complete advance care planning.</li>
+<li>KSC team can help with tricky conversations, chats that need more
+time (translators, big families, cultural elements that just need more
+time to breath than you can give in standard outpatient visit).</li>
+<li>Plan the seeds early, set up the next clinic for the big chat if you
+need to ( e.g. perhaps at an eGFR in the high 20s say : “We will need to
+starting talking about this next year, but lets plant some seeds now
+that we can come back to. Have you thought about what might happen if
+your eGFR results were to drop over the next few years? Should we should
+start talking about your options? what do you think about brining in
+your family next time to explore things a bit”) &lt;-book this before
+the lunch or end of clinic so your not rushing.</li>
+</ul>
+</div>
+<div id="what-ksc-includes" class="section level2">
+<h2>What KSC includes</h2>
+<ul>
+<li><strong>Slowing progression</strong> while it still makes sense: BP,
+RAASi, SGLT2i (see the <a href="CKDchecklist.html">CKD checklist</a>).
+Deprescribe as goals change, but dont just drop everything.</li>
+<li><strong>Fluid:</strong> loop diuretics, often at high doses. Salt
+restriction as tolerated.</li>
+<li><strong>Potassium and acidosis:</strong> binders and bicarbonate for
+comfort and safety, not for numbers’ sake.</li>
+<li><strong>Anaemia:</strong> iron and ESA to help fatigue and
+breathlessness.</li>
+<li><strong>Diet:</strong> liberalise. Avoiding malnutrition matters
+more than strict renal diets at this stage (probably always tbh)</li>
+<li><strong>Symptom review</strong> at every visit (IPOS-Renal is a good
+tool KSC team use).</li>
+</ul>
+</div>
+<div id="symptom-management" class="section level2">
+<h2>Symptom management</h2>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Symptom</th>
+<th>Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Itch</td>
+<td>See the <a href="pruritus.html">Pruritus</a> page</td>
+</tr>
+<tr class="even">
+<td>Pain</td>
+<td>Paracetamol first. If opioids are needed, avoid morphine, codeine
+and tramadol (accumulate). Low-dose hydromorphone, or
+fentanyl/buprenorphine patches</td>
+</tr>
+<tr class="odd">
+<td>Nausea</td>
+<td>Low-dose haloperidol (0.5 mg) or reduced-dose metoclopramide. Check
+for constipation and uraemia</td>
+</tr>
+<tr class="even">
+<td>Breathlessness</td>
+<td>Diuretics if fluid, treat anaemia, low-dose opioid for refractory
+breathlessness, a fan</td>
+</tr>
+<tr class="odd">
+<td>Restless legs</td>
+<td>Correct iron deficiency, low-dose gabapentin (25mg), avoid triggers
+(antihistamines, antidepressants)</td>
+</tr>
+<tr class="even">
+<td>Fatigue, low mood</td>
+<td>Treat anaemia, screen for depression, sleep hygiene, exercise as
+tolerated</td>
+</tr>
+<tr class="odd">
+<td>Insomnia</td>
+<td>Look for itch, RLS, pain and sleep apnoea first</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="end-of-life" class="section level2">
+<h2>End of life</h2>
+<ul>
+<li>Anticipatory medications for pain, breathlessness, agitation, nausea
+and secretions, chosen and dosed for kidney failure. involve KSC,
+palliative care early</li>
+<li>Talk about place of death early and plan for it.</li>
+<li><strong>Stopping dialysis</strong> is a legitimate choice. Death
+usually follows within ~10 -14 days, depending on residual function.
+Good symptom control and family support are what matters.</li>
+<li>Look after the family, and the staff who knew the patient for
+years.</li>
+</ul>
+</div>
+<div id="key-studies" class="section level2">
+<h2>Key studies</h2>
+<p>There are no RCTs comparing CKM and dialysis. Most of what we know
+comes from observational cohorts, with the usual selection bias.</p>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Study</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19828531/">Kurella Tamura
+et al</a></td>
+<td>2009</td>
+<td>US nursing home residents starting dialysis</td>
+<td>At 12 months, 58% had died and only 13% had kept their pre-dialysis
+function</td>
+<td>Dialysis doesn’t restore function in the frail</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/26757465/">Tangri et al,
+KFRE</a></td>
+<td>2016</td>
+<td>721,357 people with CKD, 30 countries</td>
+<td>KFRE accurately predicts kidney failure risk at 2 and 5 years</td>
+<td>Use it to frame the timing of discussions</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/26988748/">Verberne et
+al</a></td>
+<td>2016</td>
+<td>311 older patients choosing CKM or dialysis, Netherlands</td>
+<td>Dialysis survival advantage overall, but none statistically in those
+≥80, and smaller with comorbidity</td>
+<td>CKM is a reasonable option for many older patients</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/33564418/">Ramspek et
+al</a></td>
+<td>2021</td>
+<td>Older patients on dialysis or CKM</td>
+<td>Developed and validated mortality prediction for both pathways</td>
+<td>Prognostic tools are getting better</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>In Queensland, document wishes in a <strong>Statement of
+Choices</strong> and encourage an <strong>Advance Health
+Directive</strong> and an enduring power of attorney.</li>
+<li>Refer early to the kidney supportive care team. They’re happy to see
+people well before the end of life.</li>
+<li>Read the <strong>KHS Kidney Supportive Care handbook</strong> on the
+KHS intranet site. It covers symptom management, prescribing in kidney
+failure, and end of life care locally.</li>
+<li>The <a
+href="https://stgrenal.org.au/for-health-professionals/our-services/renal-supportive-care/">St
+George kidney supportive care resources</a> are excellent, including
+symptom management guides.</li>
+<li>Kidney supportive care and end of life protocols are on the KHS
+intranet site.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li>See also <a href="pruritus.html">Pruritus</a>, <a
+href="CKDchecklist.html">CKD checklist</a>, <a
+href="edu.html">Educational resources</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

@@ -11,7 +11,7 @@ output:
 # Iron
 
 * Screen annually in CKD G3, biannually in CKD G4
-* Investigate  - EPO def is dx of exclusion. "possible"" in eGFR <60, "probable" in <30
+* Investigate: EPO def is dx of exclusion. "possible"" in eGFR <60, "probable" in <30
 
 #### Iron studies
 
@@ -20,7 +20,7 @@ output:
   + TSATS and ferritin ( if above not available or thalassaemia)
   + Ferritin & CRP
   + PTH & TFT ( can contribute to iron def)
-  + Consider - b12/folate/haemolysis/plasma&urine electrophroesis, hb electrophoresis, LTC & Marrow
+  + Consider: b12/folate/haemolysis/plasma&urine electrophroesis, hb electrophoresis, LTC & Marrow
   + Scopes etc
   
 #### Iron repletion
@@ -31,7 +31,7 @@ output:
 
 #### Oral iron is viable in mild CKD
 
--   Interestingly alternate day dosing is higher in absorbtion to daily dosing per [Lancet haematology](https://www.thelancet.com/journals/lanhae/article/PIIS2352-3026(17)30182-5/fulltext)
+-   Interestingly alternate day dosing is higher in absorbtion to daily dosing ([Stoffel et al, Lancet Haematol, 2017](https://www.thelancet.com/journals/lanhae/article/PIIS2352-3026(17)30182-5/fulltext))
 -   measuring the isotopic label abundance in erythrocytes 14 days after administration, and serum hepcidin.
 -   iron deficient women who were not anaemia
 -   shock, horror, no CKD included
@@ -54,9 +54,6 @@ output:
 ## PIVOTAL
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 [PIVOTAL](https://www.nejm.org/doi/full/10.1056/nejmoa1810742)
 
@@ -88,28 +85,25 @@ Tips
 -   Adjust in 25-50% increments
 -   Wait 2-4 weeks for dose change to have effect.
 -   Consider trend, rather than absolute values to avoid constant changes
--   Red Flag: 300 IU/kg/week - treatment failure, assess for bleeding/deficiency
+-   Red Flag: 300 IU/kg/week is treatment failure, assess for bleeding/deficiency
     -   This is 7000 u/HD in a 70kg person. Review early at 5000 units/session.
--   Caution HTN - 175/95 as arbitrary cut off. review.
+-   Caution HTN: 175/95 as arbitrary cut off. review.
 
 
 
 | Guideline                                                                                                      | Year | Target                  | Iron                        |
 |----------------------------------------------------------------------------------------------------------------|------|-------------------------|-----------------------------|
-| [KDOQI](https://www.ajkd.org/article/S0272-6386(13)00978-5/fulltext#secd6439371e118)                           | 2012 | 90 - 115 g/L            | Tsats \<30, Ferr \<500 ug/L |
-| [KDIGO](https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-Anemia-Guideline-English.pdf)                  | 2012 | 10 - 11.5 g/L           | Tsats \<30, Ferr \<500 ug/L |
-| [CARI](https://www.cariguidelines.org/guidelines/dialysis/biochemical-and-haematological-targets/haemoglobin/) | 2010 | 100 - 120 g/L           |                             |
-| [Renal Assoc.](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-017-0688-1#Sec41)                  | 2017 | 100 - 120 g/L (aim 110) | Tsats \<20. Ferr 200-500  |
-| [European BP](https://pubmed.ncbi.nlm.nih.gov/20591813/)                                                       | 2010 | 110 - 120 g/L           |                             |
+| [KDOQI](https://www.ajkd.org/article/S0272-6386(13)00978-5/fulltext#secd6439371e118)                           | 2013 | 90-115 g/L              | Tsats \<30, Ferr \<500 ug/L |
+| [KDIGO](https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-Anemia-Guideline-English.pdf)                  | 2012 | 100-115 g/L             | Tsats \<30, Ferr \<500 ug/L |
+| [CARI](https://www.cariguidelines.org/guidelines/dialysis/biochemical-and-haematological-targets/haemoglobin/) | 2010 | 100-120 g/L             |                             |
+| [Renal Assoc.](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-017-0688-1#Sec41)                  | 2017 | 100-120 g/L (aim 110)  | Tsats \<20. Ferr 200-500  |
+| [European BP](https://pubmed.ncbi.nlm.nih.gov/20591813/)                                                       | 2010 | 110-120 g/L             |                             |
 
-Note the [RA audit measures](measures%20https:/bmcnephrol.biomedcentral.com/articles/10.1186/s12882-019-1527-3) for future QI work
+Note the audit measures in the Renal Association haemodialysis guideline for future QI work ([Ashby et al, BMC Nephrol, 2019](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-019-1527-3))
 
 ## NORMAL HEAMATOCRIT TRIAL
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 [NHT](https://pubmed.ncbi.nlm.nih.gov/9718377/)
 
@@ -126,9 +120,6 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 ## CHOIR
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 [CHOIR](https://pubmed.ncbi.nlm.nih.gov/17108343/)
 
@@ -147,9 +138,6 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 ## TREAT
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 [TREAT](https://pubmed.ncbi.nlm.nih.gov/19880844/)
 
@@ -169,9 +157,6 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 ## CREATE
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 [CREATE](https://pubmed.ncbi.nlm.nih.gov/17108342/)
 
@@ -211,7 +196,7 @@ ESA therapy should be stopped in patients who develop ESA induced PRCA.
 Patients who remain transfusion dependent after withdrawing ESA therapy should be
 treated with immunosuppressant medications guided by the level of anti EPO antibodies
 
-It was probably the rubber bungs on the old school [EPREX syringes](https://pubmed.ncbi.nlm.nih.gov/15824129/) which were generating the antibodies, their removal from the market has essentially fixed the issue
+It was probably the rubber bungs on the old school EPREX syringes ([Boven et al, NDT, 2005](https://pubmed.ncbi.nlm.nih.gov/15824129/)) which were generating the antibodies, their removal from the market has essentially fixed the issue
 
 # HIF inhibitors
 
@@ -219,9 +204,9 @@ Roxadustat is suss
 
 A Roxadustat paper is being [retracted](https://retractionwatch.com/2021/05/11/clinical-trial-paper-that-made-anemia-drug-look-safer-than-it-is-will-be-retracted/)
 
-- compared roxadustat CV outcomes to EPO-alpha in non HD CKD - which its not really indicated for due to increased CV endpoints
+- compared roxadustat CV outcomes to EPO-alpha in non HD CKD, which it's not really indicated for due to increased CV endpoints
 -   post-hoc changes to the stratification factors
--   Failed to sort out the issues on review so [all gone](https://www.kireports.org/article/S2468-0249(20)31851-9/fulltext)
+-   Failed to sort out the issues on review so it's all gone ([Provenzano et al, KI Rep, 2021](https://www.kireports.org/article/S2468-0249(20)31851-9/fulltext))
 
 HIMALAYAS
 

@@ -127,24 +127,26 @@ Nephrocalcinosis results from conditions causing hypercalcemia, hyperphosphatemi
     -   Bring stone or fragments for analysis.
 -   **Calculate Supersaturation**: For various stone-forming substances to guide treatment.
 
-## SNP & QML Correspondance here re testing
+## Local testing protocols
+
+Protocols (including SNP & QML testing correspondence) are on the KHS intranet site.
 
 ## Management Strategies
 
 **Dietary Recommendations**
 
--   **Urine output target**: 2-2.5 litres per day.Aim Urine vol [2L](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2827021). Halfs incidence of stones over 5 yeras, long time to next stone (38 vs 25 m)
+-   **Urine output target**: 2-2.5 litres per day. Aim urine vol [2L target and stone recurrence study](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2827021). Halves incidence of stones over 5 years, long time to next stone (38 vs 25 m)
 -   **Sodium**: Encourage a low-salt diet.
 -   **Calcium**: Do not recommend avoidance of calcium; maintain normal intake.
 -   **Oxalate**: Avoid high-oxalate foods such as spinach, rhubarb, wheat bran, chocolate, beets, miso, tahini, and most nuts.
 
-A detailed list of oxalate content in foods is available [here](http://www.ohf.org) under "Resources."
+A detailed list of oxalate content in foods is available on the [Oxalosis & Hyperoxaluria Foundation website](http://www.ohf.org) under "Resources."
 
 Refer to Dietician
 
 ## Pharmacological Treatment
 
--   **Potassium Citrate (K Citrate)**: Urokit 2 tablets BD. For patients with low citrate levels (hypocitraturia) - careful with Calphos stones, can worsen
+-   **Potassium Citrate (K Citrate)**: Urokit 2 tablets BD. For patients with low citrate levels (hypocitraturia), careful with Calphos stones as it can worsen
 -   **Thiazides**:
     -   Chlorthalidone: 25mg po od ( 2 packs/100units/1 repeat)
     -   Hydrochlorothiazide (HCTZ): 25mg bd od ( 2/200/1)
@@ -154,11 +156,8 @@ Refer to Dietician
 ## NOSTONE Trial
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
-[NOSTONE](<https://www.nejm.org/doi/full/10.1056/NEJMoa2209275>)
+[NOSTONE](https://www.nejm.org/doi/full/10.1056/NEJMoa2209275)
 
 -   416 patients randomised for 2.9 years
 
@@ -178,7 +177,7 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 
 -   There was no relation between the hydrochlorothiazide dose and the occurrence of a primary end-point event (P=0.66
 
-- thoughts: critics suggest too low a dose, and note high urinary [Na] pre and post, suggesting poor diet. White, High salt, normal citrate and no RTA - can this be generalised?
+- thoughts: critics suggest too low a dose, and note high urinary [Na] pre and post, suggesting poor diet. White, High salt, normal citrate and no RTA: can this be generalised?
 
 </div>
 <br>
@@ -193,7 +192,7 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 
 **urine changes** 
 
-[Source](<https://www.nejm.org/doi/full/10.1056/NEJMcp1001011>)
+[Worcester & Coe, NEJM, 2010](https://www.nejm.org/doi/full/10.1056/NEJMcp1001011)
 
 ![](images/stones1.png)
 
@@ -203,7 +202,7 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 
 ## Notes
 
--   Drinking excess water [doesnt improve kidney function](https://jamanetwork.com/journals/jama/fullarticle/2680548), rather just avoid dehydration.Some patients punish themselves with large quantities of water after getting bad advice- release them from their watery torment. 
+-   Drinking excess water doesn't improve kidney function in CKD ([Clark et al, JAMA, 2018](https://pubmed.ncbi.nlm.nih.gov/29801012/)), rather just avoid dehydration. Some patients punish themselves with large quantities of water after getting bad advice, so release them from their watery torment. 
 
 ## Patient Info
 

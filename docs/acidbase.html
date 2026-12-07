@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>H+ &amp; HCO3</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">H+ &amp; HCO3</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>Do it the same way every time. pH -&gt; primary process -&gt; is
+compensation appropriate -&gt; anion gap (corrected for albumin) -&gt;
+delta ratio -&gt; urine if NAGMA.</li>
+<li>An abnormal compensation <strong>is</strong> a second disorder, not
+a “partial” one.</li>
+<li>Always correct the AG for albumin. Our ward patients are all
+hypoalbuminaemic and you’ll miss a HAGMA otherwise.</li>
+<li>IV bicarbonate fixes the numbers, not the mortality (BICARICU-2).
+Oral bicarb in CKD is meh, treat the really low ones.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="the-stepwise-approach" class="section level2">
+<h2>The stepwise approach</h2>
+<ol style="list-style-type: decimal">
+<li><strong>pH</strong>: acidaemia (&lt;7.35) or alkalaemia (&gt;7.45)?
+A normal pH does not mean a normal gas.</li>
+<li><strong>Primary process</strong>: follow the HCO3 and pCO2. Which
+one explains the pH?</li>
+<li><strong>Compensation</strong>: is it what you’d expect? (table
+below)</li>
+<li><strong>Anion gap</strong>: Na - (Cl + HCO3). Correct for
+albumin.</li>
+<li><strong>Delta ratio</strong>: if HAGMA, is there something else
+hiding?</li>
+<li><strong>Osmolar gap</strong>: if HAGMA and no obvious cause.</li>
+<li><strong>Urine</strong>: urine AG / osmolar gap for NAGMA, urine Cl
+for metabolic alkalosis.</li>
+</ol>
+</div>
+<div id="expected-compensation" class="section level2">
+<h2>Expected compensation</h2>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Primary disorder</th>
+<th>Expected compensation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Metabolic acidosis</td>
+<td>pCO2 = 1.5 x HCO3 + 8 (±2), aka <strong>Winter’s</strong>. Also,
+pCO2 ≈ last two digits of pH as a quick check</td>
+</tr>
+<tr class="even">
+<td>Metabolic alkalosis</td>
+<td>pCO2 rises ~0.7 per 1 mmol/L rise in HCO3 (rarely goes much above
+55)</td>
+</tr>
+<tr class="odd">
+<td>Acute respiratory acidosis</td>
+<td>HCO3 up 1 per 10 mmHg rise in pCO2</td>
+</tr>
+<tr class="even">
+<td>Chronic respiratory acidosis</td>
+<td>HCO3 up 4 per 10 mmHg rise in pCO2</td>
+</tr>
+<tr class="odd">
+<td>Acute respiratory alkalosis</td>
+<td>HCO3 down 2 per 10 mmHg drop in pCO2</td>
+</tr>
+<tr class="even">
+<td>Chronic respiratory alkalosis</td>
+<td>HCO3 down 5 per 10 mmHg drop in pCO2</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Compensation (almost) never overshoots. If the pH is on the “other
+side”, there are two processes.</li>
+<li>Renal compensation takes 3-5 days. Your COPD patient with a chronic
+HCO3 of 34 who gets intubated and “normalised” to a pCO2 of 40 is now
+metabolically alkalotic.</li>
+</ul>
+</div>
+<div id="anion-gap" class="section level2">
+<h2>Anion gap</h2>
+<ul>
+<li>AG = Na - (Cl + HCO3). Normal ~ 8-12 without K (check your own lab’s
+range, analysers vary a fair bit).</li>
+<li><strong>Albumin correction:</strong> add 2.5 for every 10 g/L
+albumin below 40.
+<ul>
+<li>e.g. AG 12, albumin 20 -&gt; corrected AG = 17. That’s a HAGMA.</li>
+</ul></li>
+<li>Low AG: hypoalbuminaemia, paraproteinaemia (IgG myeloma, cationic
+proteins), lithium toxicity, bromide. A low AG is a free clue for
+myeloma, so be suss.</li>
+</ul>
+<p><strong>HAGMA: GOLDMARK</strong></p>
+<ul>
+<li><strong>G</strong>lycols (ethylene, propylene. Think of the
+lorazepam infusion in ITU)</li>
+<li><strong>O</strong>xoproline (pyroglutamic acid: paracetamol,
+malnourished, female, sepsis, CKD. Increasingly recognised and very easy
+to miss.)</li>
+<li><strong>L</strong>-lactate</li>
+<li><strong>D</strong>-lactate (short bowel, bacterial overgrowth. The
+standard lactate assay won’t pick it up)</li>
+<li><strong>M</strong>ethanol</li>
+<li><strong>A</strong>spirin</li>
+<li><strong>R</strong>enal failure (usually only once GFR &lt;15-20ish;
+before that it’s mostly NAGMA)</li>
+<li><strong>K</strong>etones (including euglycaemic DKA on SGLT2i.
+Glucose may be totally normal, so check ketones)</li>
+</ul>
+<p><strong>Delta ratio</strong> = (AG - 12) / (24 - HCO3)</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Delta ratio</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>&lt;0.4</td>
+<td>Pure NAGMA</td>
+</tr>
+<tr class="even">
+<td>0.4-0.8</td>
+<td>Mixed HAGMA + NAGMA (renal failure, DKA after saline)</td>
+</tr>
+<tr class="odd">
+<td>1-2</td>
+<td>Pure HAGMA (lactate ~1.6, DKA closer to 1 due to urinary ketone
+loss)</td>
+</tr>
+<tr class="even">
+<td>&gt;2</td>
+<td>HAGMA + metabolic alkalosis (vomiting) or pre-existing compensated
+respiratory acidosis</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Osmolar gap</strong> = measured osm - (2Na + glucose + urea).
+All in mmol/L. &gt;10 is abnormal, &gt;20 should make you think toxic
+alcohol. A normal gap does not exclude late ethylene glycol / methanol
+once metabolised, as by then the AG is up instead. Low threshold to ring
+tox and the ITU about dialysis.</p>
+</div>
+<div id="nagma" class="section level2">
+<h2>NAGMA</h2>
+<p>Is the kidney the problem or the response?</p>
+<ul>
+<li><strong>GI loss</strong> (diarrhoea, fistulas, ileal conduit): the
+kidney responds appropriately with big NH4+ excretion.</li>
+<li><strong>Kidney</strong> (RTA, early CKD): can’t make enough
+NH4+.</li>
+<li><strong>Iatrogenic</strong>: lots of 0.9% saline. Very common and
+mostly harmless.</li>
+</ul>
+<p><strong>Urine anion gap</strong> = (Na + K) - Cl</p>
+<ul>
+<li>Negative (Cl high, because NH4Cl being excreted) = kidney working =
+GI.</li>
+<li>Positive = not excreting NH4+ = RTA.</li>
+<li>Breaks down with ketones, hippurate (toluene), high bicarbonaturia,
+or urine Na &lt;20 (volume depleted). In those, use the urine osmolar
+gap.</li>
+</ul>
+<p><strong>Urine osmolar gap</strong> = measured uOsm - (2(Na + K) +
+urea + glucose). Half of this ≈ urine NH4+. NH4+ &gt;40 mmol/L-ish =
+appropriate.</p>
+<div id="rta" class="section level3">
+<h3>RTA</h3>
+<table>
+<colgroup>
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+<col width="25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Type 1 (distal)</th>
+<th>Type 2 (proximal)</th>
+<th>Type 4 (hypoaldo)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Defect</td>
+<td>Can’t secrete H+</td>
+<td>Can’t reabsorb HCO3</td>
+<td>Low aldo or aldo resistance</td>
+</tr>
+<tr class="even">
+<td>K</td>
+<td>Low</td>
+<td>Low (worse with bicarb Rx)</td>
+<td><strong>High</strong></td>
+</tr>
+<tr class="odd">
+<td>Urine pH</td>
+<td>&gt;5.5 always</td>
+<td>&lt;5.5 once HCO3 below threshold</td>
+<td>Usually &lt;5.5</td>
+</tr>
+<tr class="even">
+<td>Stones / nephrocalcinosis</td>
+<td>Yes (low citrate)</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>HCO3 dose needed</td>
+<td>Modest (1-2 mmol/kg/day)</td>
+<td>Huge (10-15 mmol/kg/day)</td>
+<td>Often just fix K</td>
+</tr>
+<tr class="even">
+<td>Classic causes</td>
+<td>Sjogrens, lupus, amphotericin, lithium, hereditary</td>
+<td>Myeloma light chains, tenofovir, ifosfamide, acetazolamide,
+Fanconi</td>
+<td>Diabetes (hyporeninaemic hypoaldo), ACEi/ARB/MRA, trimethoprim,
+CNIs, heparin</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Type 4 is by far the most common one you’ll see. It’s the diabetic
+with eGFR 35 and a K of 5.8 on an ACEi.</li>
+<li>Proximal RTA in an older patient? Think myeloma. Check SFLC and
+urine for glycosuria with normal BSL, phosphaturia, aminoaciduria
+(Fanconi).</li>
+<li>Tacrolimus causes a type 4-like picture in transplant. Trimethoprim
+(cotrim prophylaxis) adds to it via amiloride-like ENaC block.</li>
+</ul>
+</div>
+</div>
+<div id="metabolic-alkalosis" class="section level2">
+<h2>Metabolic alkalosis</h2>
+<p>Needs two things: something to generate it and something stopping the
+kidney fixing it (volume depletion, hypoK, hypoCl, aldo).</p>
+<p><strong>Urine Cl</strong> is the key test (urine Na is unreliable
+here because bicarbonaturia drags Na out).</p>
+<ul>
+<li><strong>Urine Cl &lt;20</strong> = Cl responsive. Vomiting, NG
+losses, post-diuretic, contraction. Give saline (and KCl).</li>
+<li><strong>Urine Cl &gt;20 + HTN</strong> = mineralocorticoid excess.
+See the <a href="K.html">K page</a> for primary hyperaldo, Liddles,
+licorice, etc.</li>
+<li><strong>Urine Cl &gt;20 + normal/low BP</strong> = current
+diuretics, Bartter, Gitelman (hypoMg, hypocalciuria). Diuretic and
+laxative abuse are much more common than Bartter or Gitelman, so a urine
+diuretic screen is worth doing.</li>
+</ul>
+<p>Don’t forget milk-alkali (calcium carbonate supplements + AKI +
+hyperCa). It’s making a comeback with all the OTC calcium.</p>
+</div>
+<div id="bicarbonate-in-ckd" class="section level2">
+<h2>Bicarbonate in CKD</h2>
+<ul>
+<li>KDIGO 2024 suggests considering treatment (drugs +/- diet) to stop
+the HCO3 drifting below ~18. Above that the evidence is thin.</li>
+<li>Sodibic 840mg = 10 mmol of HCO3 per capsule. Typical start 1-2 caps
+bd. Watch Na load, BP, oedema.</li>
+<li>Fruit &amp; veg (base-producing diet) works about as well as bicarb
+in small trials and may help BP. Watch the K though.</li>
+<li>Summary of the trials below: the small, open-label ones were
+positive, and the bigger, blinded ones weren’t. probably best to just
+treat the really acidotic (&lt;18?), don’t stress over 20-22.</li>
+</ul>
+</div>
+<div id="iv-bicarbonate-in-aki-itu" class="section level2">
+<h2>IV bicarbonate in AKI / ITU</h2>
+<ul>
+<li>BICAR-ICU (2018) showed nothing overall but a hint of benefit in the
+AKI subgroup. BICARICU-2 went and tested exactly that group and found no
+mortality benefit.</li>
+<li>It did reduce/delay dialysis though (KRT 35% vs 50%). Price is extra
+fluid and some hyperNa.</li>
+<li>reasonable as a bridge in the acidotic AKI patient to buy time or
+maybe avoid dialysis. Not a mortality drug. 8.4% is hypertonic (1
+mmol/mL), so it’s a sodium load too.</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19608703/">de
+Brito-Ashurst</a></td>
+<td>2009</td>
+<td>134 CKD4, HCO3 16-20, single centre, open label</td>
+<td>Slower eGFR decline, fewer reaching ESKD</td>
+<td>Started the whole thing. Small and unblinded.</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/31598912/">UBI</a></td>
+<td>2019</td>
+<td>740 CKD3-5, Italy, open label</td>
+<td>Slower creatinine doubling with bicarb</td>
+<td>Supportive but open label</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/32568065/">BiCARB</a></td>
+<td>2020</td>
+<td>300 aged 60+, CKD4-5, HCO3 &lt;22, placebo-controlled</td>
+<td>No benefit on physical function, more AEs</td>
+<td>Don’t bother in the mildly acidotic elderly</td>
+</tr>
+<tr class="even">
+<td><a
+href="https://journals.lww.com/jasn/abstract/2024/03000/valor_ckd__a_multicenter,_randomized,_double_blind.7.aspx">VALOR-CKD</a></td>
+<td>2024</td>
+<td>1480 CKD, eGFR ~29, HCO3 ~17.5, veverimer vs placebo</td>
+<td>No difference in CKD progression (HR 0.99)</td>
+<td>Placebo arm HCO3 stayed ~21, so poor separation. Question still
+open, drug is dead.</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/36708734/">Preserve-Transplant</a></td>
+<td>2023</td>
+<td>240 tx recipients &gt;1 yr post, HCO3 ≤22, placebo-controlled, 2
+years</td>
+<td>No difference in eGFR slope despite HCO3 going up</td>
+<td>No need to chase HCO3 in tx for graft function</td>
+</tr>
+<tr class="even">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/29910040/">BICAR-ICU</a></td>
+<td>2018</td>
+<td>389 ITU, pH ≤7.2</td>
+<td>No difference overall, signal in AKI stratum</td>
+<td>Hypothesis generating</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://jamanetwork.com/journals/jama/fullarticle/2840824">BICARICU-2</a></td>
+<td>2025</td>
+<td>640 ITU, pH ≤7.2 &amp; AKI stage 2-3</td>
+<td>90-day mortality 62.1% vs 61.7%, less KRT (35% vs 50%)</td>
+<td>Not a mortality drug, may delay/avoid dialysis</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>VBG is fine for HCO3 and pH in most ward patients. Spare them the
+ABG unless you need the pO2 or they’re shocked.</li>
+<li>Lab-reported AG ranges differ between Pathology Queensland and
+private labs. Check which reference range you’re using before calling a
+HAGMA.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li><a
+href="https://kdigo.org/guidelines/ckd-evaluation-and-management/">KDIGO
+2024 CKD guideline</a>, metabolic acidosis section</li>
+<li>Metabolic acidosis: pathophysiology, diagnosis and management (<a
+href="https://pubmed.ncbi.nlm.nih.gov/20308999/">Kraut &amp; Madias, Nat
+Rev Nephrol, 2010</a>)</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/38431210/">Pyroglutamate
+acidosis 2023: a review of 100 cases. Clin Med 2024</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

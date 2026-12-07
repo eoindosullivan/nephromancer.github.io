@@ -1,0 +1,113 @@
+---
+title: "CRRT / CVVH"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Start RRT for a good reason (refractory K, acidosis, fluid overload, uraemic complications), not just because the creatinine is high. Starting "early" doesn't help (AKIKI, IDEAL-ICU, STARRT-AKI), and STARRT-AKI even showed more dialysis dependence at 90 days.
+* But don't wait forever. Once they meet the usual thresholds, delaying further didn't help and may harm (AKIKI 2).
+* Dose: aim for a **delivered** effluent of 20-25 mL/kg/hr. More isn't better (ATN, RENAL). Prescribing a bit higher to cover downtime is common.
+* Anticoagulation: regional citrate first line if no contraindication (cirhossis). Longer filter life than heparin (RICH).
+* CRRT vs intermittent HD: (ICRAKI!)[https://www.nejm.org/doi/full/10.1056/NEJMoa2608397] IHD is not non inferior and associated with higher 90 day mortality. 
+* Antibiotics are often underdosed on CRRT. Get pharmacy involved early.
+</div>
+<br>
+
+## The ICU referral
+
+In many  Australian ICUs, CRRT is run by intensive care, and nephrology is consulted. The usual consults are "should we start?", "can we stop? (or more commonly "FYI we have stopped")" and "what happens after ICU?".
+
+**Classic indications (AEIOU)**
+
+* **A**cidosis: severe metabolic acidosis not responding to medical treatment
+* **E**lectrolytes: refractory hyperK (see [K](K.html))
+* **I**ntoxications: dialysable drugs and toxins (lithium, toxic alcohols, metformin, salicylates). These often need intermittent HD for speed and efficiency, see EXTRIP site for details.
+* **O**verload: fluid overload that isn't responding to diuretics, especially with respiratory compromise
+* **U**raemia: pericarditis, encephalopathy, bleeding
+
+**Timing in one paragraph:** AKIKI, IDEAL-ICU and STARRT-AKI all found no benefit from starting early, and in the delayed arms a big chunk of patients never needed RRT at all (49% in AKIKI, 38% in IDEAL-ICU). ELAIN (single centre, surgical) was the exception. AKIKI 2 then showed that once you reach the standard delayed thresholds (prolonged oliguria, a high urea), waiting even longer didn't add RRT-free days and was associated with more deaths. So: wait for an indication, then act.
+
+## Modalities
+
+| Mode | Mechanism | Notes |
+|---|---|---|
+| CVVH | Convection (replacement fluid) | Better middle molecule removal |
+| CVVHD | Diffusion (dialysate) | Small solutes, less filter clotting |
+| CVVHDF | Both | Common default |
+| SCUF | Ultrafiltration only | Fluid removal, no clearance |
+| SLED / PIRRT | Slower intermittent HD over 6-12 hrs | A middle ground, useful as patients stabilise | Opporationally, Best thing since sliced bread according to some learned colleagues. 
+
+In practice, outside the critically ill (ICRAKI) the mode matters much less than the delivered dose, anticoagulation and fluid balance.
+
+## Prescription
+
+* **Dose:** delivered effluent 20-25 mL/kg/hr (KDIGO). Filters clot and patients go off for scans, so prescribe ~25-30 to deliver 20-25.
+* **Access:** a dialysis catheter. Order of preference: right IJ, femoral, left IJ, then subclavian last (stenosis risk for future fistulas). Typical lengths: right IJ 15-16 cm, left IJ 20 cm, femoral 24-25 cm. You can leave these in for > a week if healthy and clean looking. Risk does increase with time, but its not huge and often in patients best interest to push a little longer to prevent resiting for a single final session.
+* **Fluids:** bicarbonate-buffered. Watch for hypophosphataemia and hypokalaemia over days, and use phosphate-containing fluids or supplement.
+* **Fluid removal:** set a net balance goal for the day and review it at least every shift. Steady removal that the circulation tolerates beats aggressive targets. Observational data on the "right" net UF rate are conflicting.
+* **Temperature:** CRRT cools patients, and can mask a fever.
+
+## Anticoagulation
+
+**Regional citrate (first line)**
+
+* Citrate chelates calcium in the circuit, so it doesn't clot. Calcium is replaced systemically.
+* Monitor post-filter ionised Ca (circuit) and systemic ionised Ca per the protocol.
+* **Citrate accumulation:** the liver can't metabolise it. Clues are a falling systemic ionised Ca, a rising total Ca, a total:ionised Ca ratio >2.5, and a worsening anion gap acidosis.
+* Caution in severe liver failure and very high lactate (impaired citrate metabolism).
+
+**Heparin**
+
+* An alternative if citrate is contraindicated. Bleeding risk, HIT.
+
+**None**
+
+* For those at high bleeding risk. Expect shorter filter life.
+
+## Drug dosing
+
+* CRRT clears many drugs more than people expect. Beta-lactams, vancomycin and meropenem are commonly **under**dosed, so patients with sepsis get subtherapeutic levels.
+* Doses depend on the effluent rate, so the dose changes if the CRRT prescription changes or it's stopped.
+* Use therapeutic drug monitoring where available, and get the ICU pharmacist involved.
+
+## Stopping and what happens next
+
+* Signs of recovery: rising spontaneous urine output (roughly >400 mL/day without diuretics predicts successful discontinuation), falling creatinine off RRT.
+* Transition to intermittent HD once haemodynamically stable if they still need support.
+* Dialysis-dependent at ICU discharge? Recovery can still happen up to ~90 days - depends on AKI cause obviosuly. Keep checking for it, keep fluid balance gentle, avoid nephrotoxins, and don't rush into permanent access before you know whether it's needed.
+* **Everyone who had AKI requiring RRT needs nephrology follow-up.** They're at high risk of CKD, recurrent AKI and death.
+
+## Trials
+
+| Trial | Year | Population | Result (1 line) | So what? |
+|---|---|---|---|---|
+| [HEMODIAFE](https://pubmed.ncbi.nlm.nih.gov/16876666/) | 2006 | 360 ICU AKI with MODS | CVVHDF vs intermittent HD: same 60-day survival | Modality doesn't change mortality |
+| [ATN](https://pubmed.ncbi.nlm.nih.gov/18492867/) | 2008 | 1124 ICU AKI | Intensive vs less intensive RRT: same 60-day mortality (53.6% vs 51.5%) | More dose isn't better |
+| [RENAL](https://pubmed.ncbi.nlm.nih.gov/19846848/) | 2009 | 1508 ICU AKI, ANZ | CVVHDF 40 vs 25 mL/kg/hr: same 90-day mortality | 20-25 mL/kg/hr delivered is enough |
+| [ELAIN](https://pubmed.ncbi.nlm.nih.gov/27209269/) | 2016 | 231 surgical ICU, single centre | Early RRT reduced 90-day mortality | The outlier. Not replicated |
+| [AKIKI](https://pubmed.ncbi.nlm.nih.gov/27181456/) | 2016 | 620 ICU AKI stage 3 | Early vs delayed: same mortality (48.5% vs 49.7%). 49% of the delayed group never needed RRT | Wait for an indication |
+| [IDEAL-ICU](https://pubmed.ncbi.nlm.nih.gov/30304656/) | 2018 | 488 septic shock + AKI | Stopped for futility, no mortality difference. 38% of delayed avoided RRT | Same message in sepsis |
+| [STARRT-AKI](https://pubmed.ncbi.nlm.nih.gov/32668114/) | 2020 | 3019 ICU AKI | Accelerated vs standard: same 90-day mortality (43.9% vs 43.7%), more dialysis dependence at 90 days with accelerated | Early start may harm kidney recovery |
+| [RICH](https://pubmed.ncbi.nlm.nih.gov/33095849/) | 2020 | 638 ICU AKI | Citrate vs heparin: filter life 47 vs 26 hrs, no mortality difference | Citrate first line |
+| [AKIKI 2](https://pubmed.ncbi.nlm.nih.gov/33812488/) | 2021 | 278 who'd reached delayed thresholds | Waiting even longer: no more RRT-free days, higher adjusted mortality (HR 1.65) | Don't wait forever |
+| [BEST Kidney](https://pubmed.ncbi.nlm.nih.gov/19623048/) | 2009 | 529 coming off CRRT | Urine output was the best predictor of successful discontinuation | Use urine output to guide stopping |
+
+<div class = "green">
+**Local tips**
+
+* Ask the ICU team what they need from you: a timing opinion, a plan for IHD, or a long-term dialysis decision. These are different conversations.
+* Before signing off, make sure there's a plan for renal follow-up after discharge, whether they're dialysis dependent or not.
+* If they're still dialysis dependent leaving ICU, flag them immediately to the RBWH dialysis unit
+* CRRT and citrate protocols are on the intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* [KDIGO AKI guideline](https://kdigo.org/guidelines/acute-kidney-injury/)
+* See also [PEX](PEX.html), [K](K.html), [H+ & HCO3](acidbase.html)

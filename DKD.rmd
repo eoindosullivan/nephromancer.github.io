@@ -5,17 +5,103 @@ output:
     includes:
       in_header: GA_Script.html
 ---
-# Idiopathic nodular sclerosis
--   Looks like DKD but without the Diabetes
--   older
--   hypertensive
--   smokers
 
 # DKD
 
-The hyperfiltration injury that occurs is because the excess glucose filtration is intially reabsorbed and carries Na and Cl alongside it - this results in less Cl delivery to the macula densa and release of renin/dopamine to increase that nephrons filtration - this is in excess of whats needed however, the MD is overreacting and the excess filtration leads to hyperfiltration injury
+<div class = "blue">
+**TLDR**
 
-Tend to get both afferent and efferent arterial hyalinosis - in contrast to HTN which tends to be only afferent  (as the cap bed protects the efferent from increased transmitted pressures)
+* There are four pillars now: RAASi, SGLT2i, finerenone and a GLP-1 RA (semaglutide). Plus statin, BP and glucose control. Layer them in quickly, don't wait 6 months between each one.
+* Not all CKD in someone with diabetes is DKD. Biopsy if the story doesn't fit.
+* Accept the early creatinine bump with RAASi, SGLT2i and finerenone. That's the drug working.
+* Dual RAAS blockade (ACEi + ARB) is out. More hyperK and AKI, no benefit.
+* HyperK is the main thing that stops people getting all four pillars. Plan for it (see [K](K.html)).
+</div>
+<br>
 
+## Is it actually DKD?
 
-  
+Think about a biopsy if:
+
+* No retinopathy, especially in type 1 (in type 2 the absence of retinopathy is less reliable, but still a flag)
+* Short duration of diabetes (<5 years in type 1)
+* Rapid eGFR decline or sudden onset nephrotic syndrome
+* Active sediment: dysmorphic red cells, red cell casts
+* Features of another systemic disease (myeloma, vasculitis, lupus, hep B/C, HIV)
+
+Plenty of people with diabetes have something else, or something else as well. Biopsy series in diabetics often find non-diabetic disease in a big chunk of those biopsied, but that's a selected group.
+
+## Pathophysiology
+
+The hyperfiltration injury happens because the excess filtered glucose is initially reabsorbed in the proximal tubule and carries Na and Cl along with it. This means less Cl is delivered to the macula densa, which then signals (via tubuloglomerular feedback, renin and friends) to increase that nephron's filtration. It's in excess of what's needed though. The macula densa is overreacting, and the excess filtration leads to hyperfiltration injury. This is exactly the loop that SGLT2 inhibitors switch back off (see [Flozins](flozins.html)).
+
+You tend to get both afferent and efferent arteriolar hyalinosis, in contrast to HTN which tends to be afferent only (as the capillary bed protects the efferent from the increased transmitted pressure).
+
+### Idiopathic nodular sclerosis
+
+-   Looks like DKD but without the diabetes
+-   Older
+-   Hypertensive
+-   Smokers
+
+## The four pillars
+
+**1. RAASi (ACEi or ARB)**
+
+* Max tolerated dose if albuminuria. Accept a creatinine rise of up to 30%.
+* One or the other, never both.
+
+**2. SGLT2i**
+
+* For everyone with T2D and eGFR ≥20. Continue until dialysis or transplant.
+* Details on the [Flozins](flozins.html) page.
+
+**3. Finerenone**
+
+* Non-steroidal MRA. Reduces kidney and CV events (mostly HF) in T2D with albuminuria, on top of RAASi.
+* Start 10 mg if eGFR 25-60, or 20 mg if eGFR ≥60. Only start if K ≤4.8 (be cautious at 4.8-5.0). Check K at 4 weeks.
+* Less hyperK than spironolactone, but still some. A binder or the SGLT2i helps keep it going.
+* Starting with an SGLT2i at the same time is fine (CONFIDENCE).
+
+**4. GLP-1 RA**
+
+* Semaglutide 1 mg weekly reduced kidney outcomes and CV death in T2D + CKD (FLOW).
+* Bonus weight loss and glucose control. GI side effects are the main issue, so start low and go slow.
+* Good option if they still need glucose lowering on top of metformin and an SGLT2i.
+
+**Everything else**
+
+* **BP:** target SBP <120 if tolerated, measured properly (KDIGO), otherwise <130/80.
+* **Glucose:** individualise HbA1c (roughly <6.5% to <8%). Metformin: reduce dose at eGFR 30-45, stop at <30. Avoid sulfonylureas that accumulate (glibenclamide).
+* **Statin** for everyone with diabetes + CKD not on dialysis.
+* **Diet:** protein ~0.8 g/kg/day, sodium <2 g/day. Stop smoking.
+* **Eyes:** if they haven't had a retinal check, organise one. It also helps with the "is it DKD" question.
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [IDNT](https://pubmed.ncbi.nlm.nih.gov/11565517/) | 2001 | 1715 T2D nephropathy | Irbesartan cut doubling creatinine/ESKD/death vs amlodipine and placebo | ARBs protect the kidney independent of BP |
+| [RENAAL](https://pubmed.ncbi.nlm.nih.gov/11565518/) | 2001 | 1513 T2D nephropathy | Losartan cut doubling creatinine/ESKD/death | Same message as IDNT |
+| [VA NEPHRON-D](https://pubmed.ncbi.nlm.nih.gov/24206457/) | 2013 | T2D with albuminuria, losartan +/- lisinopril | Stopped early. No benefit, more hyperK and AKI | Never ACEi + ARB |
+| [CREDENCE](https://pubmed.ncbi.nlm.nih.gov/30990260/) | 2019 | 4401 T2D + albuminuric CKD | Canagliflozin cut kidney outcomes by 30% | SGLT2i is a pillar |
+| [FIDELIO-DKD](https://pubmed.ncbi.nlm.nih.gov/33264825/) | 2020 | 5734 T2D + CKD on max RAASi | Finerenone cut kidney outcomes (17.8% vs 21.1%, HR 0.82). More hyperK stopping (2.3% vs 0.9%) | Finerenone is a pillar |
+| [FIGARO-DKD](https://pubmed.ncbi.nlm.nih.gov/34449181/) | 2021 | 7437 T2D + CKD, milder kidney disease | Finerenone cut CV events (HR 0.87), mostly HF hospitalisation | Heart benefit too |
+| [FIDELITY](https://pubmed.ncbi.nlm.nih.gov/35023547/) | 2022 | Pooled FIDELIO + FIGARO | Consistent CV and kidney benefit across the CKD spectrum | Use it across the range |
+| [FLOW](https://pubmed.ncbi.nlm.nih.gov/38785209/) | 2024 | 3533 T2D + CKD | Semaglutide cut kidney outcomes/CV death by 24% (HR 0.76), and CV death (HR 0.71). Stopped early for benefit | GLP-1 RA is the fourth pillar |
+| [CONFIDENCE](https://pubmed.ncbi.nlm.nih.gov/40470996/) | 2025 | ~800 T2D + CKD | Finerenone + empagliflozin together cut ACR ~30% more than either alone | Start both together |
+
+<div class = "green">
+**Local tips**
+
+* Check the current PBS criteria for finerenone, SGLT2i and GLP-1 RAs before promising them (see the [PBS cheat sheet](pbs.html)). Document eGFR, ACR and diabetes status in the letter so the GP can prescribe.
+* GLP-1 RA supply has been patchy. Have a back-up plan and tell the patient.
+* Many patients are under endocrinology or a GP for their diabetes. Write the "four pillars" plan clearly in the letter so everyone is pulling in the same direction.
+* Protocols are on the KHS intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* KDIGO 2022 diabetes in CKD guideline ([KDIGO, KI, 2022](https://pubmed.ncbi.nlm.nih.gov/36272764/))
+* See also [Flozins](flozins.html), [K](K.html), [HTN](HTN.html)

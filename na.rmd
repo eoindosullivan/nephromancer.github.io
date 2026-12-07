@@ -5,37 +5,49 @@ output:
     includes:
        in_header: GA_Script.html
 ---
+
+<div class = "blue">
+**TLDR**
+
+* Hyponatraemia is a water problem, and it's (nearly) always ADH.
+* Symptomatic? 3% saline as boluses, not a slow drip (SALSA). Then respect the speed limit: 10 in the first 24 hrs.
+* Overcorrecting? DDAVP clamp + 5% glucose. Don't be shy.
+* SIADH: fluid restriction works, but modestly (~3-4 mmol/L), and over a third don't get there. Next steps are urea or an SGLT2i, both have reasonable evidence now.
+* Urine Na <30 = low effective circulating volume. Not the other way round.
+</div>
+<br>
+
 ### Hyponatreamia
 
 * Hyponatraemia is all about ADH typically
 * Isothenuria normal in aging and in AKI/CKD.
   + Urine diulation is active and difficult 
-  + Normal adult can generate dilute urine - 50mOSM/Kg
+  + A normal adult can generate dilute urine, down to 50 mOsm/kg
   + "Normal" diet is 10mOSM/kg/day, so 70kg male = (10*70)=700/50(daily limit)=14litres
   + Elderly limit ~150 mOSM/kg. Diet intake can be low (tea and toast) e.g. (3*50)/150=1Litre/day. free water over this limit dilutes urine.
   
 * **Hypotonic** hyponatraemia requires treatment (probably), so confirm a pOSM if possible.
-* k+ is oncotic too ( and can buffer NA) - 20mmol/KCL = 40ml 3% NaCL - may overcorrect if not aware!
+* K+ is osmotically active too (and can buffer Na). 20 mmol KCl = 40 ml 3% NaCl, so you may overcorrect if not aware!
 
-* Urine Na: >30 mmol/l urinary Na = dry (NB low [Na] diet, diuretics, CKD - poor reabsorbtion (and impaired free water clearance too))
-* Urine Osm: <100 mmmol/L = appropriately dilute. 100 - serum osm = grey area.
-  + Remember that a **measured osm** also measures ineffective osmolues such as Urea or Ethanol - may be artefactually high and mask true hypoosmolar state
-* Non-hypotonic (hyperglycaemia, mannitol, hypertonic radiocontrast,pseudohyponatreamia) - conservative Rx
+* Urine Na: <30 mmol/L = low effective circulating volume, i.e. dry, or HF/cirrhosis (kidney hanging on to every bit of Na it can)
+  + >30 mmol/L = SIADH/euvolaemic, or the kidney losing salt: diuretics, CKD (poor reabsorption, and impaired free water clearance too), adrenal insufficiency, cerebral salt wasting
+  + Traps: diuretics make it uninterpretable. Tea-and-toast patients with a very low salt intake can have a low urine Na even with SIADH.
+* Urine Osm: <100 mOsm/kg = appropriately dilute. Between 100 and the serum osm is a grey area.
+  + Remember that a **measured osm** also measures ineffective osmoles such as urea or ethanol. It may be artefactually high and mask a true hypo-osmolar state
+* Non-hypotonic (hyperglycaemia, mannitol, hypertonic radiocontrast, pseudohyponatraemia): conservative Rx
 
 ### Correction
 
 * Hypertonic Saline: 3% 150 mls/20 mins. recheck while giving second bag. target increase of 5mmol/L
+* **Bolus beats drip.** [SALSA](https://pubmed.ncbi.nlm.nih.gov/33104189/) randomised 178 symptomatic patients (Na ≤125) to rapid intermittent boluses vs slow continuous infusion of 3%. Overcorrection was similar (17% vs 24%, not significant), but boluses needed less re-lowering (41% vs 57%) and got to target faster in the first hour. Boluses are what the guidelines say anyway, and now there's an RCT. Note overcorrection still happened in 1 in 6 even in the bolus arm, so measure frequently.
 * 0.9% Saline = 154mmol/L, 3% Saline =513mmol/L 
 * 1ml/kg/hr 3% NaCL corrects Na ~ 1mmol/l/hr. e.g. 70mls/hr =1. so 150mls = ~2ish.
 * **Speed limit:** 10/first 24 hrs, 8/24 hrs thereafter
 * Fix overcorrection with a DDAVP clamp as below: 5% glucose and DDAVP 2/4mcg sc as below
-* Once stable - give 3% saline as follows, remembering to substract bolus: 
+* Once stable, give 3% saline as follows, remembering to subtract the bolus: 
 
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
-6*([Totalbodywater](https://qxmd.com/calculate/calculator_344/total-body-water-watson-formula)+1)/(513-initial NA) = total volume - boluses already given.
+6*([Total body water](https://qxmd.com/calculate/calculator_344/total-body-water-watson-formula)+1)/(513-initial Na) = total volume, minus boluses already given.
 Divide by hours (typically 4). HDU and monitor every 4-6
 </div>
 <br>
@@ -62,9 +74,6 @@ Useful conceptually (in chronic state), not very quantitativly, and inconvienien
 
 **Calculation**
 
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 cH2O = uV - (uOsm x uV)/pOsm
 </div>
@@ -152,17 +161,37 @@ SC desmopressin at 2-4 mcg every 8-12 hours or intranasal desmopressin, 20 μg, 
 
 Not on European guidelines, no real well established role here. no RCT and hypernatreamia/osmotic demyelination risk. Avoid.
 
+### Fluid restriction
+
+Still first line in SIADH, and finally has an RCT. [Garrahy et al](https://pubmed.ncbi.nlm.nih.gov/32879954/) randomised 46 patients with chronic SIADH to 1L/day restriction vs nothing. Na went up 3 mmol/L at day 3 vs 1, and only 4 vs 1 at a month. Over a third didn't reach 130.
+
+* TLDR: it works, a bit. Expect a few mmol/L, not a cure.
+* Predictors of failure: urine osm >500, urine (Na + K) > serum Na (i.e. urine more concentrated than plasma, so restriction can't win here)
+* Restriction includes **all** fluids: soup, jelly, IV antibiotics in 100 mL bags. Patients and ward staff underestimate this.
+
 ### Urea
 
-Only in SIADH, ensure not volume deplete. A bit niche, most evidence from ITU.
+Only in SIADH, ensure not volume deplete. No longer that niche, it's moving up the list.
 
 *  oral intake of two to three doses of 30 g of urea over 24 hours or infusion of 80 g of urea as a 30% solution over six hours, water restriction (500 mL/24 hr), and sodium supplements (120 to 360 mmole/24 hr).
-* generally safe and well tolerated
+* In practice on the ward: 15-30 g oral daily (split if needed), titrate to Na.
+* Generally safe and well tolerated. The main complaint is the taste, and mixing it into orange juice or something strong helps.
+* Serum urea will go up. That's the drug working, not AKI, so warn the team before anyone panics.
+* Na rose ~9 mmol/L on average, similar to fluid restriction and vaptans and better than nothing. But it's all observational, no RCTs exist yet ([Chander et al, AJKD, 2025](https://pubmed.ncbi.nlm.nih.gov/39362395/)).
 * osmotic diuretic & Salt load, so main risks are overcorrection / volume depletion
 
-[58 patients at University of Pittsburgh Medical Center](https://cjasn.asnjournals.org/content/13/11/1627)
+58 patients at the University of Pittsburgh ([Rondon-Berrios et al, CJASN, 2018](https://cjasn.asnjournals.org/content/13/11/1627))
 
-[42 patients in a Belgian ITU ](https://pubmed.ncbi.nlm.nih.gov/22647340/)
+42 patients with SAH in a Belgian ITU ([Pierrakos et al, Ann Intensive Care, 2012](https://pubmed.ncbi.nlm.nih.gov/22647340/))
+
+### SGLT2 inhibitors
+
+The new kid on the block for SIADH. Glucosuria -> osmotic diuresis -> free water out. Basically "urea in a tablet" that a lot of our patients are on for other reasons anyway.
+
+* [Refardt 2020](https://pubmed.ncbi.nlm.nih.gov/32019783/): 88 inpatients with SIADH (Na <130), fluid restriction + empagliflozin 25 mg vs placebo for 4 days. Na up 10 vs 7 mmol/L. Best response if Na <125. No hypos or hypotension.
+* [Refardt 2023](https://pubmed.ncbi.nlm.nih.gov/36396331/): chronic SIADH outpatients, crossover, empagliflozin vs placebo for 4 weeks. Na up ~4 mmol/L (134 vs 130). Only 14 patients, but a hint of better cognitive scores.
+* My take: small trials, but physiologically sensible, cheap, oral, and safe-ish. A reasonable add-on to fluid restriction in chronic SIADH, especially if they have another reason for one (CKD, diabetes, HF). Usual SGLT2i cautions apply: sick day rules, euglycaemic DKA, genital mycotic infections.
+* Off label for this indication in Australia, so document the discussion.
 
 <br>
 
@@ -177,22 +206,22 @@ To excrete concentrated water ( i.e. not loose free water and push up your Na) a
 
 Intake: drinking the ocean, hypertonic saline, primary hyperaldo
 
-If not thirsty  - hypothalamic lesion?
+If not thirsty, think hypothalamic lesion?
 
 ### DI & Polyuria
 
 In patients with polyuria, diabetes insipidus is very unlikely if urine osmolality is >700 mOsmol/kg
 
-nephrogenic - lithium, hypercalcamia hypoK, medullary cystic disease, sickle cell, ceongentical, post obstructive 
+Nephrogenic: lithium, hypercalcaemia, hypoK, medullary cystic disease, sickle cell, congenital, post obstructive
 
-Central - trauma, surgery, invasive, booze
+Central: trauma, surgery, invasive, booze
 
 Give 2-4 mcg ddavp SC and monitor uOSM & vol every 30 mins for 2 hours. if Uosm increases = concentrating urine = responding = central. can be blunted due to chronic washout if longstanding ( and thus harder to coentrated due to loss of gradiant). should increment by 50% to outrule nephrogenic.
 
-* Urine osm > 600 - concentrating ok, ?GI/other loss ? intake
-* Urine osm  300-600 - partal DI. ol, CKD, post obstructive 
-* Urine osm = pOSM (~300) - osmotic diuresis? NB Urea is actually an effective osm in urine ( cant make it past tubular epithelium) in contrast to in the body!
-* Urine osm <pOSM - DI
+* Urine osm >600: concentrating ok, so ?GI/other loss ?intake
+* Urine osm 300-600: partial DI, old age, CKD, post obstructive
+* Urine osm = pOsm (~300): osmotic diuresis? NB urea is actually an effective osm in urine (can't make it past the tubular epithelium), in contrast to in the body!
+* Urine osm <pOsm: DI
 
 # Cerebral Salt wasting
 
@@ -207,45 +236,61 @@ May have high urinary Cl-
 Paradoxical role for HCTZ
 
 -   blockade of the Na-Cl cotransporter in the distal tubule leads to a decrease in GFR via Na/water secretion- > increased Na and water reabsorbotion in PT -> less delivery to CD where the concentratign issue is due to AQP issues
--   [May increase AQP channels and ENAC](https://pubmed.ncbi.nlm.nih.gov/15504936/)
+-   May increase AQP channels and ENaC ([Kim et al, JASN, 2004](https://pubmed.ncbi.nlm.nih.gov/15504936/))
 -   In Lithium induced DI , same paper showed reversal of downregulated AQP2 and increased DI
 
 NSAIDs may help by reducing reducing the diuretic effect of renal prostaglandins
 
 
+# Trials
+
+| Trial | Year | Population | Result (1 line) | So what? |
+|---|---|---|---|---|
+| [SALSA](https://pubmed.ncbi.nlm.nih.gov/33104189/) | 2021 | 178 symptomatic, Na ≤125, Korea | Rapid boluses vs slow infusion of 3%: same overcorrection, less re-lowering, faster to target | Bolus 3% for symptoms |
+| [Refardt (inpatient)](https://pubmed.ncbi.nlm.nih.gov/32019783/) | 2020 | 88 inpatients with SIADH, Na <130 | Empagliflozin + fluid restriction: Na up 10 vs 7 at day 4 | SGLT2i works as an add-on |
+| [Refardt (chronic)](https://pubmed.ncbi.nlm.nih.gov/36396331/) | 2023 | 14 outpatients, chronic SIADH, crossover | Empagliflozin: Na 134 vs 130 at 4 weeks | Tiny but promising for chronic |
+| [Garrahy](https://pubmed.ncbi.nlm.nih.gov/32879954/) | 2020 | 46 chronic asymptomatic SIADH | Fluid restriction 1L: Na up ~3-4 vs 1, a third didn't reach 130 | Modest. Have a plan B. |
+| [Urea meta-analysis](https://pubmed.ncbi.nlm.nih.gov/39362395/) | 2025 | Observational studies of urea in SIADH | Na up ~9 mmol/L, similar to fluid restriction and vaptans | Effective, cheap, tastes bad. Still no RCT. |
+| [SODIUM-HF](https://pubmed.ncbi.nlm.nih.gov/35381194/) | 2022 | HF outpatients, Na <100 mmol/day vs usual care | No reduction in clinical events | See Sodium restriction below |
+
+<div class = "green">
+**Local tips**
+
+* Urea isn't a standard ward stock item. Check with pharmacy how they source it before you write it up on a Friday afternoon.
+* 3% saline on the ward: check where your hospital allows it to run (HDU vs ward) and how often Na must be checked.
+* Hyponatraemia and hypertonic saline protocols are on the KHS intranet site.
+</div>
+<br>
+
 # Guidelines & Protocols
 
-[European Renal-Endocrine hyponatreamia guideline](https://eje.bioscientifica.com/view/journals/eje/170/3/G1.xml)
+Hyponatraemia treatment standard 2024 ([NDT, 2024](https://pubmed.ncbi.nlm.nih.gov/39009016/))
+
+European Renal-Endocrine hyponatraemia guideline ([Spasovski et al, Eur J Endocrinol, 2014](https://eje.bioscientifica.com/view/journals/eje/170/3/G1.xml))
 
 # Key Papers
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
-[Nature Reviews Nephrology: DI](https://www.nature.com/articles/s41572-019-0103-2).
+Diabetes insipidus primer ([Christ-Crain et al, Nat Rev Dis Primers, 2019](https://www.nature.com/articles/s41572-019-0103-2)).
 <br>
 
 </div>
 <br>
 
-[Desalination](https://pubmed.ncbi.nlm.nih.gov/8992919/)
+Desalination ([Steele et al, Ann Intern Med, 1997](https://pubmed.ncbi.nlm.nih.gov/8992919/))
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
-* 22 women post uncomplicated gyne surgery - given saline / Hartmans. s[Na] dropped in 21/22.
-* Hyponatremia was generally caused by generation of electrolyte-free water during excretion of hypertonic urine-a desalination process. ADH at it again.
+* 22 women post uncomplicated gynae surgery, given saline / Hartmann's. s[Na] dropped in 21/22.
+* Hyponatraemia was generally caused by generation of electrolyte-free water during excretion of hypertonic urine, a desalination process. ADH at it again.
 </div>
 <br>
 
 # Sodium Restriction
 
-Evidence for restriction, especially in people with a reasonable intake is pretty weak - K+ is likely more important
+Evidence for restriction, especially in people with a reasonable intake, is pretty weak. K+ is likely more important.
 
-### Sodium-HF
+### [Sodium-HF](https://pubmed.ncbi.nlm.nih.gov/35381194/)
 
 *low salt dietary intervention in self reportedly low intake population with limited baseline info*
 

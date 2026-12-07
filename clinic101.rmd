@@ -8,13 +8,13 @@ output:
 
 Basic workflow for newcomers to EOS Gen Neph clinic.
 
-###  **Timekeeping is essential – a 30 min slot means:**
+###  **Timekeeping is essential: a 30 min slot means:**
 
 -   15-20 mins to see patient
 -   5-10 mins to discuss with SMO (knock on door, we can discuss in corridor before joining patient)
 -   If AT or experienced BPT level, and if a case is within competency, its not essential need to call SMO in for each case, can move to next patient. Always welcome to get me for any case.
 -   Quick letter if fast enough, otherwise next patient and letters later.
--   Phone reviews are often reasonable to push back in the list if there are other patients are in the waiting room – review the list in the ieMR scheduling tab (don’t forget to hit refresh).
+-   Phone reviews are often reasonable to push back in the list if there are other patients are in the waiting room, so review the list in the ieMR scheduling tab (don’t forget to hit refresh).
 
 ### **In the clinic, a generic approach:**
 
@@ -23,8 +23,8 @@ Basic workflow for newcomers to EOS Gen Neph clinic.
 -   BP, weight, volume assessment.
 -   Confirm medications (“Any side effects I can help you with?” etc), any recent medical developments and update the problem list and medication list accordingly.
 -   Formulate a plan with the patient that works for them, and if required come discuss with SMO or action and discuss after clinic.
--   Empower the patient to be involved in their health and clinic visits – blood pressure diaries (home BP machine recommended), BGL and dietary diaries etc. Show them their results and images, print them, let them keep hardcopies. Show them the eGFR graphs, invite them to get stuck into those numbers if they wish.
--   Follow up intervals are personalised, but low risk CKD is 3-6 months typically. Easy to adjust - we can discuss after clinic.
+-   Empower the patient to be involved in their health and clinic visits, e.g. blood pressure diaries (home BP machine recommended), BGL and dietary diaries etc. Show them their results and images, print them, let them keep hardcopies. Show them the eGFR graphs, invite them to get stuck into those numbers if they wish.
+-   Follow up intervals are personalised, but low risk CKD is 3-6 months typically. Easy to adjust, and we can discuss after clinic.
 -   Give the patient blood test form before they go. Consider giving a duplicate if they worry they might lose it.
 -   Hospital labs, scans most convenient as integrates with ieMR easily. Otherwise, if patient has no preference convenience to retrieve: SNP&QML \> Mater \> 4cyte \> others. Radiology all much the same, but stick to the big names, small sites often hard to access.
     
@@ -36,9 +36,6 @@ Basic workflow for newcomers to EOS Gen Neph clinic.
 -   Format with the key details at the top, I try use something like:
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 
 -   CKD3 \| IGAN
@@ -52,9 +49,6 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 Or if HD patient
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
 
 -   ESKD \| DKD
@@ -70,7 +64,7 @@ div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
 ## **Letters:**
 
 -   Every visit should be followed up by a letter
--   I strongly recommend writing to patient and cc’ing in GP – after all you are here to care for them, not the GP.
+-   I strongly recommend writing to patient and cc’ing in GP. After all, you are here to care for them, not the GP.
 -   Use the letter to summarise progress, reiterate the plan ( and in particular repeat any important or complicated discussions to ensure they don’t forget), highlight changes made to medications, any required referrals or follow up events, and roughly when follow up is due next.
 
 ##  **Learning:**

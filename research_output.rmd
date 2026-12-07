@@ -72,7 +72,9 @@ search <- entrez_search(
 )
 
 # Get summaries for all results using web_history (no 414 error!)
-multi_summs <- entrez_summary(db = "pubmed", web_history = search$web_history)
+multi_summs <- do.call(c, lapply(seq(0, search$count - 1, by = 500), \(start)
+  entrez_summary(db = "pubmed", web_history = search$web_history, retstart = start, retmax = 500)))
+class(multi_summs) <- c("esummary_list", "list")
 
 # Extract titles or other metadata
 titles <- extract_from_esummary(multi_summs, "title")
@@ -82,7 +84,7 @@ search_year <- function(year, term){
     entrez_search(db="pubmed", term=query, retmax=0)$count
 }
 
-year <- 2008:2025
+year <- 2008:as.integer(format(Sys.Date(), "%Y"))
 papers <- sapply(year, search_year, term= searchstring, USE.NAMES=FALSE)
 
 data <- data.frame(year, papers)
@@ -117,10 +119,10 @@ ggplot(top_journals, aes(reorder(journal, n.papers), n.papers)) +
  scale_y_continuous(breaks = 1:20,minor_breaks = NULL)+
     scale_x_discrete("Journal") +
     theme_minimal() +
-    ggtitle("Top 20 Most Frequent Journals, 2008-2025") 
+    ggtitle(paste0("Top 20 Most Frequent Journals, 2008-", format(Sys.Date(), "%Y"))) 
 
 ```
 
 
-Methodology: These data are generated in R using a call to the Entrez-pubmed database through the R package "rentrez" - well the excellent fork by [Allen Baron](https://github.com/allenbaron) that overcomes a search string length limitation. The search term used is a manually updated list of staff names and ORCID IDs, as well as variations on the string "Kidney Health Service[Affiliation]". This isn't an exact (or high yield) process and as such it is likely to be a tad incomplete as well as having a non-zero false positive rate, but for the purposes of graphing trends in output its fairly effective.  
+Methodology: These data are generated in R using a call to the Entrez-pubmed database through the R package "rentrez", well, the excellent fork by [Allen Baron](https://github.com/allenbaron) that overcomes a search string length limitation. The search term used is a manually updated list of staff names and ORCID IDs, as well as variations on the string "Kidney Health Service[Affiliation]". This isn't an exact (or high yield) process and as such it is likely to be a tad incomplete as well as having a non-zero false positive rate, but for the purposes of graphing trends in output its fairly effective.  
 

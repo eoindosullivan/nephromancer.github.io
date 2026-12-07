@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Plasma exchange (PEX)</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Plasma exchange (PEX)</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>PEX removes things that live in the plasma: autoantibodies, immune
+complexes, paraproteins, protein-bound toxins. It does nothing about
+ongoing production, so it always needs to go with treatment of the
+cause.</li>
+<li>Strongest evidence: TTP (where it saves lives), anti-GBM disease,
+hyperviscosity, and some neurology (GBS, myasthenic crisis). In ANCA
+vasculitis it’s no longer routine (PEXIVAS).</li>
+<li>Replacement fluid: albumin for most. FFP for TTP, and if there’s a
+bleeding risk or a recent biopsy.</li>
+<li>Give rituximab and IVIG <strong>after</strong> PEX, not before, or
+you’ll exchange them straight back out.</li>
+<li>Check fibrinogen and calcium. Hold the ACEi (bradykinin reactions
+with albumin).</li>
+</ul>
+</div>
+<p><br></p>
+<div id="how-it-works" class="section level2">
+<h2>How it works</h2>
+<ul>
+<li><strong>Centrifugal</strong> (apheresis unit): spins blood into
+components and removes the plasma. Can run on good peripheral
+veins.</li>
+<li><strong>Membrane filtration</strong> (on a dialysis machine with a
+plasma filter): uses a dialysis catheter, often run by the renal
+unit.</li>
+<li><strong>Plasma volume (L)</strong> ≈ 0.07 x weight (kg) x (1 -
+Hct)</li>
+<li>A session usually exchanges 1-1.5 plasma volumes. 1 plasma volume
+removes about 63% of an intravascular substance, 1.5 removes about 78%.
+There are diminishing returns after that, which is why we do multiple
+sessions instead of bigger ones.</li>
+<li><strong>Where the target lives </strong> IgM is mostly
+intravascular, so it clears well (hyperviscosity). IgG is about half
+extravascular, so it re-equilibrates between sessions and levels
+rebound. Hence daily or alternate day sessions for IgG-mediated
+disease.</li>
+</ul>
+</div>
+<div id="indications" class="section level2">
+<h2>Indications</h2>
+<p>Based on the ASFA 2023 guideline, simplified.</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Condition</th>
+<th>Strength</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TTP (acquired)</td>
+<td>Strong</td>
+<td>Daily PEX with FFP + steroids + rituximab +/- caplacizumab. Don’t
+delay</td>
+</tr>
+<tr class="even">
+<td>Anti-GBM disease</td>
+<td>Strong</td>
+<td>Daily until antibodies gone. Not usually for the dialysis-dependent
+kidney-limited patient (see <a href="GBM.html">GBM</a>)</td>
+</tr>
+<tr class="odd">
+<td>Hyperviscosity (e.g. Waldenström)</td>
+<td>Strong</td>
+<td>Fast symptom relief, IgM clears well</td>
+</tr>
+<tr class="even">
+<td>GBS, myasthenic crisis</td>
+<td>Strong</td>
+<td>Neurology-led. IVIG is an alternative</td>
+</tr>
+<tr class="odd">
+<td>Recurrent FSGS after transplant</td>
+<td>Reasonable</td>
+<td>Often with rituximab. Better if started early</td>
+</tr>
+<tr class="even">
+<td>Antibody-mediated rejection, desensitisation (HLA, ABOi)</td>
+<td>Reasonable</td>
+<td>Part of a combination with IVIG +/- rituximab</td>
+</tr>
+<tr class="odd">
+<td>Severe cryoglobulinaemic vasculitis</td>
+<td>Reasonable</td>
+<td>With immunosuppression and treating the cause (e.g. hep C)</td>
+</tr>
+<tr class="even">
+<td>Catastrophic antiphospholipid syndrome</td>
+<td>Reasonable</td>
+<td>With anticoagulation, steroids, IVIG</td>
+</tr>
+<tr class="odd">
+<td>ANCA vasculitis</td>
+<td>Individualise</td>
+<td>Consider in very severe AKI/dialysis, double positive,
+life-threatening lung haemorrhage (see <a
+href="anca.html">ANCA</a>)</td>
+</tr>
+<tr class="even">
+<td>aHUS</td>
+<td>Bridge only</td>
+<td>Complement inhibition (eculizumab/ravulizumab) is the treatment.
+Rule out TTP first</td>
+</tr>
+<tr class="odd">
+<td>Myeloma cast nephropathy</td>
+<td>Weak</td>
+<td>Fix the light chains with chemo. PEX didn’t help in RCT</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="replacement-fluid" class="section level2">
+<h2>Replacement fluid</h2>
+<ul>
+<li><strong>4-5% albumin</strong>: the default. No infection risk, no
+allergic reactions, but no clotting factors either.</li>
+<li><strong>FFP</strong>: for TTP (it replaces ADAMTS13), and in anyone
+bleeding, at high bleeding risk, or within ~48 hours of a kidney biopsy.
+Risks: allergic reactions, citrate load, TRALI.</li>
+<li>Mix: many units finish the last part of each exchange with FFP if
+fibrinogen is falling.</li>
+</ul>
+</div>
+<div id="complications" class="section level2">
+<h2>Complications</h2>
+<ul>
+<li><strong>Citrate toxicity</strong> (hypocalcaemia): perioral
+tingling, cramps, then arrhythmia. Slow the rate, give calcium. More
+common with FFP (which contains citrate).</li>
+<li><strong>Coagulopathy</strong>: albumin replacement depletes
+fibrinogen and other factors. Check fibrinogen before each session.
+Below ~1-1.5 g/L, swap some albumin for FFP.</li>
+<li><strong>Hypotension</strong>: fluid shifts, especially in the small
+or unwell.</li>
+<li><strong>Bradykinin reactions</strong>: flushing and hypotension with
+albumin in patients on ACE inhibitors. Hold the ACEi for 24 hours
+before.</li>
+<li><strong>Infection</strong>: line infections, and
+hypogammaglobulinaemia after repeated sessions. Check IgG and consider
+IVIG if low and infected.</li>
+<li><strong>Line complications</strong>: bleeding, thrombosis,
+pneumothorax.</li>
+</ul>
+</div>
+<div id="drugs-and-pex" class="section level2">
+<h2>Drugs and PEX</h2>
+<ul>
+<li>Drugs that are highly protein bound with a small volume of
+distribution get removed.</li>
+<li><strong>Rituximab</strong>: give after a session and ideally leave
+24-48 hours before the next.</li>
+<li><strong>IVIG</strong>: give after the course, or it gets
+removed.</li>
+<li><strong>Eculizumab</strong>: needs supplemental doses after
+PEX.</li>
+<li>Antibiotics and other drugs: dose after the session where possible.
+Ask pharmacy.</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/2062330/">Rock et
+al</a></td>
+<td>1991</td>
+<td>102 with TTP</td>
+<td>PEX beat plasma infusion for response and survival</td>
+<td>Why PEX is the backbone of TTP treatment</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/11388816/">Levy et
+al</a></td>
+<td>2001</td>
+<td>71 anti-GBM, PEX + CYC + steroids</td>
+<td>Good kidney survival if creat &lt;500, poor if dialysis
+dependent</td>
+<td>Treat anti-GBM early and hard</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/16330788/">Clark et
+al</a></td>
+<td>2005</td>
+<td>104 myeloma with AKI</td>
+<td>PEX did not significantly improve the composite of death, dialysis
+or low GFR</td>
+<td>Not routine in cast nephropathy</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/17582159/">MEPEX</a></td>
+<td>2007</td>
+<td>137 ANCA with creat &gt;500</td>
+<td>More renal recovery at 3 months with PEX vs methylpred</td>
+<td>Old basis for PEX in severe ANCA</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/30625070/">HERCULES</a></td>
+<td>2019</td>
+<td>145 acquired TTP</td>
+<td>Caplacizumab added to PEX: faster platelet recovery, fewer
+recurrences and deaths</td>
+<td>Standard add-on in TTP, may cut PEX sessions</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/32053298/">PEXIVAS</a></td>
+<td>2020</td>
+<td>704 severe ANCA</td>
+<td>No reduction in death/ESKD with PEX</td>
+<td>Not routine in ANCA</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35217581/">Walsh et al, PEX
+meta-analysis</a></td>
+<td>2022</td>
+<td>9 RCTs in ANCA</td>
+<td>PEX probably reduces ESKD at 12 months, more so at high risk, with
+more serious infections</td>
+<td>Individualise in the sickest</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37017433/">ASFA
+guideline</a></td>
+<td>2023</td>
+<td>Guideline</td>
+<td>Evidence-graded indications for apheresis</td>
+<td>The reference for indications</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>Ring the apheresis/dialysis team early, before the confirmatory
+results if the clinical picture is convincing (TTP, for us anti-GBM). It
+takes time to organise a line, a machine and a nurse.</li>
+<li>Bloods before each session: FBC, coags with fibrinogen, ionised
+calcium, and the target (e.g. anti-GBM titre, platelets and LDH in
+TTP).</li>
+<li>Don’t forget to write the rituximab up <strong>after</strong> the
+PEX session.</li>
+<li>PEX and apheresis referral protocols are on the KHS intranet
+site.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37017433/">ASFA 2023
+guidelines on therapeutic apheresis (Connelly-Smith et al, J Clin Apher,
+2023)</a></li>
+<li>See also <a href="anca.html">ANCA</a>, <a href="GBM.html">GBM</a>,
+<a href="TMA.html">TMA</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

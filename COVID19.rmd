@@ -22,9 +22,9 @@ output:
 
 ## Paxlovid
 
--   Nirmatrelvir is an orally administered antiviral agent inhibiting the SARS-CoV-2 3-chymotrypsin–like cysteine protease enzyme (Mpro), also referred to as 3C-like protease or nsp5 protease, which renders the protein incapable of processing polyprotein precursors and prevents viral replication
+-   Nirmatrelvir is an orally administered antiviral agent inhibiting the SARS-CoV-2 3-chymotrypsin-like cysteine protease enzyme (Mpro), also referred to as 3C-like protease or nsp5 protease, which renders the protein incapable of processing polyprotein precursors and prevents viral replication
 -   Ritonavir is a CYP3A4 inhibitor and enhances nirmatrelvir’s bioavailability
--   [EPIC-HR](https://www.nejm.org/doi/full/10.1056/nejmoa2118542) showed in high risk, mild-mod (non hospitalised) patients f COVID-19–related hospitalization or death by day 28 was 89% lower in the treatment group than in the placebo group. There were 13 deaths, all in the placebo group. 
+-   [EPIC-HR](https://www.nejm.org/doi/full/10.1056/nejmoa2118542) showed in high risk, mild-mod (non hospitalised) patients, COVID-19-related hospitalization or death by day 28 was 89% lower in the treatment group than in the placebo group. There were 13 deaths, all in the placebo group. 
 -   No eGFR <30 in the group
 
 [Prescribing Nirmatrelvir/Ritonavir for COVID-19 in Advanced CKD](https://cjasn.asnjournals.org/content/17/8/1247)
@@ -40,6 +40,6 @@ output:
 -   If used in Tx patients even with eGFR >60 can spike tac levels 10x. proceed very cautiously / stop tac if used at all. 
 -   Avoid in hepatic dysfn or eGFR <30 in tx setting.
 
-[Tx guideance](https://www.myast.org/sites/default/files/AST%20Statement%20on%20Oral%20Antiviral%20Therapy%20for%20COVID%20Jan%204%20%282%29.pdf)
+[AST statement on oral antiviral therapy for COVID-19](https://www.myast.org/sites/default/files/AST%20Statement%20on%20Oral%20Antiviral%20Therapy%20for%20COVID%20Jan%204%20%282%29.pdf)
 
 ![Summary of tx guidance](images/paxlovid_tx.jpg)

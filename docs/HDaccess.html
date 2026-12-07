@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>HD vascular access</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">HD vascular access</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>Plan early. A fistula can take months to mature. Refer for access
+when dialysis looks likely within about a year (eGFR ~15-20 and falling,
+or a high KFRE). At MN, aim to refer 7 months prior to when you think
+they will need the AVF to get about a 90% chance of having a working
+fistula at commencement (local QI data)</li>
+<li>“Right access, right patient, right time” (KDOQI 2019). Fistula
+first isn’t always right. In an older patient with limited life
+expectancy, a graft, very low EF%, a catheter or PD may serve them
+better.</li>
+<li><strong>Save the veins.</strong> No cannulas, blood draws or PICCs
+in the arm planned for access (ideally neither arm) in CKD 4-5.</li>
+<li>Examine the access at every visit: look, feel, listen. Most problems
+are picked up by a good exam.</li>
+<li>Catheters are the main source of serious infection. Get people off
+them when you can, and use the lock strategies that work - moving field
+right now, ongoing trials at MN.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="types-of-access" class="section level2">
+<h2>Types of access</h2>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Access</th>
+<th>Pros</th>
+<th>Cons</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AV fistula (AVF)</td>
+<td>Lowest infection risk, longest lasting once working</td>
+<td>Takes 6-12 weeks+ to mature, a good chunk never mature</td>
+</tr>
+<tr class="even">
+<td>AV graft (AVG)</td>
+<td>Usable within 2-4 weeks (some early-cannulation grafts in days)</td>
+<td>More stenosis, thrombosis and infection than a fistula</td>
+</tr>
+<tr class="odd">
+<td>Tunnelled CVC</td>
+<td>Immediately usable, no needles</td>
+<td>Highest infection, central vein stenosis, poorer dialysis</td>
+</tr>
+<tr class="even">
+<td>Endovascular AVF</td>
+<td>No open surgery</td>
+<td>Needs suitable anatomy, longer term data still coming</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="planning" class="section level2">
+<h2>Planning</h2>
+<ul>
+<li>Vein mapping ultrasound before surgery.</li>
+<li>Order of preference is usually distal before proximal
+(radiocephalic, then brachiocephalic, then brachiobasilic
+transposition), non-dominant arm first. But anatomy and the patient’s
+priorities decide.</li>
+<li>Avoid subclavian lines and PICCs in anyone who may need access.
+Central stenosis ruins the whole arm.</li>
+<li>A pacemaker or ICD lead on one side makes the other arm the better
+choice.</li>
+</ul>
+</div>
+<div id="is-it-mature-the-rule-of-6s" class="section level2">
+<h2>Is it mature? The rule of 6s</h2>
+<ul>
+<li>Diameter ≥6 mm</li>
+<li>Flow ≥600 mL/min</li>
+<li>Depth &lt;6 mm from the skin</li>
+<li>About 6 weeks after creation</li>
+</ul>
+<p>If it’s not maturing by 6 weeks, get an ultrasound and a fistulogram.
+Accessory veins and juxta-anastomotic stenosis are fixable.</p>
+</div>
+<div id="examining-the-access" class="section level2">
+<h2>Examining the access</h2>
+<ul>
+<li><strong>Look:</strong> aneurysms, shiny or thin skin, scabs that
+won’t heal, swelling of the arm or face (central stenosis), collateral
+veins on the chest.</li>
+<li><strong>Feel:</strong> a normal fistula is soft with a thrill at the
+anastomosis. A hard, pulsatile (“water hammer”) fistula suggests an
+outflow stenosis. A weak, flat fistula suggests inflow trouble.</li>
+<li><strong>Listen:</strong> a normal bruit is low pitched and
+continuous. A high pitched, discontinuous (systolic only) bruit means
+stenosis.</li>
+<li><strong>Arm elevation test:</strong> raise the arm. A normal fistula
+collapses. If it stays full, think outflow stenosis.</li>
+<li><strong>Augmentation test:</strong> occlude the fistula a few cm
+from the anastomosis. A good pulse augmentation means the inflow is
+fine.</li>
+<li>Dialysis clues: rising venous pressures, poor flows, prolonged
+bleeding after needle removal, recirculation, falling Kt/V.</li>
+</ul>
+</div>
+<div id="problems" class="section level2">
+<h2>Problems</h2>
+<p><strong>Stenosis and thrombosis</strong></p>
+<ul>
+<li>Angioplasty is the mainstay. Drug-coated balloons improve patency in
+fistulas (IN.PACT AV Access). Stent grafts help at the venous
+anastomosis of grafts and for recurrent stenosis.</li>
+<li>A clotted access needs urgent thrombectomy (radiology or surgery),
+ideally within 24-48 hours.</li>
+<li>Clopidogrel reduced early fistula thrombosis but didn’t improve how
+many became usable. Fish oil and aspirin didn’t help (FAVOURED).</li>
+</ul>
+<p><strong>Steal syndrome (HAIDI)</strong></p>
+<ul>
+<li>Cold, painful, pale or numb hand, worse on dialysis. Ulcers or
+necrosis are urgent.</li>
+<li>More common with proximal (brachial) fistulas, diabetes and
+peripheral vascular disease.</li>
+<li>Surgical options: banding, DRIL, revision. Don’t sit on it.</li>
+</ul>
+<p><strong>High-output heart failure</strong></p>
+<ul>
+<li>Think about it with very high flow fistulas (roughly &gt;1.5-2
+L/min) and new heart failure.</li>
+<li>Banding or ligation (after transplant, many people consider ligating
+big fistulas, but it’s an individual decision).</li>
+</ul>
+<p><strong>Aneurysms</strong></p>
+<ul>
+<li>Most are fine. Danger signs: shiny thin skin, ulceration, scabs that
+won’t heal, rapid growth, bleeding. These need urgent surgical review
+because they can rupture.</li>
+</ul>
+<p><strong>Infection</strong></p>
+<ul>
+<li>Fistula infections usually respond to antibiotics. Graft infections
+often need the graft removed.</li>
+</ul>
+</div>
+<div id="catheter-care-and-crbsi" class="section level2">
+<h2>Catheter care and CRBSI</h2>
+<ul>
+<li>Strict aseptic technique, exit site care, and only use for dialysis
+(no blood draws by the ward).</li>
+<li><strong>Lock solutions:</strong> weekly alteplase lock reduced
+catheter dysfunction and bacteraemia vs heparin (PreCLOT).
+Taurolidine/heparin reduced CRBSI by about 70% (LOCK-IT-100).</li>
+<li><strong>Suspected CRBSI:</strong> blood cultures from the catheter
+and peripherally (or from the circuit), then empirical vancomycin plus
+gram negative cover.</li>
+<li><strong>Remove the catheter</strong> for <em>S. aureus</em>,
+<em>Pseudomonas</em>, fungi, tunnel infection, septic shock, or
+bacteraemia persisting &gt;72 hours. For other organisms, a guidewire
+exchange or antibiotic lock plus systemic antibiotics may be
+enough.</li>
+<li><em>S. aureus</em> bacteraemia: echo, and longer treatment (often
+4-6 weeks).</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/18477783/">DAC fistula
+(clopidogrel)</a></td>
+<td>2008</td>
+<td>877 new fistulas</td>
+<td>Clopidogrel cut early thrombosis (12% vs 20%), no change in becoming
+usable (both ~60% failed)</td>
+<td>Maturation failure is the real problem</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/19458364/">DAC graft
+(dipyridamole + aspirin)</a></td>
+<td>2009</td>
+<td>649 new grafts</td>
+<td>1 year primary patency 28% vs 23%</td>
+<td>Small benefit. Grafts need lots of interventions</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/20147715/">Stent graft vs
+angioplasty</a></td>
+<td>2010</td>
+<td>Graft venous anastomosis stenosis</td>
+<td>6 month patency 51% vs 23% with stent graft</td>
+<td>Stent grafts for graft stenosis</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/21268722/">PreCLOT</a></td>
+<td>2011</td>
+<td>225 new tunnelled catheters</td>
+<td>Weekly alteplase lock: less malfunction (20% vs 35%) and less
+bacteraemia</td>
+<td>Consider alteplase locks</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/28055065/">FAVOURED</a></td>
+<td>2017</td>
+<td>567 new fistulas, ANZ and UK</td>
+<td>Fish oil and aspirin didn’t reduce fistula failure (47% vs 47%)</td>
+<td>Don’t bother</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/32778223/">KDOQI vascular
+access guideline</a></td>
+<td>2019</td>
+<td>Guideline</td>
+<td>“ESKD Life-Plan”: right access, right patient, right time</td>
+<td>Individualise, not fistula at all costs</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/33761220/">IN.PACT AV
+Access</a></td>
+<td>2020</td>
+<td>Dysfunctional fistulas</td>
+<td>Drug-coated balloons improved 6 month patency vs plain balloons</td>
+<td>DCB for fistula stenosis</td>
+</tr>
+<tr class="even">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/37678222/">LOCK-IT-100</a></td>
+<td>2023</td>
+<td>795 HD catheters</td>
+<td>Taurolidine/heparin cut CRBSI by 71% (2% vs 8%)</td>
+<td>Antimicrobial locks work</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>Refer to the vascular access team early, and check if vein mapping
+can be done before the surgical appointment.</li>
+<li>If a fistula feels wrong at clinic, organise a fistula ultrasound
+before it clots, not after.</li>
+<li>Access surveillance, catheter lock and CRBSI protocols are on the
+KHS intranet site.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li>KDOQI vascular access guideline 2019 update (<a
+href="https://pubmed.ncbi.nlm.nih.gov/32778223/">Lok et al, AJKD,
+2020</a>)</li>
+<li>See also <a href="HD.html">HD</a>, <a href="HomeHD.html">Home
+HD</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

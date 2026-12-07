@@ -13,7 +13,7 @@ The classic **podocytopathy**
 
 -   Huge aetiology for a relatively generic pathological pattern
 -   Podocyte- 300-500 per glom in humans, don’t regenerate well
--   Pod depletion is central to the disease process – death, senescence, apoptosis -\>podocytopaenia -\> glomerlular sclerosis
+-   Pod depletion is central to the disease process: death, senescence, apoptosis -\> podocytopaenia -\> glomerular sclerosis
 -   During pod injury -\> misdirected filtration -\> adhesion of the tuft to bowmans capsule -\>progressive adhesions and scar
 -   In animal models the podocyte depletion correlates with proteinuria and glomerular sclerosis
 -   Seems there’s a threshold of maybe 20% of depletion before series disease kicks
@@ -21,27 +21,27 @@ The classic **podocytopathy**
 
 # Primary FSGS
 
--   Classic presentation – microscopy of the kidney biopsy demonstrates FSGS lesions, electron microscopy of the kidney biopsy demonstrates diffuse foot process effacement, and clinically the patients display nephrotic syndrome.
+-   Classic presentation: microscopy of the kidney biopsy demonstrates FSGS lesions, electron microscopy of the kidney biopsy demonstrates diffuse foot process effacement, and clinically the patients display nephrotic syndrome.
 -   No other obvious cause of FSGS
--   Circulating factor? – supar- beta3integring?
+-   Circulating factor? suPAR-beta3 integrin?
     -   Cardiotrophin-like cytokine 1
     -   IL6 family
--   Returns after tx, Savin 2006(?96) NEJM- 33/56 tx’d recurred – PEX reduced the glom permeability to albumin here
+-   Returns after tx, Savin 2006(?96) NEJM: 33/56 tx’d recurred, PEX reduced the glom permeability to albumin here
 -   Classic NEJM 2012 resolution of recurrent FSGS when a failing “recurrent FSGS” was tx’d into a second patient
 -   Low serum alb
 -   Bx: collapsing, tip lesion, NOS are all common
--   On the EM – foot process effacement, in contrast to secondary forms
--   Steroid sensitive or dependant. Responsive to IS – if not improving consider if secondary and screen
+-   On the EM: foot process effacement, in contrast to secondary forms
+-   Steroid sensitive or dependant. Responsive to IS, if not improving consider if secondary and screen
 -   Steroids: 1mg/kg, max 80mg, 16-week max trial, if respond give \>=6 months. CNI/cyclosporine alternative
 -   Spontaneous remission rates are \>20%.
 -   NS have worse kidney prognosis than non-nephrotic patients, with 10-year kidney survival rates of 57% compared to 92% in those with lower degrees of proteinuria
 -   Response of proteinuria predicts outcome Troyanov JASN 2005
--   40% don’t response to steroids – only 20% renal survival in this group
+-   40% don’t response to steroids, only 20% renal survival in this group
 -   Adults with FSGS who do not have nephrotic syndrome should be evaluated for a secondary cause
 
 # Maladaptive
 
--   Glom load\>capacity – hyperfiltering and stretching podocytes
+-   Glom load\>capacity, hyperfiltering and stretching podocytes
     -   Unilateral renal agensis, hypoplasia
     -   Renal ablation
     -   Obesity
@@ -52,7 +52,7 @@ The classic **podocytopathy**
 -   May lack oedema
 -   Large body size ?Premature birth
 -   Bx: large gloms, glom scars tend to perihilar (\>-50%)
--   Often responds to conservative therapy – ACEi/ARB low dose thiazide, NA restrict
+-   Often responds to conservative therapy: ACEi/ARB low dose thiazide, NA restrict
 -   Lose weight, stop anabolic steroids
 
 # APOL1 FSGS
@@ -62,8 +62,8 @@ The classic **podocytopathy**
 -   Diseases tend to progress faster if homozygous
 -   Fertile soil hypothesis: Podocytes (maybe vascular cells) are more susceptible to injury due to altered endolysomal function or inflammatory signalling
 -   Gorillas have risk alelles, chimps don’t. mice don’t.
--   Aboriginal Australians likely don’t as they arrived in Australia 50000 years ago after an African migration 72000 years ago. It is thought the APOL1 G1 and G” arose in sub Saharan Africans only about 5000-10000 years ago. ( https://www.kidney-international.org/article/S0085-2538(17)30086-8/fulltext)
--   72% west African/sub–Saharan FSGS
+-   Aboriginal Australians likely don’t as they arrived in Australia 50000 years ago after an African migration 72000 years ago. It is thought the APOL1 G1 and G2 arose in sub Saharan Africans only about 5000-10000 years ago. ([Hoy et al, KI, 2017](https://www.kidney-international.org/article/S0085-2538(17)30086-8/fulltext))
+-   72% west African/sub-Saharan FSGS
 -   Can manifest in various ways due to additional factors: Associated with HIVAN, aterionephrosclerosis (misattributed to HTN perhaps), sickle cell (RR3.4), prematurity, drug induced (interferon),eclampsia (RR 1.6)
 -   Transplant: Risk in donor genotype (HR 3.8) ( no effect in recipient)
 -   Seems to explain about 75% of HIVAN and even much of “primary” FSGS in case control studies
@@ -73,15 +73,15 @@ The classic **podocytopathy**
 
 #  Genetic FSGS
 
--   Up to 20% of steroid resistant FSGS patients ( yaeo et al CJASN 2019) – about 55% col4a3/4/5, 40% podocyte and 5% CAKUT genes
+-   Up to 20% of steroid resistant FSGS patients ([Yao et al, CJASN, 2019](https://pubmed.ncbi.nlm.nih.gov/30647093/)), about 55% col4a3/4/5, 40% podocyte and 5% CAKUT genes
     -   Mendelian AR AD
     -   Mitochondrial
     -   X-linked
 -   Typically slit diaphragm/podocyte defects
 -   Family hx/ consanguinity
--   Extra renal manifestations – skeletal, neurological, eye, ear, urogenital
--   Why – might help prognosis and hunt for extra-renal manifestations, transplant and family implications, family closure
--   Acetyl Q10 in some diseases – worth checking
+-   Extra renal manifestations: skeletal, neurological, eye, ear, urogenital
+-   Why: might help prognosis and hunt for extra-renal manifestations, transplant and family implications, family closure
+-   Acetyl Q10 in some diseases, worth checking
 -   Steroids generally don’t work, CNI’s might
 -   Good Conservative care vital
 -   Whole exome sequencing probably overtaking the panels
@@ -98,10 +98,10 @@ The classic **podocytopathy**
 
 # Meds
 
--   Interferon – drives APOL1 gene expression
--   Bisphosphonates - collapsing
--   lithium – primary phenotype
--   CNI - adaptive
+-   Interferon: drives APOL1 gene expression
+-   Bisphosphonates: collapsing
+-   lithium: primary phenotype
+-   CNI: adaptive
 -   Amphotericin
 -   Heroin
 
@@ -125,10 +125,10 @@ figures from KGIDO GN 21
 ## Rx Notes
 
 -   Podocytes love steroids, seems to strengthen the cytoskeleton
--   CNI (nat med 2008 Faul,C) – stabilises synaptopodin
+-   CNI (nat med 2008 Faul,C) stabilises synaptopodin
 -   ?voclosporin
--   Rituximab – appears to stabilised podocyte membrane also (ravani et al CJASN 2016)
--   Sparsentan – Endothelian1/ARB – DUET – decreased proteinuria, phase 3 ongoing
+-   Rituximab appears to stabilise podocyte membrane also (ravani et al CJASN 2016)
+-   Sparsentan: Endothelin1/ARB. DUET: decreased proteinuria, phase 3 ongoing
 -   CCR2 antoagonism
 -   Abatacept in B7-1 prositive proteinuric kidney disase 9 NEJM13
 -   VEGFr is an attractive signalling pathway as is TGFB-TGF-R1 ( could my drug work here?)
@@ -147,8 +147,8 @@ This discussion would not be complete without a  critique of how we (arbitrarily
 
 Per Glassock on the ASN forums
 
-# misc - compile and order later
-https://jasn.asnjournals.org/content/29/3/759
+# misc: compile and order later
+[De Vriese et al, JASN, 2018](https://jasn.asnjournals.org/content/29/3/759)
 
 1) primary vs secondary cause
 
@@ -176,7 +176,7 @@ Classically, your "permeability or immune mediated" FSGS should respond to treat
 
 KDIGO: FSGS-UC (for undetermined cause). It is conceivable that patients with FSGS-UC have secondary or genetic forms of FSGS that have not yet been elucidated
 
-FSGS –histological variants – unsure how useful this really is clinically
+FSGS histological variants: unsure how useful this really is clinically
 
 -   Collapsing
 -   Perihilar
@@ -187,7 +187,7 @@ FSGS –histological variants – unsure how useful this really is clinically
     -   Garbage bag of everything else
 -   TIP variant
 
-May have segmental scar (classic, tip and perihilar) which can be missed and misdiagnosed as MCD – these can often be later reclassified as “presumed FSGS wen the patient doesn’t get better)
+May have segmental scar (classic, tip and perihilar) which can be missed and misdiagnosed as MCD, these can often be later reclassified as “presumed FSGS when the patient doesn’t get better)
 
 
 

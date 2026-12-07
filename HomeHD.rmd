@@ -1,0 +1,94 @@
+---
+title: "Home haemodialysis"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Home HD lets people dialyse longer and more often, on their own schedule. That means better BP, phosphate and fluid control, more freedom, and often getting back to work.
+* Australia and NZ do a lot of home HD by world standards. Offer it to anyone who might suit, not just the young and fit.
+* More hours and more sessions improve biochemistry and LV mass (Culleton, FHN Daily), but the hard outcome and quality of life data are mixed (FHN Nocturnal, ACTIVE Dialysis).
+* Intensive (nocturnal) HD transforms pregnancy outcomes in dialysis patients.
+* Safety is about training, needle and line security, and a plan for when things go wrong.
+</div>
+<br>
+
+## Who suits it?
+
+**Good candidates**
+
+* Motivated, and wants independence and flexibility
+* Stable on dialysis, with a reliable access (fistula is ideal, a CVC is possible but higher risk at home)
+* Able to learn the technique (most people can) and recognise problems
+* Has a home with space, a suitable water supply and power, and ideally someone around (not always required)
+
+**Think harder about**
+
+* Cognitive impairment, poor vision or dexterity (but assisted options exist)
+* Unstable housing or no space
+* Recurrent intradialytic hypotension or arrhythmias
+* Carer burnout: if a partner is doing the work, check in on them too
+
+## Schedules
+
+| Schedule | Typical | Notes |
+|---|---|---|
+| Conventional home HD | 3x/week, 4-5 hrs | Same as in-centre, but at home and on your terms |
+| Alternate night nocturnal | Every second night, 7-8 hrs | A very popular Australian model. Gets rid of the long gap |
+| Short daily | 5-6x/week, 2-3 hrs | Often on low-flow, portable systems |
+| Nightly nocturnal | 5-6 nights/week, 7-8 hrs | The most dialysis. Great phosphate and BP, but a big commitment |
+
+## What changes when they get more dialysis?
+
+* **Phosphate:** long nocturnal sessions remove so much phosphate that binders often stop, and some need phosphate added to the dialysate.
+* **BP:** often improves enough to cut or stop antihypertensives. Review regularly.
+* **Fluid:** smaller interdialytic gains, less cramping and post-dialysis washout.
+* **Diet:** can usually be liberalised (more fluid, potassium and phosphate). Tell the dietitian.
+* **Anaemia and bone:** recheck ESA, vitamin D and calcimimetic needs.
+* **Residual kidney function:** may decline faster with frequent nocturnal HD. Worth keeping in mind for someone with good urine output.
+* **Pregnancy:** intensive HD (>36 hrs/week) is the best option for a pregnant woman on dialysis.
+
+## Access
+
+* Fistula with rope-ladder or buttonhole cannulation.
+* **Buttonhole:** easier self-cannulation and fewer aneurysms, but a trend to more access infections in pooled data. If you use it, scab removal and site disinfection technique matter a lot. Some units use topical antimicrobial at the site.
+* **Rope-ladder:** spreads the punctures along the fistula. Many units prefer it.
+* Frequent HD in FHN showed a trend toward more access events. Watch the access closely.
+
+## Safety
+
+* **Needle dislodgement / venous needle bleeding:** secure taping, keep the access visible, and use wetness/blood leak detectors, especially overnight.
+* **Line separation and air:** locked connections, machine alarms, training on what to do.
+* **Water quality:** RO water treatment and regular testing.
+* **Emergency plan:** what to do with a machine failure, bleeding or feeling unwell. Who to call. A backup in-centre slot if needed.
+* **Remote monitoring** is increasingly available and can help reassure solo dialysers.
+
+## Trials
+
+| Trial | Year | Population | Result| So what? |
+|---|---|---|---|---|
+| [Culleton et al](https://pubmed.ncbi.nlm.nih.gov/17878421/) | 2007 | 52 in-centre HD, Canada | Nocturnal (6x/wk) reduced LV mass (15 g), improved phosphate and BP. No change in overall QoL | Intensive HD helps the heart and phosphate |
+| [FHN Daily](https://pubmed.ncbi.nlm.nih.gov/21091062/) | 2010 | 245 in-centre HD | 6x/week HD improved death or LV mass, and death or physical health | Frequent HD has real benefits |
+| [FHN Nocturnal](https://pubmed.ncbi.nlm.nih.gov/21775973/) | 2011 | 87 home nocturnal vs conventional | No definite benefit on co-primary outcomes. Better phosphate and BP, trend to more access events | Benefits aren't guaranteed. Watch the access |
+| [Hladunewich et al](https://pubmed.ncbi.nlm.nih.gov/24525032/) | 2014 | 22 Toronto vs 70 US pregnancies on HD | Live births 85% with >36 hrs/week vs 48% with ≤20 hrs/week | Intensify HD in pregnancy |
+| [ACTIVE Dialysis](https://pubmed.ncbi.nlm.nih.gov/28151412/) | 2017 | 200 HD (in-centre and home), incl. ANZ | Extended hours (≥24/week): no change in overall QoL, better labs, fewer meds | More hours helps biochemistry, not necessarily how people feel |
+| [Buttonhole vs rope-ladder meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35866782/) | 2022 | 15 studies | Buttonhole: fewer aneurysms, stenosis and haematomas, non-significant trend to more infection | Choose with infection prevention in mind |
+
+<div class = "green">
+**Local tips**
+
+* Raise home therapies (PD and home HD) at the CKD education stage, not after six months of in-centre HD when people have settled in.
+* Training takes several weeks, so plan the referral early and check the home (water, power, space) in parallel.
+* Ask the home therapies team (KPECC) about help with electricity and water costs for home dialysis patients.
+
+</div>
+<br>
+
+## Key papers & resources
+
+* ANZDATA annual report, home dialysis chapter ([ANZDATA](https://www.anzdata.org.au/))
+* See also [HD](HD.html), [PD](PD.html)

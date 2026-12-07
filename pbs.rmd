@@ -28,8 +28,8 @@ output:
   | **Ciclosporin 100 mg** | Dose to trough, usually BD | **5636P** | 120 caps | 5 | **6643** transplant; **6631** nephrotic syndrome | S100 HSD Public. Multiple other indications also exist. |
   | **Everolimus 1 mg** | Dose to trough, usually BD | **5737Y** | 240 tabs | 5 | **5795** renal transplant | S100 HSD Public. Renal allograft rejection. |
   | **Sirolimus 1 mg** | Dose to trough, usually daily | **9549N** | 200 tabs | 5 | **5795** | S100 HSD Public. Renal allograft rejection. |
-  | **Azathioprine 50 mg** | Usually **1–2 mg/kg/day** | **2687K** | 100 tabs | 5 | Nil | General Schedule, unrestricted. |
-  | **Valganciclovir 450 mg** | Prophylaxis usually **900 mg daily**; treatment **900 mg BD** if normal renal function | **9569P** | 120 tabs | 5 | **15800 / 15814** | S100 HSD Public. CMV infection/disease. **Renally adjust.** Two PBS streamlined restrictions exist — select the applicable code. |
+  | **Azathioprine 50 mg** | Usually **1-2 mg/kg/day** | **2687K** | 100 tabs | 5 | Nil | General Schedule, unrestricted. |
+  | **Valganciclovir 450 mg** | Prophylaxis usually **900 mg daily**; treatment **900 mg BD** if normal renal function | **9569P** | 120 tabs | 5 | **15800 / 15814** | S100 HSD Public. CMV infection/disease. **Renally adjust.** Two PBS streamlined restrictions exist, so select the applicable code. |
   
   ### Transplant notes
   
@@ -45,9 +45,9 @@ output:
   
   | Drug | Usual dose | PBS item | Max quantity | Repeats | Authority code | PBS / practical note |
   |---|---|---:|---:|---:|---:|---|
-  | **Finerenone 10 mg** | 10–20 mg daily according to eGFR/K | **13335W** | 28 tabs | 5 | **14097** | CKD with type 2 diabetes. |
+  | **Finerenone 10 mg** | 10-20 mg daily according to eGFR/K | **13335W** | 28 tabs | 5 | **14097** | CKD with type 2 diabetes. |
   | **Finerenone 20 mg** | 20 mg daily if appropriate | **13316W** | 28 tabs | 5 | **14097** | Same restriction. Monitor K and renal function. |
-  | **Patiromer 8.4 g** | Usually start **8.4 g daily**, titrate to K | **13609G** continuing | 30 sachets | 5 | **14327** | Chronic hyperkalaemia — continuing treatment. Initial PBS treatment requires a non-streamlined authority. |
+  | **Patiromer 8.4 g** | Usually start **8.4 g daily**, titrate to K | **13609G** continuing | 30 sachets | 5 | **14327** | Chronic hyperkalaemia, continuing treatment. Initial PBS treatment requires a non-streamlined authority. |
   | **Tolvaptan 45/15 mg** | 45 mg AM + 15 mg ~8 h later; uptitrate as tolerated | **11600M** continuing | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. Initial authority item **11602P**. |
   | **Tolvaptan 60/30 mg** | 60 mg AM + 30 mg later | **11593E** | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. |
   | **Tolvaptan 90/30 mg** | 90 mg AM + 30 mg later | **11596H** | 1 × 28-day pack | 5 | **8288** | ADPKD continuing treatment. Aim for highest tolerated dose. |
@@ -66,4 +66,4 @@ output:
 - **Patiromer continuing:** code `14327`
 - **Tolvaptan continuing:** code `8288`
 - **Cinacalcet continuing:** code `10067`
-- **Ozempic:** 1.34mg/ml 5 repeats `authortiy required - DM2 `
+- **Ozempic:** 1.34mg/ml 5 repeats `authority required: DM2`

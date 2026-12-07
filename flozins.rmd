@@ -1,0 +1,99 @@
+---
+title: "Flozins (SGLT2 inhibitors)"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Probably the biggest thing to happen to CKD since ACEi. Kidney and heart protection, with or without diabetes.
+* Start if eGFR ≥20 and they have albuminuria, diabetes or HF. Keep going until dialysis or transplant. Probably ok to continue, but no good evidence just yet, so proceed with caution until then.
+* The eGFR dip in the first few weeks is the drug working. **Don't stop it.**
+* Sick day rules every time you prescribe. Euglycaemic DKA is rare, but nasty and easy to miss, as the glucose can be normal. stop pre surgery.
+* They lower K slightly , uric acid and help Na in SIADH. Nice bonus.
+</div>
+<br>
+
+## How they work (the nephrology version)
+
+* Block Na-glucose reabsorption in the proximal tubule -> more Na reaches the macula densa -> **tubuloglomerular feedback** switches on -> afferent arteriole constricts -> intraglomerular pressure drops.
+* Basically the opposite end of the glomerulus to ACEi (which dilate the efferent). Together they're additive.
+* That pressure drop is why eGFR dips early, and why it protects the kidney long term.
+* Other bits: mild natriuresis and osmotic diuresis, less proximal tubule O2 demand, ketones as a fuel, raised EPO (Hb goes up a bit), lower uric acid.
+* Glucose lowering is weak once eGFR is <45, but the kidney and heart benefit isn't. Don't stop it because "it won't work for their sugars".
+
+## Who
+
+KDIGO 2024 in a nutshell:
+
+* **T2D + CKD, eGFR ≥20** -> yes
+* **CKD without diabetes, eGFR ≥20, with ACR ≥ ~20 mg/mmol** -> yes
+* **Heart failure** (any EF), regardless of ACR -> yes
+* CKD with eGFR 20-45 and lower ACR -> reasonable, weaker evidence
+* Once started, continue below eGFR 20 until dialysis or transplant if tolerated
+
+**Grey zones / not well studied**
+
+* Kidney transplant: mostly observational data, looks safe and probably helpful. Many units now use them, especially for PTDM, HF or proteinuria. RCTs ongoing.
+* Dialysis: RENAL LIFECYCLE (dapagliflozin in advanced CKD, dialysis and transplant) is underway. Watch this space.
+* ADPKD: excluded from the big trials. Theoretical concern about vasopressin (more water excretion -> more ADH -> cyst growth). Not routinely used.
+* Type 1 diabetes: DKA risk much higher. Only with endocrinology on board.
+* Active immunosuppression for GN: excluded or under-represented in trials. Once the acute storm has passed and they have residual proteinuria, I use them.
+
+## Starting
+
+* Dapagliflozin 10 mg or empagliflozin 10 mg daily. No titration needed for the kidney.
+* Check eGFR at 2-4 weeks if you're nervous, but **expect a dip of ~3-5 mL/min**. Only worry if it falls >30%, then look for volume depletion or another cause (e.g. too much diuretic).
+* Elderly on big diuretic doses: consider cutting the loop dose first, they may get a bit dry.
+* On insulin or a sulfonylurea: may need to reduce to avoid hypos (talk to the GP or endo).
+
+## Safety
+
+<div class = "blue">
+**Sick day rules (SADMANS).** Stop if vomiting, diarrhoea, not eating and drinking, or acutely unwell: **S**ulfonylureas, **A**CEi, **D**iuretics, **M**etformin, **A**RBs, **N**SAIDs, **S**GLT2i. Restart once eating and drinking normally for 24-48 hrs.
+</div>
+<br>
+
+* **Euglycaemic DKA** is the one to know about. Triggers: surgery, fasting, acute illness, low-carb/keto diets, alcohol, insulin dose reduction. Glucose may be <14. Check ketones in any unwell patient on a flozin with a HAGMA (see [H+ & HCO3](acidbase.html)).
+* **Surgery / procedures**: withhold beforehand and until eating and drinking normally. Follow the current ADS/ANZCA periop guidance and the KHS intranet protocol (usually withheld 2-3 days before).
+* **Genital mycotic infections**: common-ish, mostly mild. Hygiene advice upfront saves a lot of grief. Fournier's gangrene is rare but real.
+* **Volume depletion**, mainly in the elderly on diuretics.
+* Amputation signal was canagliflozin-specific (CANVAS) and not seen in later trials.
+
+## Bonus effects
+
+* Lower K and less hyperK on RAASi/MRA, which helps you keep those going (see [K](K.html))
+* Raise Na in SIADH, a useful add-on (see [Na](na.html))
+* Raise Mg a bit, handy in the tac-treated transplant patient (see [Mg](mg.html))
+* Hb goes up by ~0.5-1 g/dL and may reduce ESA needs. Don't mistake it for polycythaemia.
+* Uric acid falls
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [CREDENCE](https://pubmed.ncbi.nlm.nih.gov/30990260/) | 2019 | 4401 T2D + albuminuric CKD (eGFR 30-90) | Canagliflozin cut kidney failure/doubling creat/renal or CV death by 30% | The first kidney outcome trial. Stopped early for benefit. |
+| [DAPA-CKD](https://pubmed.ncbi.nlm.nih.gov/32970396/) | 2020 | 4304 CKD (eGFR 25-75, albuminuria), ~1/3 no diabetes | Dapagliflozin cut kidney outcomes by ~39%, and death too | Works without diabetes |
+| [EMPA-KIDNEY](https://pubmed.ncbi.nlm.nih.gov/37314722/) | 2023 | 6609 CKD, eGFR 20-45 (any ACR) or 45-90 with ACR ≥200 mg/g | Empagliflozin cut kidney progression or CV death by 28% | Widest CKD population, down to eGFR 20 |
+| [SMART-C meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36351458/) | 2022 | 13 trials, ~90,000 people | Kidney progression down ~37%, similar with or without diabetes | Class effect, regardless of diabetes |
+| [HF meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36041474/) | 2022 | 5 trials (DAPA-HF, EMPEROR-Reduced/Preserved, DELIVER, SOLOIST) | Fewer CV deaths and HF hospitalisations across the EF range | Any HF = flozin |
+| [EMPA-KIDNEY long-term](https://pubmed.ncbi.nlm.nih.gov/39453837/) | 2025 | 4891 followed up for 2 years after the trial stopped | Benefit persisted after stopping the drug (overall HR 0.79) | Legacy effect, every year on it counts. Start early. |
+| [CONFIDENCE](https://pubmed.ncbi.nlm.nih.gov/40470996/) | 2025 | ~800 T2D + CKD, finerenone vs empagliflozin vs both | Combination cut ACR ~30% more than either alone, no safety surprises | Start both together rather than one at a time |
+
+<div class = "green">
+**Local tips**
+
+* Check the current PBS criteria for the CKD indication before prescribing (see the [PBS cheat sheet](pbs.html)). DO IT YOURSELF, dont ask the GP to do your job for you, start the meds today.
+* Write the sick day rules into the clinic letter and send to patient. Most patients haven't heard of them.
+* Pre-op clinics sometimes miss these. If your patient is booked for surgery, flag it.
+
+</div>
+<br>
+
+## Key papers & resources
+
+* [KDIGO 2024 CKD guideline](https://kdigo.org/guidelines/ckd-evaluation-and-management/)
+* See also [DKD](DKD.html)

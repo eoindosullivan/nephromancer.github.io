@@ -12,14 +12,14 @@ output:
 
 All comers..
 
-[Indian Cohort of 174](https://pubmed.ncbi.nlm.nih.gov/30155666/)
+Indian Cohort of 174 ([Jain et al, Rheumatol Int, 2018](https://pubmed.ncbi.nlm.nih.gov/30155666/))
 
 -   **Renal Involvement**: 50% invovlment ( screened 174)
 -   **Tubular  Lesions**: 29/174 had RTA. Younger. Periodic paralysis.
--   **Bx**: few bx - , TIN 9/17, IGA 3/17. 
+-   **Bx**: few bx: TIN 9/17, IGA 3/17. 
 
 
-[French Cohort of 95 Biopsy proven Renal involvment](https://hal.science/hal-01791205)
+French Cohort of 95 Biopsy proven Renal involvement ([Jasiek et al, Rheumatology, 2017](https://hal.science/hal-01791205))
 
 -   **Renal Involvement**: 97.9% had tubulointerstitial nephritis (TIN), with plasma cell infiltrates in 75%.
 -   **Glomerular Lesions**: Found in 23.2% of patients, often associated with cryoglobulinemia.
@@ -27,11 +27,11 @@ All comers..
 -   **Treatment**: Corticosteroids improved kidney function, though no added benefit was seen with immunosuppressive agents like rituximab.
 -   **Outcome**: Despite fibrosis, significant improvement in eGFR was observed
 
-[Mayo](https://pubmed.ncbi.nlm.nih.gov/19679669/) biopsed 24/7276 patients over 24 years. 71% TIN, 2 cryos, 2 FSGS. 83% pred, 17 ritux. Generally improved and didnt progress regardless of Rx.
+Mayo ([Maripuri et al, CJASN, 2009](https://pubmed.ncbi.nlm.nih.gov/19679669/)) biopsied 24/7276 patients over 24 years. 71% TIN, 2 cryos, 2 FSGS. 83% pred, 17 ritux. Generally improved and didnt progress regardless of Rx.
 
 ### RTA
 
-[Chinese Cohort of 257 pSS RTA](https://pubmed.ncbi.nlm.nih.gov/36383239/)
+Chinese Cohort of 257 pSS RTA ([Zhang et al, Clin Rheumatol, 2023](https://pubmed.ncbi.nlm.nih.gov/36383239/))
 
 -   **Age** pSS patients with RTA had younger disease onset  (40 vs 46)
 -   **Higher EULAR Sjogrens Disease activity index** disease activity
@@ -40,6 +40,6 @@ All comers..
 
 ## Treatment
 
-Steroids for TIN, [CTX is an option](https://pubmed.ncbi.nlm.nih.gov/29241210/), particularly higher risk, high IgG levels 
+Steroids for TIN, CTX is an option ([Shen et al, Am J Nephrol, 2017](https://pubmed.ncbi.nlm.nih.gov/29241210/)), particularly higher risk, high IgG levels 
 
 # Systemic Sclerosis

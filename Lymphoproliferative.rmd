@@ -17,7 +17,7 @@ Almost all patterns of injury can occur. The unique factor is that a **monoclona
 -   Glom/tubulointerstitial/vascular lesions due to monocloncal protein
 -   Glom lesions due to cytokines
 -   Paraneoplastic (amyloid, acid-base)
--   Intravascular invasion – gloms can become occluded by the atpypical lymphoid cells- A wee bit like tx glomerulitis – AKI, fever, weight loss
+-   Intravascular invasion: gloms can become occluded by the atypical lymphoid cells, a wee bit like tx glomerulitis, with AKI, fever, weight loss
 -   Indirect: nephrocalcinosis, tumour lysis, hyperviscosity syn, DIC, TMA, TIN, Drugs
 
 
@@ -29,7 +29,7 @@ Almost all patterns of injury can occur. The unique factor is that a **monoclona
 
 **B cell with monocolonal gammopathy:**
 
--   Cryoglobulins – granular/tubule-fibrillar
+-   Cryoglobulins: granular/tubule-fibrillar
 -   Non cryos: granular/tubule-fibrillar/crystalline
 -   Other: AL amyloid, cast nephropathy, light chain tubulopathy
 
@@ -42,7 +42,7 @@ Almost all patterns of injury can occur. The unique factor is that a **monoclona
 # Suss
 
 -   Older age group
--   History of MGUS/lymphoma – can be historical
+-   History of MGUS/lymphoma: can be historical
 -   Any abnormal pattern on bx, anything weird about an interstitial infiltrate ( like monomorphic, nesting and clumping a bit)
 -   Get a CD3 (t-cell marker) CD20 (B- cell marker) and Kappa and lamda LC stains
 

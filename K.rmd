@@ -6,6 +6,30 @@ output:
        in_header: GA_Script.html
 ---
 
+
+<div class = "blue">
+**TLDR**
+
+* HyperK: stabilise (Ca), shift (insulin/glucose, salbutamol), remove (binders, diuretics, dialysis). Shifting buys you a few hours, it doesn't remove anything.
+* Insulin/dextrose causes a lot of hypos in kidney patients. Use 5 units or extra glucose if eGFR is low, and check BSL hourly for at least 4-6 hours.
+* ECG is unreliable (see below). Context is king.
+* Chronic hyperK: use a binder to keep the RAASi/MRA going rather than stopping the drug that's actually protecting the kidney and heart.
+* Refractory hypoK? Fix the Mg.
+</div>
+<br>
+
+## HypoK: workup
+
+* First, is it a shift or a loss? Insulin, beta agonists, alkalosis, refeeding, thyrotoxicosis (see periodic paralysis below).
+* **Spot urine K:Cr**: >1.5 mmol/mmol suggests renal loss, <1.5 suggests GI/intake. 24hr urine K >20 mmol/day with hypoK = renal wasting.
+* The TTKG is dead. The people who invented it told us to stop using it ([Kamel & Halperin, Curr Opin Nephrol Hypertens, 2011](https://pubmed.ncbi.nlm.nih.gov/21788894/)). Don't.
+* Renal loss -> look at BP and acid-base:
+  + HTN + alkalosis = mineralocorticoid excess (see Hyperaldo section below)
+  + Normal BP + alkalosis = diuretics, vomiting, Bartter/Gitelman
+  + Acidosis = RTA type 1 or 2, DKA, amphotericin (see [H+ & HCO3](acidbase.html))
+* **Check Mg.** Low Mg opens ROMK and the K drains away regardless of what you give (see [Mg](mg.html)).
+* Oral KCl is safer and nearly as fast. IV KCl peripherally at max 10 mmol/hr is the usual ward limit, central and monitored if faster.
+
 ## HypoK periodic paralysis
 
 This is just a summary of a post I wrote back on [Renal fellow network](https://www.renalfellow.org/2014/08/28/hypokalemic-periodic-paralysis) as a Reg. 
@@ -65,16 +89,45 @@ This is just a summary of a post I wrote back on [Renal fellow network](https://
 
 -   i.e. HypoK & Alkalosis **& HTN**
 
--   Obvious overlap here with the monogenic causes of [HTN](www.nephromancer.com/htn) - info on both pages
+-   Obvious overlap here with the monogenic causes of [HTN](HTN.html), info on both pages
 
 #### Adrenal hyperfunction / primary hyperaldosteronism
 
 -   including adrenal adenoma, adrenal hyperplasia, and adrenal carcinoma.
 
 
-#### Syndrome of apparent mineralocorticoid excess
+#### Syndrome of apparent mineralocorticoid excess (SAME)
 
-TBC
+The key bit of physiology: the mineralocorticoid receptor (MR) can't tell cortisol from aldosterone, it binds both with equal affinity. Cortisol circulates at 100-1000x the concentration of aldo. So why aren't we all hypertensive and hypoK? Because the collecting duct has a bouncer, **11-beta-hydroxysteroid dehydrogenase type 2 (11β-HSD2)**, which converts cortisol to inactive cortisone before it reaches the MR. Lose the bouncer and cortisol floods the MR. Looks exactly like hyperaldo, except the aldo is on the floor.
+
+**Congenital SAME**
+
+-   Autosomal recessive loss of function in *HSD11B2*
+-   Classic picture is a kid: low birth weight, failure to thrive, polyuria/polydipsia (hypoK-induced nephrogenic DI), severe early HTN, nephrocalcinosis, hypoK alkalosis
+-   Milder variants (partial enzyme activity) can turn up in adults as "just" low-renin HTN. Worth a thought in the young hypertensive with suppressed renin and aldo once you've ruled out the usual suspects.
+
+**Acquired SAME** (much more common)
+
+-   Licorice (see below): glycyrrhetinic acid inhibits 11β-HSD2
+-   Some herbal medicines and Chinese medicine preparations contain glycyrrhizin. You have to ask specifically, people don't think of these as "medications"
+-   **Posaconazole** (and to a lesser extent itraconazole) inhibits 11β-HSD2 (+/- 11β-hydroxylase). Very relevant in our lung/heme/kidney transplant patients on azole prophylaxis who suddenly develop HTN and hypoK. Easy to blame the tac.
+-   Ectopic ACTH / severe Cushings: so much cortisol that the enzyme is simply overwhelmed. Profound hypoK is a clue to ectopic ACTH over pituitary Cushings.
+
+**Diagnosis**
+
+-   Low renin, low aldo, hypoK alkalosis, HTN. Serum cortisol usually normal.
+-   Raised urinary cortisol:cortisone metabolite ratio, i.e. (THF + allo-THF) / THE. Needs a urine steroid profile, which is a send-away test, so talk to the endocrine lab first.
+-   Genetic testing (*HSD11B2*) if young / familial
+
+**Treatment**
+
+-   Remove the cause (stop the licorice, switch the azole if possible)
+-   Block the MR with spironolactone or eplerenone
+-   Or block ENaC with amiloride
+-   Low salt diet, K replacement
+-   Congenital: dexamethasone can help (suppresses ACTH and therefore endogenous cortisol, and dex itself has little MR activity). Thiazide for the hypercalciuria/nephrocalcinosis.
+
+[Review: AME, comprehensive overview of molecular genetics. J Transl Med 2022](https://pubmed.ncbi.nlm.nih.gov/36329487/)
 
 #### Liddles
 
@@ -84,7 +137,7 @@ Autosomal dominant Gain of function of ENAC
 
 #### Licorice ingestion = Syndrome of Apparent Mineralocorticoid Excess
 
-[six tea bags of ‘Twinings Comforting’ liquorice tea dail](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298563/)
+Six tea bags of ‘Twinings Comforting’ liquorice tea daily was enough to do it ([Varma et al, JRSM Open, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298563/))
 
 European licorice is worse than american stuff, more GZA
 
@@ -96,6 +149,7 @@ European licorice is worse than american stuff, more GZA
 -   The European Union’s scientific committee on food recommends a daily upper limit of 100 mg for glycyrrhizin6 which is present in approximately 50g liquorice (assuming a content of 0.2% glycyrrhizin)
 -   11β-HSD2 can remain suppressed for 2 weeks or so after withdrawal of licorice, but the RAS axis can remain suppressed for months , perhaps 4
 -  inhibition of 11β-HSD2 decreases the urinary ratio of cortisone metabolites to cortisol metabolites which is a diagnostic clue for this mechanism of secondary hypertension
+-  Who gets into trouble with licorice? Nice [2026 review of the clinical risk factors](https://pubmed.ncbi.nlm.nih.gov/42292819/)
 
 ### Renal artery stenosis and renin secreting tumors. 
 
@@ -107,10 +161,10 @@ TBC
 
 ## Renin:Aldosterone ratio
 
--   Liddle’s — low renin, low aldo (appropriate suppression in face of gained function)
--   Licorice and SAME — low renin, low aldo ( body is responding appropriatly and shutting down in face of feedback)
--   Renal artery stenosis and renin-secreting tumors — high renin, high aldo ( kidneys think blood flow is low)
--   Adrenal hyperfunction — low renin, high aldo (appropriately suppressed renin)
+-   Liddle’s: low renin, low aldo (appropriate suppression in face of gained function)
+-   Licorice and SAME: low renin, low aldo (body is responding appropriately and shutting down in face of feedback)
+-   Renal artery stenosis and renin-secreting tumors: high renin, high aldo (kidneys think blood flow is low)
+-   Adrenal hyperfunction: low renin, high aldo (appropriately suppressed renin)
 
 
 
@@ -135,6 +189,83 @@ Another summary of a [RFN post](https://www.renalfellow.org/2015/04/24/hyperkala
 
 #### Clinical Takeaway
 Context is king. As always. The severity of hyperkalemia should be gauged using a comprehensive clinical assessment rather than relying solely on ECG. For patients with pacemakers or ICDs, act promptly to manage elevated potassium levels and consider early calcium supplementation, especially if calcium channel blockers are in use. **Avoid the trap of being falsely reassuring by a normal ECG.**
+
+## HyperK: is it real?
+
+Pseudohyperkalaemia is common. Be suss if the K doesn't fit the story.
+
+* Haemolysed sample, fist clenching, tourniquet on too long, small needle, delayed processing (especially samples sitting in a cold GP fridge overnight)
+* Very high platelets or WCC: K leaks out of cells during clotting. Repeat on a heparinised (plasma) sample or a blood gas.
+* CLL with a huge WCC can go the other way and leak K in heparinised samples and the pneumatic tube (reverse pseudohyperK). Walk it to the lab.
+* EDTA contamination: K sky high, Ca on the floor. Wrong tube order.
+
+## HyperK: acute workflow
+
+<div class = "blue">
+**1. Stabilise** (if ECG changes, or K ≥6.5, or you're worried)
+
+* Calcium gluconate 10% 30 mL IV over 5-10 mins (or calcium chloride 10% 10 mL centrally, about 3x the Ca per mL). Repeat if ECG changes persist. Lasts ~30-60 mins.
+
+**2. Shift**
+
+* Actrapid 10 units + 50 mL 50% glucose IV. Use **5 units** (or add a 10% glucose infusion) if eGFR <30 / on dialysis, pre-treatment BSL <7, low body weight or not diabetic. Insulin hangs around when the kidney can't clear it, so late hypos at 2-4 hours are the classic.
+* BSL hourly for 4-6 hours. Drops K by ~0.6-1.0 mmol/L in 30-60 mins.
+* Salbutamol 10-20 mg nebulised. Additive to insulin, ~0.5-1.0 mmol/L. Causes tachycardia, so careful in IHD.
+* Bicarbonate: only if they're properly acidotic. Weak evidence on its own.
+
+**3. Remove**
+
+* Stop the culprits (ACEi/ARB/MRA, trimethoprim, NSAIDs, K supplements, heparin, CNIs if level high)
+* Loop diuretic if passing urine and not dry
+* Binder (see below)
+* Dialysis if refractory, oliguric AKI, or ESKD. HD drops K fast. Expect rebound at 1-2 hours post as cells release K, so recheck.
+
+**4. Recheck** K at 1-2 hours and 4-6 hours. Shifted K comes back.
+</div>
+<br>
+
+## Binders
+
+| | Sodium zirconium cyclosilicate (Lokelma) | Patiromer (Veltassa) | Sodium polystyrene sulfonate (Resonium A) |
+|---|---|---|---|
+| Exchanges K for | Na (and H+) | Ca | Na |
+| Onset | ~1 hour | ~7 hours | Hours-days, unpredictable |
+| Acute dose | 10 g tds up to 72 hrs | Not for acute | 15-30 g |
+| Maintenance | 5-10 g daily (5 g alternate days possible) | 8.4 g daily, titrate | |
+| Watch for | Oedema (Na load ~400 mg per 5 g), hypoK | HypoMg, constipation, separate other oral meds by 3 hours | Colonic necrosis (rare, worse with sorbitol), Na load, binds other drugs |
+
+* SZC is not a replacement for calcium/insulin in life-threatening hyperK. It's a remover, not a stabiliser.
+* In the dialysis patient with high pre-dialysis K, SZC on non-dialysis days fixes the numbers (DIALIZE), but didn't reduce arrhythmic events in DIALIZE-Outcomes. 
+
+## Chronic hyperK & keeping the RAASi
+
+* The most common reason people come off ACEi/ARB/MRA is hyperK, and those are the drugs protecting their heart and kidneys. Every time you stop one, ask if a binder or a tweak would let you keep it.
+* KDIGO 2024 supports using a binder to keep RAASi going rather than stopping it.
+* Before reaching for a binder: low K diet advice (but don't make them avoid all fruit and veg, that has its own harms), loop/thiazide if appropriate, fix acidosis (bicarb), stop NSAIDs and K supplements, and add an SGLT2i (lowers hyperK risk modestly).
+* Finerenone causes less hyperK than spironolactone, but still causes some. Check K at 4 weeks.
+* Advanced CKD (eGFR <30): STOP-ACEi showed stopping the ACEi/ARB didn't help eGFR. Don't stop it just because the eGFR is low.
+* Salt substitutes (KCl-enriched) are great for population BP but **dangerous in advanced CKD or on MRA/K-sparing drugs**. Ask about them, they're sitting on supermarket shelves.
+
+## Trials
+
+| Trial | Year | Population | Result (1 line) | So what? |
+|---|---|---|---|---|
+| [AMBER](https://pubmed.ncbi.nlm.nih.gov/31533906/) | 2019 | CKD (eGFR 25-45) + resistant HTN | Patiromer let more people stay on spironolactone | Binders enable MRA |
+| [DIALIZE](https://pubmed.ncbi.nlm.nih.gov/31201218/) | 2019 | 196 HD patients with predialysis hyperK | SZC kept predialysis K normal | Works in HD |
+| [SSaSS](https://pubmed.ncbi.nlm.nih.gov/34459569/) | 2021 | ~21,000 rural China, prior stroke or older + HTN | Salt substitute (25% KCl) reduced stroke, CV events and death. No hyperK signal | But excluded serious CKD and K-sparing drugs, so not your patients |
+| [DIAMOND](https://pubmed.ncbi.nlm.nih.gov/35900838/) | 2022 | HFrEF with hyperK or history of it | Patiromer enabled higher MRA use with less hyperK | Keep the MRA |
+| [STOP-ACEi](https://pubmed.ncbi.nlm.nih.gov/36326117/) | 2022 | 411 CKD4-5 on ACEi/ARB | Stopping did not improve eGFR at 3 years | Don't stop RAASi just because eGFR is low |
+| [DIALIZE-Outcomes](https://pubmed.ncbi.nlm.nih.gov/40618849/) | 2025 | 2690 HD with recurrent hyperK | Better K control (normokalaemia 74% vs 47%) but no effect on arrhythmia/SCD/stroke composite (HR 0.98). Stopped early (low events, high discontinuation) | Fixing the number didn't fix outcomes. Use for K control, not to prevent sudden death |
+
+<div class = "green">
+**Local tips**
+
+* Lokelma and Veltassa are PBS Authority Required for chronic hyperK. Check the current criteria at [pbs.gov.au](https://www.pbs.gov.au) before promising it to a patient. Resonium A is on the general schedule.
+* Pneumatic tube + CLL = rubbish K. Walk it or do a gas.
+* GP rings with a K of 6.8 on a sample from yesterday morning? Repeat it urgently (ideally a gas) before sending them to ED, unless they're unwell or the story fits.
+* Our hyperkalaemia and insulin-dextrose protocols are on the KHS intranet site.
+</div>
+<br>
 
 
 

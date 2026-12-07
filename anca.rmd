@@ -7,28 +7,42 @@ output:
 ---
 
 
-![Jennette et al Arthritis Rheum 2013; 6544: 1-11](images/vasculitis.png)
+<div class = "blue">
+**TLDR**
+
+* Name it properly: phenotype + serotype (e.g. MPO-ANCA MPA, PR3-ANCA GPA).
+* Always send ANCA **and** anti-GBM together. Don't try to be clever, dual positivity occurs in around 5% and will catch you out.
+* Don't wait for the biopsy to treat if they're unwell and the picture fits NB but do rule out infection (endocarditis! Pr3+ more commonly) first.
+* Induction: rituximab, cyclophosphamide, or both (we use the combination at MN, but theres debate in field, no solid evidence). Use **reduced-dose steroids** (PEXIVAS, LoVAS) 
+* PEX is no longer routine. Consider it in the really sick: creat >300ish or dialysis, double positive, life-threatening lung haemorrhage. Note that even in alveolar haemorrhage it's controversial now and without much evidence. People will fight you over this at conferences.
+* Maintenance: rituximab beats aza (MAINRITSAN, RITAZAREM), and longer beats shorter (REMAIN).
+* Never forget: PJP prophylaxis, IgG levels, hep B/TB/strongyloides screen, vaccines.
+* We dont talk about avacopan
+</div>
+<br>
+
+![Source: Jennette et al, Arthritis Rheum, 2013](images/vasculitis.png)
 
 
 
 ## Large Vessel
 
-A vessel you can see grossly – e.g. Aorta, major branches
+A vessel you can see grossly, e.g. aorta and its major branches
 
 -   **Giant cell**
     -   Patient \>50
-    -   Previously known as temporal arteritis – bad name – doesn’t always affect temporal arteries, and other vasculitis can affect Temporal arteries (e.g. GPA)
+    -   Previously known as temporal arteritis. Bad name, as it doesn’t always affect the temporal arteries, and other vasculitides can affect them too (e.g. GPA)
     -   Aortitis: Multinucleated giant cells, disrupts elastic fibres of internal elastic lamina.
-    -   Can affect a Renal Artery – rare, very rarely causes renovascular HTN.
+    -   Can affect a renal artery. Rare, and very rarely causes renovascular HTN.
     -   Predilection for head and neck vessels
 -   **Takayasu**
     -   Patient \<50 (at time of onset)
-    -   Often granulomatous – histopathology often fairly similar to Giant cell arteritis – no biomarkers currently, very challenging for path to tell apart.
-    -   In contrast to GCA - Can often cause RAS and renovascular HTN
-    -   Aortitis – transmural inflammation
+    -   Often granulomatous. Histopathology is often fairly similar to giant cell arteritis and there are no biomarkers currently, so it is very challenging for path to tell them apart.
+    -   In contrast to GCA, can often cause RAS and renovascular HTN
+    -   Aortitis: transmural inflammation
 -   Notes:
     -   Fibrinoid Necrosis absent or minimal
-    -   Can’t really differentiate between Arteriosclerosis vs post vasculitis – silver stain can help show the sclerosis.
+    -   Can’t really differentiate between arteriosclerosis and post vasculitis. A silver stain can help show the sclerosis.
 
 ## Medium Vessel 
 
@@ -42,13 +56,13 @@ Main visceral e.g. mesenteric, renal arteries, arcuate
     -   Initial name was “infantile PAN” in USA
     -   Children \<3 & infants
     -   Mucocutaneous lymph node symptoms (erythema, mucosal sloughing, nodes up)
-    -   Coronary predilection – MI major concern.
+    -   Coronary predilection, MI is the major concern.
     -   Aorta and large arteries may be involved.
     -   Renal involvement less common a problem but often found on postmortem
 -   Notes:
     -   Necrotizing Arteritis is primary lesion.
     -   Inflammatory aneurysm and stenoses are common.
-    -   Early: fibrinoid necrosis – 1 weeks later – scar/fibrosis
+    -   Early: fibrinoid necrosis, then scar/fibrosis from about a week later
 
 ## Small Vessel 
 
@@ -71,7 +85,7 @@ Microscopic vessels e.g. glomerular capillaries
 -   Churg-Strauss Syndrome
     -   Eosinophilia (\~10%), Asthma, Granulomas
 
-![O’Shaughnessy MM et al, JASN 2017, 12:614-623](images/ANCA_serotype_phenotype_conversion.png)
+![Source: O’Shaughnessy et al, CJASN, 2017](images/ANCA_serotype_phenotype_conversion.png)
 
 
 ### Serotype
@@ -79,7 +93,7 @@ Microscopic vessels e.g. glomerular capillaries
 
 **C-ANCA & P-ANCA**
 
-The P/C-ANCA are performed by indirect immunofluorescence on ethanol fixed slides – as they represent the pattern of neutrophil staining. They are reported semi-quantitatively as reciprocal of titres 1:40 = 40 , 1:160 = 160, etc
+The P/C-ANCA are performed by indirect immunofluorescence on ethanol fixed slides, as they represent the pattern of neutrophil staining. They are reported semi-quantitatively as reciprocal of titres 1:40 = 40, 1:160 = 160, etc
 
 Re SNP/QML: All private labs perform P/C-ANCA using this same protocol but use different brands of ethanol fixed slides, and likely have different levels of experience of distinguishing typical P/C-ANCA patterns form the atypical P/C-ANCA patterns (distinguishing atypical from typical is very important for disease correlation)
 
@@ -89,9 +103,9 @@ Re SNP/QML: All private labs perform P/C-ANCA using this same protocol but use d
 
 **Anti-MPO or Anti-PR3**
 
--    MPO/PR3-ANCA are measured quantitatively by automated immunoassay OR Luminex/Bead assay OR ELISA – hence the results are reported as arbitrary manufacturer-specific units.
+-    MPO/PR3-ANCA are measured quantitatively by automated immunoassay OR Luminex/bead assay OR ELISA, hence the results are reported in arbitrary manufacturer-specific units.
 -   Enzyme-linked immunosorbent assay (ELISA): will confirm an antigenic target of the ANCA
--   Unclear the best diagnostic path – [some groups](https://pubmed.ncbi.nlm.nih.gov/27481830/) advocate using ELISA exclusively , others feels [ELISAS](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478512/) are not yet suitable for screening due to the higher false neg rate (\~40% in this study case)
+-   The best diagnostic path is unclear. [Some groups](https://pubmed.ncbi.nlm.nih.gov/27481830/) advocate using ELISA exclusively, others feel ELISAs are not yet suitable for screening due to the higher false negative rate (\~40% in [this study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8478512/) (source: Deka et al, J Lab Physicians, 2021))
 
 -   None of the major lab in QLD use ELISA anymore (I can’t comment for 4cyte pathology or medlabs).
 
@@ -99,7 +113,7 @@ Re SNP/QML: All private labs perform P/C-ANCA using this same protocol but use d
 
 -   MN use the BIOflash automated immunoassay, which appears to be more sensitive than the PHADIA/FEIA, and also has a wider dynamic range (up to >700 vs >~300 for phadia), but is prone to more low positive results (hence the comments below regarding caution with its use for diagnosis in the absence of P/C-ANCA positivity)
 
--   The value of combining P/C and MPO/PR3-ANCA results is critical as MPO/PR3-ANCA do occur in many non-AAV conditions, in particular IBD (atypical P and/or atypical C-ANCA, and frequently also PR3-ANCA positive), drug-related ANCA (esp PTU, hydralazine, but also allopurinol – usually MPO-ANCA positive (but sometime BOTH MPO and PR3-ANCA positive ASSOCIATED with atypical P (but can be P-ANCA).
+-   The value of combining P/C and MPO/PR3-ANCA results is critical as MPO/PR3-ANCA do occur in many non-AAV conditions, in particular IBD (atypical P and/or atypical C-ANCA, and frequently also PR3-ANCA positive), and drug-related ANCA (esp PTU, hydralazine, but also allopurinol). Drug-related ANCA is usually MPO-ANCA positive, but sometimes BOTH MPO and PR3-ANCA positive, associated with atypical P (but can be P-ANCA).
 
 - Many countries now just report MPO/PR3-ANCA and no longer perform P/C-ANCA, hence lose the value of correlation with P/C patterns (which significantly improves the PPV of a positive ANCA result for AAV)
 
@@ -110,8 +124,8 @@ Phenotypes
 
 **False Positives are common**
 
--   ANCA in ulcerative colitis (UC; 60–87%), primary sclerosing cholangitis (PSC; 60–92%), autoimmune hepatitis (AIH; 50–96%) and, to a lesser extent, Crohn's disease (CD; 5–25%)
--   No cytoplasmic target yet identified in these GI cases - various proposed names atypical p-ANCA’, ‘a-ANCA’ or ‘x-ANCA’. There is likely a perinuclear target here, so perhaps atypical p-ANCA’, ‘a-ANCA’ or ‘perinuclear antineutrophil nuclear antibodies ([p-ANNA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1906166/#:~:text=The%20staining%20patterns%20produced%20by,only%20label%20the%20perinuclear%20cytoplasm.))
+-   ANCA in ulcerative colitis (UC; 60-87%), primary sclerosing cholangitis (PSC; 60-92%), autoimmune hepatitis (AIH; 50-96%) and, to a lesser extent, Crohn's disease (CD; 5-25%)
+-   No cytoplasmic target has yet been identified in these GI cases, and various names have been proposed: ‘atypical p-ANCA’, ‘a-ANCA’ or ‘x-ANCA’. There is likely a perinuclear target here, so perhaps ‘perinuclear antineutrophil nuclear antibodies’ or p-ANNA ([Terjung et al, Clin Exp Immunol, 2001](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1906166/))
 
 
 
@@ -122,7 +136,7 @@ Phenotypes
 
 
 
-![Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628710/](images/GN_age_freq.png)
+![Source: Jennette & Nachman, CJASN, 2017](images/GN_age_freq.png)
 
 
 
@@ -138,16 +152,16 @@ Phenotypes
 | Lung involvement   | 0 (0%)        | 157 (59.5%)   | 95 (81.2%)    |
 | ENT involvement    | 0 (0%)        | 97 (36.7%)    | 88 (75.2%)    |
 
-Source: <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628710/>( adapted)
+Adapted from [Jennette & Nachman, CJASN, 2017](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628710/)
 
 -   Notes:
     -   90% sensitive i.e. 10% of clinical phenotypes will be ANCA negative.
     -   Skin biopsies are useless, nonspecific leukocytoclastic.
-    -   **Be alert for overlap** with both antiGBM and immune complex disease e.g MN, LN, IGAN – always test for ANCA and antiGBM together
+    -   **Be alert for overlap** with both anti-GBM and immune complex disease, e.g. MN, LN, IgAN. Always test for ANCA and anti-GBM together.
     -   Consider the predilection for elderly but don’t miss the rare young ones.
-    -   Dual positive MPO and PR3 – rare, consider drug induced e.g. Hydralazine.
+    -   Dual positive MPO and PR3 is rare. Consider drug induced, e.g. hydralazine.
     -   PR3 OR higher in Men, tend to be younger, higher eGFR
-    -   OR of being PR3 increases from South to North i.e with decreasing [UV radiation](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6365766/)
+    -   OR of being PR3 increases from south to north, i.e. with decreasing UV radiation ([Weiner et al, NDT, 2019](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6365766/))
     
 
 
@@ -158,9 +172,9 @@ Source: <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628710/>( adapted)
     -   In situ immune complex formation
     -   Linear IF staining
     -   Highly restricted to small vessels
-    -   **Never causes arteritis** – i.e. if you see arteritis in anti GBM disease its probably coexisting ANCA vasculitis.
+    -   **Never causes arteritis**, i.e. if you see arteritis in anti-GBM disease it's probably coexisting ANCA vasculitis.
 -   IGA Vasculitis
-    -   Systemic - IgA Dominant vessel wall deposits
+    -   Systemic, with IgA dominant vessel wall deposits
     -   anti IgA1 may be relevant in future
 -   Cryoglobulinaemic
     -   Cryoglobulins in blood and vessel
@@ -181,13 +195,13 @@ Systemic disease : Rh, Lupus, Sarcoid
 
 **Misc**
 
--   HBV – range of presentations – from PAN to Small vessel ANCA like
--   Drugs – dual positive classic
+-   HBV: a range of presentations, from PAN to small vessel ANCA-like
+-   Drugs: dual positive is classic
 
 Infectious
 
 -   Bacterial
--   Rickettsial (e.g. Rocky Mountain Spotted Fever – Dog tick, derm vasculitis, If+)
+-   Rickettsial (e.g. Rocky Mountain spotted fever: dog tick, derm vasculitis, IF+)
 -   Viral
 -   Fungal
 
@@ -199,27 +213,27 @@ Infectious
 
 -   ~5% of all AAV cases are also GBM positive.
 -   32% of GBM are ANCA +
--   Renal Outcomes and survival more similar to Anti GBM - bad outcomes
+-   Renal outcomes and survival are more similar to anti-GBM, i.e. bad
 -   severe AKI typically
 -   50% have Alveolar haemorrhage
 -   30% of other manifestations e.g. ear, nose ,throat, joints.
 -   72% MPO, 20% PR3.
--   triple positive very rare - 2.9% of recent case series of dual positives.
+-   Triple positive is very rare, 2.9% of a recent case series of dual positives.
 -   Always check both simultaneously! Dont try to be clever, just do it.
 
-[Review: Autoimmun Rev 2021](https://pubmed.ncbi.nlm.nih.gov/34242834/)
+[Review: Autoimmun Rev 2021](https://pubmed.ncbi.nlm.nih.gov/34242834/). See also the [anti-GBM page](GBM.html).
 
 ### ANCA in Infective Endocaritis
 
 **ANCA positivity does not exclude infection in as cause of AKI in IE**  
 
--   18–43% of infective endocarditis (IE) patients are ANCA-positive, most often cytoplasmic ANCA/anti-PR3.  
+-   18-43% of infective endocarditis (IE) patients are ANCA-positive, most often cytoplasmic ANCA/anti-PR3.
 -   Clinical features, renal involvement, and serology can mimic ANCA-associated vasculitis (AAV).  
 -    Maintain suspicion for underlying infection even with positive ANCA, especially if blood cultures are pending or renal function is worsening.
 
-**Interesting phenotype in case series - not typical AAV**
+**Interesting phenotype in case series, not typical AAV**
 
--   79% Males, 89% consistutional, 64% new murmer(Low! - and only 79% had vegetations, but 89% had an organism)
+-   79% males, 89% constitutional symptoms, 64% new murmur (low! Only 79% had vegetations, but 89% had an organism)
 -   differentiation from AAV: 44% splenomegaly, 38% cutaneous
 -   38% Cryos, 68% hypocomplementaemia, 72% AKI, 82% haematurioa, 59% thrombocytopaenia.
 -   TITRES: Median increase was 4.5 times the upper reference limit with 50% of titres falling between 2.6 and 8.5 times the upper reference limit, and 40% of cases having titers below 4 times the upper reference limit
@@ -246,7 +260,7 @@ Don’t wait for a biopsy to start treatment if unwell and convincing clinical p
 
 -   ANCA present in 90% of Pauci immune GN, and Bx has a diagnostic yield of about 90%
 -   10% persistently ANCA negative,
--   Hunt for organ involvement – CT CAP, echo, full exam + further directed tests
+-   Hunt for organ involvement: CT CAP, echo, full exam and further directed tests
 -   Ensure no reason for false positive (NB: infection, Endocarditis etc)
 -   Sclerosis is a poor prognostic sign
 -   **Do not withhold** induction on the basis of unfavourable histology as recovery despite seemingly advanced disease is possible
@@ -254,20 +268,17 @@ Don’t wait for a biopsy to start treatment if unwell and convincing clinical p
 ### Induction
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
         
-Increasingly at Metro North we use the [Imperial protocol](https://pubmed.ncbi.nlm.nih.gov/34560140/) of Ritux and CTX combination.
+Increasingly at Metro North we Ritux as standard +- Cyclophos if very unwell. 
 
+-   Ritux 1g day 7,14.
 -   CTX IV 10mg/kg, max 750mg. Day 0,14.
 -   CTX IV 500mg week 4,6,8,10.
--   Ritux 1g day 7,14.
--   Add daily PEX for 7 days if life threatening disease. Use 4.5 or 5% HAS or FFP if bleeding risk, 60mls/kg (max 4L)
+-   Add daily PEX for 7 days if life threatening disease. Use 4.5 or 5% HAS or FFP if bleeding risk, 60mls/kg (max 4L). note limited data.
 -   from week 12, start maintenance aza 2mg/kg or MMF 1g daily.
--   wean pred to 10mg by week 20, or use avacopan.
--   Please refer to our protocol on the intranet.
+-   wean pred to 10mg by week 20
+-   Please refer to our protocol on the intranet for updated dosing, vaccination, processes.
 
 </div>
 <br>
@@ -278,16 +289,16 @@ Increasingly at Metro North we use the [Imperial protocol](https://pubmed.ncbi.n
 **Glucocorticoids & Ritux/cylophos**
 
 -   Cylcophos: RPGN, aggressive disease (pulmonary, neuro), Cr \>354
-    -   [CYCLOPS](https://pubmed.ncbi.nlm.nih.gov/26621483/): IV=PO for remission, 50% less exposure, less leukopaenia, more relapse
--   Ritux: PR3 ([RAVE](https://pubmed.ncbi.nlm.nih.gov/26621483/), OR 2.11 for remission), children, frail older, sparing steroids, fertility concerns, bladder cancer. [RAVE](https://pubmed.ncbi.nlm.nih.gov/26621483/) excluded severe AKI \>350.
--   Combo: [RITUXIVAS](https://pubmed.ncbi.nlm.nih.gov/20647198/) – 375mg/m2 weekly \*4, CTX pulse 15mg/kg with ritux\#1 nd \#3 == 6/12 CTX & AZA
--   PEX: [MEPEX](https://pubmed.ncbi.nlm.nih.gov/17582159/) ( Cr\>500 ARR 6%), Consider for Cr \>300 (ARR 4.6%), requiring HD, pulmonary haemorrhage, GBM overlap. [PEXIVAS](https://pubmed.ncbi.nlm.nih.gov/30612116/) didn’t show benefit in eGFR \<50 or pul haem (and increased infections), [meta-analysis](https://www.bmj.com/content/376/bmj-2021-064604.abstract) suggests might still be worth it.
+    -   [CYCLOPS](https://pubmed.ncbi.nlm.nih.gov/19451574/): IV=PO for remission, 50% less exposure, less leukopaenia, more relapse
+-   Ritux: PR3 ([RAVE PR3 analysis](https://pubmed.ncbi.nlm.nih.gov/26621483/), OR 2.11 for remission), children, frail older, sparing steroids, fertility concerns, bladder cancer. [RAVE](https://pubmed.ncbi.nlm.nih.gov/20647199/) excluded severe AKI \>350.
+-   Combo: [RITUXVAS](https://pubmed.ncbi.nlm.nih.gov/20647198/) used 375mg/m2 weekly \*4, with a CTX pulse 15mg/kg with ritux \#1 and \#3, vs 6/12 CTX then AZA
+-   PEX: [MEPEX](https://pubmed.ncbi.nlm.nih.gov/17582159/) ( Cr\>500 ARR 6%), Consider for Cr \>300 (ARR 4.6%), requiring HD, pulmonary haemorrhage, GBM overlap. [PEXIVAS](https://pubmed.ncbi.nlm.nih.gov/32053298/) didn’t show benefit in eGFR \<50 or pul haem (and increased infections), [meta-analysis](https://pubmed.ncbi.nlm.nih.gov/35217581/) suggests might still be worth it in those at high risk of ESKD.
 
     Nonsevere disease only:
 
 -   MMF: [MYCYC](https://pubmed.ncbi.nlm.nih.gov/30612116/) non life threatening, no RPGN, induction=CTX, much higher PR3 relapse.
 -   MTX: non Renal disease, but high relapse
--   AVACOPAN: [ADVOCATE](https://pubmed.ncbi.nlm.nih.gov/33596356/) – non serious disease as pred alternative. Less SE, maybe a little better for albuminuria. Maybe.
+-   Avacopan: [ADVOCATE](https://pubmed.ncbi.nlm.nih.gov/33596356/) used it as a pred alternative in non-serious disease. Fewer side effects, maybe a little better for albuminuria. Maybe. Now off the market.
 
 **Never forget**
 
@@ -302,31 +313,32 @@ Increasingly at Metro North we use the [Imperial protocol](https://pubmed.ncbi.n
 
 ### Avacopan
 
-Start within first month, 30mg bd for 12 months, wean pred to zero by 4-6 weeks.
-Monitor LFTs closely, derangments not uncommon. Note cyp4a interactions (NB azoles). vanishing bile duct reported. Consider staggering the initiation of other hepatotoxic meds such as valgan and cotrim to allow accurate assessment.
+Now off the market, kept here for reference. Was started within the first month, 30mg bd for 12 months, with pred weaned to zero by 4-6 weeks.
+Monitor LFTs closely, derangments not uncommon. Note CYP3A4 interactions (NB azoles, and strong inducers like rifampicin). vanishing bile duct reported. Consider staggering the initiation of other hepatotoxic meds such as valgan and cotrim to allow accurate assessment.
 
 ### Maintanence
 
 **Remission:** (BVAS=0, stable or improved eGFR, may have persistent urine changes)
 
-**Duration:** 18 months – 4 years. Options: Ritux vs Aza (MMF) & pred wean
+**Duration:** 18 months to 4 years. Options: ritux vs aza (MMF) & pred wean
 
 Ritux
 
--   [MAINRITSAN](https://pubmed.ncbi.nlm.nih.gov/29695500/) (vs aza – less major relapses, not minor) – 500mg\*2 at remission, and 500mg at month 6, 12, 18.
--   [RITZAZREM](https://pubmed.ncbi.nlm.nih.gov/36958796/) (relapse, vs aza less major and minor) – 1g post induction, and month 4,8,12,16.
--   Can dose as fixed or by CD19 cells ( same relapse rates, lower overall doses)
+-   [MAINRITSAN](https://pubmed.ncbi.nlm.nih.gov/25372085/) (vs aza, fewer major relapses but not minor): 500mg\*2 at remission, then 500mg at months 6, 12 and 18.
+-   [RITAZAREM](https://pubmed.ncbi.nlm.nih.gov/36958796/) (relapsing disease, vs aza, fewer major and minor relapses): 1g post induction, then months 4, 8, 12 and 16.
+-   Can dose as fixed or tailored to CD19/ANCA ([MAINRITSAN2](https://pubmed.ncbi.nlm.nih.gov/29695500/): same relapse rates, fewer infusions)
 
 Aza
 
 -   1.5-2mg/kg/day at remission for 1 year, then drop by 25mg every 3 months.
 -   1.5-2mg/kg/day for 18-24 months, then drop 1mg/kg/day for 4 years, then taper 25mg every 3 months. Pred 5-7.5 for 2 years then drop 1mg/2 months.
--   [AZA-ANCA](https://pubmed.ncbi.nlm.nih.gov/36958796/): 2 vs 4 years – relapse of 48 vs 24%
+-   [REMAIN](https://pubmed.ncbi.nlm.nih.gov/28546260/): stopping at 2 years vs continuing to 4 years, relapse 63% vs 22%. Longer is better.
+-   [AZA-ANCA](https://pubmed.ncbi.nlm.nih.gov/27242368/): extended aza in PR3 patients still ANCA+ at remission made no significant difference to relapse. So a persistent ANCA alone isn't a reason to extend.
 -   MMF if intolerant. ( 1g bd for 2 years)
 
-If still on HD at 3 months – consider discontinuation if no manifestations
+If still on HD at 3 months, consider stopping if there are no extrarenal manifestations
 
-[PEXIVAS](https://pubmed.ncbi.nlm.nih.gov/30612116/) taper ( as effective as high dose, less SE):
+[PEXIVAS](https://pubmed.ncbi.nlm.nih.gov/32053298/) taper ( as effective as high dose, less SE):
 
 ![Source: KDIGO24 ](images/pexivas_steroid_taper.jpg)
 
@@ -334,10 +346,39 @@ If still on HD at 3 months – consider discontinuation if no manifestations
 ## Relapse & Refractory
 
 -   Relapse risk: GPA, PR3, ENT, multiple organs, history of relapse, residual ANCA positive, rise in ANCA, IS withdrawal.
--   [Urinary changes](https://www.kidney-international.org/article/S0085-2538(23)00168-0/abstract) - large cohort of patients with AAV, persistent proteinuria after induction therapy was associated with death/kidney failure ([HR] 3.06, 95% CI 1.09-8.59) and kidney relapse (HR 2.22, 1.16-4.24, whereas persistent haematuria was an independent predictor of kidney relapse (HR 2.16, 1.13-4.11.)
+-   Urinary changes: in a large AAV cohort, persistent proteinuria after induction was associated with death/kidney failure (HR 3.06, 95% CI 1.09-8.59) and kidney relapse (HR 2.22, 1.16-4.24), whereas persistent haematuria independently predicted kidney relapse (HR 2.16, 1.13-4.11) ([Benichou et al, KI, 2023](https://www.kidney-international.org/article/S0085-2538(23)00168-0/abstract))
 -   Ritux best for relapse ([RAVE](https://pubmed.ncbi.nlm.nih.gov/26621483/))
 -   Refractory: try the ritux/cylo option not initially used. 
 -   Obinutuzumab is the new kid on the block, looks very promising in lupus.
+
+## Trials
+
+| Trial | Year | Population | Result  | So what? |
+|---|---|---|---|---|
+| [MEPEX](https://pubmed.ncbi.nlm.nih.gov/17582159/) | 2007 | 137 with creat >500 | PEX vs IV methylpred: more renal recovery at 3 months, no survival difference | Basis for PEX in severe AKI (now tempered by PEXIVAS) |
+| [CYCLOPS](https://pubmed.ncbi.nlm.nih.gov/19451574/) | 2009 | 149 generalised AAV | IV pulse = daily oral CYC for remission, half the dose, less leukopaenia | Pulse IV is standard. More relapse long-term. |
+| [RAVE](https://pubmed.ncbi.nlm.nih.gov/20647199/) | 2010 | 197, excluded severe AKI | Ritux non-inferior to CYC, better in relapsing disease and PR3 | Ritux for induction, especially PR3/relapse |
+| [RITUXVAS](https://pubmed.ncbi.nlm.nih.gov/20647198/) | 2010 | 44 with renal involvement | Ritux + 2 CYC pulses = CYC -> aza for remission, no fewer AEs | Combo is safe. Rationale behind the Imperial approach. |
+| [MAINRITSAN](https://pubmed.ncbi.nlm.nih.gov/25372085/) | 2014 | 115 in remission after CYC | Ritux 500 mg 6-monthly vs aza: major relapse 5% vs 29% at 28 months | Ritux > aza for maintenance |
+| [AZA-ANCA](https://pubmed.ncbi.nlm.nih.gov/27242368/) | 2016 | PR3, ANCA+ at remission | Extended vs standard aza: no difference in relapse | Persistent ANCA alone isn't a reason to extend |
+| [REMAIN](https://pubmed.ncbi.nlm.nih.gov/28546260/) | 2017 | 117 in remission at 18-24 months | Withdraw at 2 yrs vs continue to 4 yrs: relapse 63% vs 22% | Longer maintenance prevents relapse |
+| [MAINRITSAN2](https://pubmed.ncbi.nlm.nih.gov/29695500/) | 2018 | 162 in remission | Tailored (CD19/ANCA) vs fixed ritux: same relapse, fewer infusions | Tailored dosing is an option |
+| [MYCYC](https://pubmed.ncbi.nlm.nih.gov/30612116/) | 2019 | Non-life-threatening AAV | MMF non-inferior for remission, but more relapse (especially PR3) | MMF is an option in mild MPO disease |
+| [PEXIVAS](https://pubmed.ncbi.nlm.nih.gov/32053298/) | 2020 | 704 severe AAV (eGFR <50 or lung haem) | PEX: no reduction in death/ESKD. Reduced-dose steroids non-inferior, fewer serious infections | PEX not routine. Use the reduced steroid taper. |
+| [ADVOCATE](https://pubmed.ncbi.nlm.nih.gov/33596356/) | 2021 | 331 AAV, eGFR ≥15 | Avacopan instead of pred taper: non-inferior remission at 26 wks, better sustained remission at 52 wks | Now off the market |
+| [LoVAS](https://pubmed.ncbi.nlm.nih.gov/34061144/) | 2021 | 140 AAV (median age 73), Japan, with ritux | Reduced-dose steroid non-inferior for remission (71% vs 69%), half the serious AEs | Less steroid is fine, especially in the elderly |
+| [Imperial protocol](https://pubmed.ncbi.nlm.nih.gov/34560140/) | 2021 | Cohort, ritux + low-dose CYC + PEX, minimal steroid | Good remission and kidney outcomes with very little steroid ([long-term follow-up 2025](https://pubmed.ncbi.nlm.nih.gov/40630323/)) | What we use locally. Observational. |
+| [RITAZAREM](https://pubmed.ncbi.nlm.nih.gov/36958796/) | 2023 | 170 relapsing AAV | Ritux 1 g 4-monthly vs aza: fewer relapses (HR 0.41) | Ritux for maintenance after relapse |
+
+<div class = "green">
+**Local tips**
+
+
+* Ask the lab for both IIF (P/C-ANCA) **and** MPO/PR3. The combination is far more useful than either alone (see the serotype section above).
+* Get PJP prophylaxis, IgG and the hep B/TB/strongyloides/HIV screen done on day 1.
+* All our protocols (induction, PEX, rituximab, cyclophosphamide) are on the KHS intranet site.
+</div>
+<br>
 
 ## Clinical Pearls
 

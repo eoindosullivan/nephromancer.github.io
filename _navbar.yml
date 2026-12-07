@@ -5,17 +5,15 @@ left:
   - text: "Research"
     menu:
       - text: "Nephronexus: Publically available Data"
-        href: ./nephronexus.html
+        href: https://www.nephronexus.com
       - text: "Active Metro North KHS Trials"
-        href: ./trials.html
+        href: ./Trials.html
       - text: "KHS Research Activity Overview"
         href: ./research_output.html
       - text: "KHS Publication list"
         href: ./full_pubslist.html
       - text: "Posters and Abstracts"
         href: ./posters.html
-      - text: "I want to get involved as a Researcher"
-        href: ./resarch_EOS.html
   - text: "GEN"
     menu:
       - text: "HTN"
@@ -33,7 +31,7 @@ left:
       - text: "Na"
         href: ./na.html
       - text: "K"
-        href: ./k.html
+        href: ./K.html
       - text: "MG"
         href: ./mg.html
       - text: "Ca2+ & PO4"
@@ -43,7 +41,7 @@ left:
       - text: "MCD"
         href: ./MCD.html
       - text: "ANCA"
-        href: ./ANCA.html
+        href: ./anca.html
       - text: "IGAN"
         href: ./IGAN.html
       - text: "MPGN & C3G"
@@ -59,17 +57,17 @@ left:
       - text: "MN"
         href: ./MN.html
       - text: "Amyloid"
-        href: ./Amyloid.html
+        href: ./amyloid.html
   - text: "CKD"
     menu:
       - text: "Checklist"
-        href: ./project2.html
+        href: ./CKDchecklist.html
       - text: "Conservative care"
-        href: ./project2.html
+        href: ./conservative.html
       - text: "Anaemia"
         href: ./anaemia.html
-      - text: "Pruritis"
-        href: ./project2.html
+      - text: "Pruritus"
+        href: ./pruritus.html
       - text: "CKD-MBD"
         href: ./renalbone.html
   - text: "TX"
@@ -77,7 +75,7 @@ left:
        - text: "Cheat sheet"
          href: ./tx_cheat.html
        - text: "Misc Notes"
-         href: ./txnotes.html
+         href: ./Txnotes.html
        - text: "Non Kidney Tx"
          href: ./nonrenaltx.html
   - text: "RRT"
@@ -85,19 +83,19 @@ left:
       - text: "HD"
         href: ./HD.html
       - text: "Home HD"
-        href: ./project2.html
+        href: ./HomeHD.html
       - text: "HD Access"
-        href: ./project2.html
+        href: ./HDaccess.html
       - text: "PD"
-        href: ./project2.html
+        href: ./PD.html
       - text: "CVVH"
-        href: ./project2.html
+        href: ./CVVH.html
       - text: "PEX"
-        href: ./project2.html
+        href: ./PEX.html
   - text: "DRUGS"
     menu:
       - text: "PBS cheat sheet"
-        href: ./PBS.html
+        href: ./pbs.html
       - text: "Anticoagulation"
         href: ./anticoagulation.html
       - text: "PJP"
@@ -105,11 +103,11 @@ left:
       - text: "Abx"
         href: ./abx.html
       - text: "Flozins"
-        href: ./project1.html
+        href: ./flozins.html
       - text: "RITUX & CYC"
         href: ./rituxcyc.html
       - text: "Onconephrology"
-        href: ./Onconephrology.html
+        href: ./onconephrology.html
   - text: "MISC"
     menu:
        - text: "Pregnancy"
@@ -117,21 +115,21 @@ left:
        - text: "Lymphoproliferative"
          href: ./Lymphoproliferative.html
        - text: "SARS-Cov-2"
-         href: ./covid19.html
+         href: ./COVID19.html
        - text: "Tumour Lysis Syndrome"
          href: ./Tumour_Lysis.html
        - text: "Single Kidney"
-         href: ./Single Kidney.html
+         href: ./Single_Kidney.html
        - text: "IGG4"
          href: ./IGG4.html
        - text: "Sjogrens and Systemic Sclerosis"
-         href: ./sjogrens.html
+         href: ./Sjogrens.html
        - text: "Wierd and excellent papers"
          href: ./Curios.html 
   - text: "Path"
     menu:
        - text: "Biopsy"
-         href: ./biopsy.html
+         href: ./Biopsy.html
        - text: "PATH"
          href: ./path.html
   - text: "Resources"
@@ -141,5 +139,5 @@ left:
        - text: "Educational Resources"
          href: ./edu.html
        - text: "Patient Resources"
-         href: ./patient_resources.html
+         href: ./Patient_resources.html
          

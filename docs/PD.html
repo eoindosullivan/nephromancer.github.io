@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Peritoneal dialysis</title>
+
+<script src="site_libs/header-attrs-2.31/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/flatly.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S761Y2PE6H"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-S761Y2PE6H');
+    </script>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+<link rel="stylesheet" href="styles.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+.tocify-subheader {
+  display: inline;
+}
+.tocify-subheader .tocify-item {
+  font-size: 0.95em;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Renal Medicine</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Research
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="https://www.nephronexus.com">Nephronexus: Publically available Data</a>
+    </li>
+    <li>
+      <a href="./Trials.html">Active Metro North KHS Trials</a>
+    </li>
+    <li>
+      <a href="./research_output.html">KHS Research Activity Overview</a>
+    </li>
+    <li>
+      <a href="./full_pubslist.html">KHS Publication list</a>
+    </li>
+    <li>
+      <a href="./posters.html">Posters and Abstracts</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GEN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HTN.html">HTN</a>
+    </li>
+    <li>
+      <a href="./CCF.html">CCF</a>
+    </li>
+    <li>
+      <a href="./DKD.html">DKD</a>
+    </li>
+    <li>
+      <a href="./Stones.html">Stones</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    U&amp;E
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./acidbase.html">H+ &amp; HCO3</a>
+    </li>
+    <li>
+      <a href="./na.html">Na</a>
+    </li>
+    <li>
+      <a href="./K.html">K</a>
+    </li>
+    <li>
+      <a href="./mg.html">MG</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">Ca2+ &amp; PO4</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    GN
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./MCD.html">MCD</a>
+    </li>
+    <li>
+      <a href="./anca.html">ANCA</a>
+    </li>
+    <li>
+      <a href="./IGAN.html">IGAN</a>
+    </li>
+    <li>
+      <a href="./MPGN_C3G.html">MPGN &amp; C3G</a>
+    </li>
+    <li>
+      <a href="./LUPUS.html">LUPUS</a>
+    </li>
+    <li>
+      <a href="./FSGS.html">FSGS</a>
+    </li>
+    <li>
+      <a href="./TMA.html">TMA</a>
+    </li>
+    <li>
+      <a href="./GBM.html">GBM</a>
+    </li>
+    <li>
+      <a href="./MN.html">MN</a>
+    </li>
+    <li>
+      <a href="./amyloid.html">Amyloid</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    CKD
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./CKDchecklist.html">Checklist</a>
+    </li>
+    <li>
+      <a href="./conservative.html">Conservative care</a>
+    </li>
+    <li>
+      <a href="./anaemia.html">Anaemia</a>
+    </li>
+    <li>
+      <a href="./pruritus.html">Pruritus</a>
+    </li>
+    <li>
+      <a href="./renalbone.html">CKD-MBD</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    TX
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./tx_cheat.html">Cheat sheet</a>
+    </li>
+    <li>
+      <a href="./Txnotes.html">Misc Notes</a>
+    </li>
+    <li>
+      <a href="./nonrenaltx.html">Non Kidney Tx</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    RRT
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./HD.html">HD</a>
+    </li>
+    <li>
+      <a href="./HomeHD.html">Home HD</a>
+    </li>
+    <li>
+      <a href="./HDaccess.html">HD Access</a>
+    </li>
+    <li>
+      <a href="./PD.html">PD</a>
+    </li>
+    <li>
+      <a href="./CVVH.html">CVVH</a>
+    </li>
+    <li>
+      <a href="./PEX.html">PEX</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    DRUGS
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./pbs.html">PBS cheat sheet</a>
+    </li>
+    <li>
+      <a href="./anticoagulation.html">Anticoagulation</a>
+    </li>
+    <li>
+      <a href="./PJP.html">PJP</a>
+    </li>
+    <li>
+      <a href="./abx.html">Abx</a>
+    </li>
+    <li>
+      <a href="./flozins.html">Flozins</a>
+    </li>
+    <li>
+      <a href="./rituxcyc.html">RITUX &amp; CYC</a>
+    </li>
+    <li>
+      <a href="./onconephrology.html">Onconephrology</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    MISC
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./preg.html">Pregnancy</a>
+    </li>
+    <li>
+      <a href="./Lymphoproliferative.html">Lymphoproliferative</a>
+    </li>
+    <li>
+      <a href="./COVID19.html">SARS-Cov-2</a>
+    </li>
+    <li>
+      <a href="./Tumour_Lysis.html">Tumour Lysis Syndrome</a>
+    </li>
+    <li>
+      <a href="./Single_Kidney.html">Single Kidney</a>
+    </li>
+    <li>
+      <a href="./IGG4.html">IGG4</a>
+    </li>
+    <li>
+      <a href="./Sjogrens.html">Sjogrens and Systemic Sclerosis</a>
+    </li>
+    <li>
+      <a href="./Curios.html">Wierd and excellent papers</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Path
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./Biopsy.html">Biopsy</a>
+    </li>
+    <li>
+      <a href="./path.html">PATH</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Resources
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="./clinic101.html">Kidney Clinic 101</a>
+    </li>
+    <li>
+      <a href="./edu.html">Educational Resources</a>
+    </li>
+    <li>
+      <a href="./Patient_resources.html">Patient Resources</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Peritoneal dialysis</h1>
+
+</div>
+
+
+<div class="blue">
+<p><strong>TLDR</strong></p>
+<ul>
+<li>PD is a great first dialysis option for a lot of people. It keeps
+them at home, is gentler and tends to preserve residual kidney
+function.</li>
+<li>Cloudy bag = peritonitis until proven otherwise. Send the effluent
+for cell count and culture (in blood culture bottles), then start
+intraperitoneal (IP) antibiotics covering gram positives and gram
+negatives straight away &amp; antifungal cover.</li>
+<li>Residual kidney function is gold. Protect it: avoid nephrotoxins,
+keep the RAASi, and use diuretics for volume.</li>
+<li>Adequacy is about the person (symptoms, volume, nutrition,
+wellbeing), not chasing a Kt/V number (ADEMEX, ISPD 2020).</li>
+<li>Constipation causes more catheter problems than anything else. Fix
+the bowels first. 2-3 /day silky smooth.</li>
+</ul>
+</div>
+<p><br></p>
+<div id="who-is-it-for" class="section level2">
+<h2>Who is it for?</h2>
+<p>Almost anyone who wants it and can do it, or has someone to help
+(assisted PD).</p>
+<p><strong>Real contraindications are few</strong></p>
+<ul>
+<li>Extensive abdominal adhesions or a “hostile abdomen”</li>
+<li>No ability to do it and no one to help</li>
+<li>Known pleuroperitoneal leak</li>
+</ul>
+<p><strong>Relative (think about it, discuss with the PD
+team)</strong></p>
+<ul>
+<li>Large hernias (repair first, often at catheter insertion)</li>
+<li>Big polycystic kidneys</li>
+<li>Obesity, stomas, recent abdominal surgery</li>
+<li>Severe lung disease (raised intra-abdominal pressure)</li>
+<li>Housing, storage space, hygiene</li>
+</ul>
+</div>
+<div id="modalities" class="section level2">
+<h2>Modalities</h2>
+<ul>
+<li><strong>CAPD</strong>: manual exchanges, usually 3-4 a day. No
+machine.</li>
+<li><strong>APD</strong>: a cycler overnight, +/- a day dwell. Frees up
+the day, good for workers and high transporters.</li>
+<li><strong>Incremental PD</strong>: start with fewer exchanges if
+there’s good residual function, and step up as it falls. Fewer glucose
+exposures, less burden, and probably no worse outcomes.</li>
+<li><strong>Assisted PD</strong>: a carer, family member or community
+nurse does the connections. Makes PD possible for frail older
+patients.</li>
+</ul>
+</div>
+<div id="solutions" class="section level2">
+<h2>Solutions</h2>
+<ul>
+<li><strong>Glucose</strong> (1.5%, 2.5%, 4.25%): stronger bags pull
+more fluid but expose the membrane and the patient to more glucose
+(weight gain, hyperglycaemia, lipids).</li>
+<li><strong>Icodextrin</strong> (Extraneal): for the long dwell
+(overnight in CAPD, day dwell in APD). Good sustained UF.
+<strong>Pearl:</strong> its maltose metabolite falsely raises glucose
+readings on some glucometers (GDH-PQQ strips). People have been given
+insulin for a “high” sugar and gone hypo. Make sure the ward knows.</li>
+<li><strong>Amino acid</strong> (Nutrineal): one bag a day, can help
+nutrition.</li>
+<li><strong>Biocompatible (neutral pH, low GDP) fluids</strong>: may
+delay anuria and reduce peritonitis (balANZ).</li>
+</ul>
+</div>
+<div id="prescription-adequacy" class="section level2">
+<h2>Prescription &amp; adequacy</h2>
+<ul>
+<li>Goal-directed PD (ISPD 2020): agree the goals with the patient. Are
+they well, euvolaemic, eating, not uraemic, and living the life they
+want?</li>
+<li>Total weekly Kt/V ≥1.7 is the traditional minimum, but more isn’t
+better (ADEMEX).</li>
+<li><strong>PET</strong> (peritoneal equilibration test) tells you the
+transport type:
+<ul>
+<li><strong>High transporters</strong> absorb glucose quickly and lose
+UF on long dwells. Use shorter dwells (APD) and icodextrin for the long
+dwell.</li>
+<li><strong>Low transporters</strong> need longer dwells, and clearance
+can be harder once residual function goes.</li>
+</ul></li>
+<li>Hypokalaemia is common on PD (often needs a supplement or a more
+liberal diet). The opposite of HD.</li>
+</ul>
+</div>
+<div id="peritonitis" class="section level2">
+<h2>Peritonitis</h2>
+<div class="blue">
+<p><strong>Diagnosis</strong> (2 of 3, ISPD 2022)</p>
+<ol style="list-style-type: decimal">
+<li>Abdominal pain and/or cloudy effluent</li>
+<li>Effluent WCC &gt;100/µL with &gt;50% neutrophils (after a dwell of
+at least 2 hours)</li>
+<li>Positive effluent culture</li>
+</ol>
+<p>(I think its 200 at MN, will check)</p>
+<p><strong>Workflow</strong></p>
+<ul>
+<li>Effluent for cell count, gram stain and culture. Inoculate blood
+culture bottles at the bedside.</li>
+<li>Start empirical <strong>IP</strong> antibiotics immediately: gram
+positive cover (vancomycin or a 1st gen cephalosporin) plus gram
+negative cover (ceftazidime/cefepime or an aminoglycoside). IP beats IV
+unless they’re septic.</li>
+<li>Antifungal prophylaxis (nystatin or fluconazole) while on
+antibiotics.</li>
+<li>Tailor to culture. Duration: <strong>2 weeks</strong> for
+coagulase-negative staph and culture negative, <strong>3 weeks</strong>
+for <em>S. aureus</em>, gram negatives and enterococcus.</li>
+<li>Re-check the cell count at day 3-5.</li>
+</ul>
+<p><strong>Catheter out if</strong></p>
+<ul>
+<li>Refractory: not clearing after 5 days of appropriate
+antibiotics</li>
+<li>Fungal peritonitis (remove early)</li>
+<li>Relapsing or repeat peritonitis with the same organism, or
+refractory exit site/tunnel infection</li>
+<li>Polymicrobial gram negatives or anaerobes: think bowel perforation.
+Get a surgical review.</li>
+</ul>
+</div>
+<p><br></p>
+<ul>
+<li>Target unit peritonitis rate ≤0.4 episodes per patient-year (ISPD
+2022).</li>
+<li>Antibiotic prophylaxis before colonoscopy and gynaecological
+procedures, and drain the abdomen first.</li>
+<li>Retrain technique after every episode. Most peritonitis is touch
+contamination.</li>
+</ul>
+</div>
+<div id="exit-site-catheter" class="section level2">
+<h2>Exit site &amp; catheter</h2>
+<ul>
+<li>Daily exit site care with a topical antibiotic (mupirocin or
+gentamicin) at the exit site (ISPD 2023). Honey was no better
+(HONEYPOT).</li>
+<li>Exit site infection: redness, pus. Swab, oral antibiotics, at least
+2 weeks (3 for <em>Pseudomonas</em>).</li>
+<li>Tunnel infection: often needs the catheter out.</li>
+</ul>
+<p><strong>Mechanical problems</strong></p>
+<ul>
+<li><strong>Outflow failure</strong>: constipation (most common, fix it
+first), catheter migration, omental wrap, fibrin (try heparin in the
+bag).</li>
+<li><strong>Leaks</strong>: pericatheter, abdominal wall, genital. Rest
+the abdomen or lower the dwell volumes.</li>
+<li><strong>Hernias</strong>: repair, then low volume/supine (APD)
+dwells while it heals.</li>
+<li><strong>Hydrothorax</strong>: usually right sided. Pleural fluid
+glucose much higher than serum is the clue. Stop PD, consider
+pleurodesis or surgical repair.</li>
+</ul>
+</div>
+<div id="encapsulating-peritoneal-sclerosis-eps" class="section level2">
+<h2>Encapsulating peritoneal sclerosis (EPS)</h2>
+<ul>
+<li>Rare but serious. The peritoneum thickens and encases the bowel,
+causing obstruction and malnutrition.</li>
+<li>Risk rises with time on PD, and it often presents
+<strong>after</strong> stopping PD (e.g. after transplant or switching
+to HD).</li>
+<li>Suspect it in abdominal pain, vomiting, weight loss and bloody
+effluent in a long-term PD patient. CT helps.</li>
+<li>Treatment: nutrition, steroids, tamoxifen (weak evidence), and
+specialist surgery (enterolysis).</li>
+</ul>
+</div>
+<div id="trials" class="section level2">
+<h2>Trials</h2>
+<table>
+<colgroup>
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Trial</th>
+<th>Year</th>
+<th>Population</th>
+<th>Result</th>
+<th>So what?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/11961019/">ADEMEX</a></td>
+<td>2002</td>
+<td>965 CAPD patients, Mexico</td>
+<td>Increasing small solute clearance didn’t improve survival</td>
+<td>More Kt/V isn’t better. Focus on the person</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/22440906/">balANZ</a></td>
+<td>2012</td>
+<td>185 incident PD, ANZ</td>
+<td>Biocompatible fluid didn’t slow residual function decline on the
+primary measure, but delayed anuria and reduced peritonitis</td>
+<td>Reasonable to use biocompatible fluids</td>
+</tr>
+<tr class="odd">
+<td><a
+href="https://pubmed.ncbi.nlm.nih.gov/24119840/">HONEYPOT</a></td>
+<td>2014</td>
+<td>371 PD patients, ANZ</td>
+<td>Exit site honey was no better than nasal mupirocin, and worse in
+diabetics</td>
+<td>Stick with topical antibiotics</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/35264029/">ISPD peritonitis
+guideline</a></td>
+<td>2022</td>
+<td>Guideline</td>
+<td>Diagnosis, empirical IP therapy, durations, rate target ≤0.4/yr</td>
+<td>The reference for peritonitis</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/32063219/">ISPD
+prescription recommendations</a></td>
+<td>2020</td>
+<td>Guideline</td>
+<td>Goal-directed PD over solute targets</td>
+<td>Personalise the prescription</td>
+</tr>
+<tr class="even">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/37232412/">ISPD catheter
+infection</a></td>
+<td>2023</td>
+<td>Guideline</td>
+<td>Exit site care, topical antibiotics, treatment of exit/tunnel
+infections</td>
+<td>Daily exit site care with topical antibiotic</td>
+</tr>
+<tr class="odd">
+<td><a href="https://pubmed.ncbi.nlm.nih.gov/28676507/">EPS and time on
+PD</a></td>
+<td>2017</td>
+<td>Multinational cohort</td>
+<td>EPS risk increases with time on PD</td>
+<td>Discuss with long-term PD patients</td>
+</tr>
+</tbody>
+</table>
+<div class="green">
+<p><strong>Local tips</strong></p>
+<ul>
+<li>Get the KPECC/PD team involved early, ideally at the CKD education
+stage. Training takes a couple of weeks and catheters need time to heal
+before use.4-6 weeks.</li>
+<li>After hours peritonitis: the patient should bring the cloudy bag to
+ED. Send effluent in blood culture bottles, start IP antibiotics per the
+protocol, and let the ward know, can be tested out of hours always.</li>
+<li>PD peritonitis, exit site and catheter protocols are on the KHS
+intranet site.</li>
+</ul>
+</div>
+<p><br></p>
+</div>
+<div id="key-papers-resources" class="section level2">
+<h2>Key papers &amp; resources</h2>
+<ul>
+<li><a href="https://ispd.org/">ISPD guidelines</a></li>
+<li>See also <a href="HD.html">HD</a></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = false;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

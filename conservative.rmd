@@ -1,0 +1,101 @@
+---
+title: "Conservative kidney management & kidney supportive care"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Kidney Supportive Care (KSC), also known as Conservative kidney management (CKM - for now, its up against competitors for the acronym) is active treatment without dialysis: symptom control, slowing progression, planning and support. It is not "doing nothing".
+* In older, frail, multimorbid patients, dialysis may add little or no survival (Verberne), and starting it can come with a big loss of function (nursing home residents etc, Kurella Tamura).
+* Ask the surprise question: "Would I be surprised if this person died in the next 12 months?"
+* Decisions should be shared and built around what matters to the patient. Revisit them over time.
+* Kidney supportive care isn't only for CKM. Dialysis patients with a heavy symptom burden need it too.
+</div>
+<br>
+
+## Who should have the conversation?
+
+Everyone approaching kidney failure should hear about all the options: HD, PD, transplant and KSC. It's especially important for people who are:
+
+* Older (especially >80) with significant comorbidity, particularly heart disease
+* Frail (Clinical Frailty Scale ≥5), cognitively impaired or in residential care
+* Already struggling with symptoms, function or hospital admissions
+* Telling you they don't want dialysis
+* Just have the chat, youd be amazed , dont assume anything about peoples goals and personal journeys
+
+## Prognosis tools
+
+* **Surprise question:**  surprisingly useful.
+* **KFRE:** tells you the risk of reaching kidney failure. Many older patients will die before they need dialysis, which changes the conversation.Mostly useful to help discharge or deescalate risk I find.
+* **Frailty and function:** Clinical Frailty Scale, falls, ADLs.
+* **Comorbidity:** heart failure and dementia weigh heavily in most scenarios.
+
+## The conversation
+
+* Ask what they know and what matters most to them (being at home, avoiding hospital, a family event, staying independent).
+* Explain what dialysis would involve in practical terms: 3 sessions a week, travel, recovery time, an access operation. Walk them over to the unit. Show them real life (people waiting, the machiens etc). Be honest and fairminded, no need to colour the tour, some people quite like it, some people will run a mile to escape it.
+* **Best case / worst case** framing helps people picture each path.
+* Be honest about uncertainty. KSC doesn't mean dying soon, and many people live well for a long time.
+* Make it clear that choosing KSC isn't final, and that they'll keep seeing the team.
+* Document it, and complete advance care planning.
+* KSC team can help with tricky conversations, chats that need more time (translators, big families, cultural elements that just need more time to breath than you can give in standard outpatient visit). 
+* Plan the seeds early, set up the next clinic for the big chat if you need to ( e.g. perhaps at an eGFR in the high 20s say : "We will need to starting talking about this next year, but lets plant some seeds now that we can come back to. Have you thought about what might happen if your eGFR results were to drop over the next few years? Should we should start talking about your options? what do you think about brining in your family next time to explore things a bit") <-book this before the lunch or end of clinic so your not rushing.
+
+## What KSC includes
+
+* **Slowing progression** while it still makes sense: BP, RAASi, SGLT2i (see the [CKD checklist](CKDchecklist.html)). Deprescribe as goals change, but dont just drop everything.
+* **Fluid:** loop diuretics, often at high doses. Salt restriction as tolerated.
+* **Potassium and acidosis:** binders and bicarbonate for comfort and safety, not for numbers' sake.
+* **Anaemia:** iron and ESA to help fatigue and breathlessness.
+* **Diet:** liberalise. Avoiding malnutrition matters more than strict renal diets at this stage (probably always tbh)
+* **Symptom review** at every visit (IPOS-Renal is a good tool KSC team use).
+
+## Symptom management
+
+| Symptom | Approach |
+|---|---|
+| Itch | See the [Pruritus](pruritus.html) page |
+| Pain | Paracetamol first. If opioids are needed, avoid morphine, codeine and tramadol (accumulate). Low-dose hydromorphone, or fentanyl/buprenorphine patches |
+| Nausea | Low-dose haloperidol (0.5 mg) or reduced-dose metoclopramide. Check for constipation and uraemia | Domperidone 
+| Breathlessness | Diuretics if fluid, treat anaemia, low-dose opioid for refractory breathlessness, a fan |
+| Restless legs | Correct iron deficiency, low-dose gabapentin (25mg), avoid triggers (antihistamines, antidepressants) |
+| Fatigue, low mood | Treat anaemia, screen for depression, sleep hygiene, exercise as tolerated |
+| Insomnia | Look for itch, RLS, pain and sleep apnoea first |
+
+## End of life
+
+* Anticipatory medications for pain, breathlessness, agitation, nausea and secretions, chosen and dosed for kidney failure. involve KSC, palliative care early
+* Talk about place of death early and plan for it.
+* **Stopping dialysis** is a legitimate choice. Death usually follows within ~10 -14 days, depending on residual function. Good symptom control and family support are what matters.
+* Look after the family, and the staff who knew the patient for years.
+
+
+## Key studies
+
+There are no RCTs comparing CKM and dialysis. Most of what we know comes from observational cohorts, with the usual selection bias.
+
+| Study | Year | Population | Result  | So what? |
+|---|---|---|---|---|
+| [Kurella Tamura et al](https://pubmed.ncbi.nlm.nih.gov/19828531/) | 2009 | US nursing home residents starting dialysis | At 12 months, 58% had died and only 13% had kept their pre-dialysis function | Dialysis doesn't restore function in the frail |
+| [Tangri et al, KFRE](https://pubmed.ncbi.nlm.nih.gov/26757465/) | 2016 | 721,357 people with CKD, 30 countries | KFRE accurately predicts kidney failure risk at 2 and 5 years | Use it to frame the timing of discussions |
+| [Verberne et al](https://pubmed.ncbi.nlm.nih.gov/26988748/) | 2016 | 311 older patients choosing CKM or dialysis, Netherlands | Dialysis survival advantage overall, but none statistically in those ≥80, and smaller with comorbidity | CKM is a reasonable option for many older patients |
+| [Ramspek et al](https://pubmed.ncbi.nlm.nih.gov/33564418/) | 2021 | Older patients on dialysis or CKM | Developed and validated mortality prediction for both pathways | Prognostic tools are getting better |
+
+<div class = "green">
+**Local tips**
+
+* In Queensland, document wishes in a **Statement of Choices** and encourage an **Advance Health Directive** and an enduring power of attorney.
+* Refer early to the kidney supportive care team. They're happy to see people well before the end of life.
+* Read the **KHS Kidney Supportive Care handbook** on the KHS intranet site. It covers symptom management, prescribing in kidney failure, and end of life care locally.
+* The [St George kidney supportive care resources](https://stgrenal.org.au/for-health-professionals/our-services/renal-supportive-care/) are excellent, including symptom management guides.
+* Kidney supportive care and end of life protocols are on the KHS intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* See also [Pruritus](pruritus.html), [CKD checklist](CKDchecklist.html), [Educational resources](edu.html)

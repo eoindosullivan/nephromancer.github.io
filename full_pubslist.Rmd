@@ -20,15 +20,12 @@ library(ggplot2)
 # KHS Publications 
 
 <br>
-<style>
-div.blue { background-color:#e6f0ff; border-radius: 5px; padding: 20px;}
-</style>
 <div class = "blue">
         
 This is a non exhaustive list of recent publications pulled at each website update from Pubmed. 
 This serves to give a flavour of the breath of medical research undertaken in association with the KHS at Metro North, rather than a complete repository. 
 Research work will be captured if the "Kidney Health Service" Metro North is a listed affiliation. 
-Listing middle authors would render the table unreadable - their contribution is no less valuable. 
+Listing middle authors would render the table unreadable, and their contribution is no less valuable. 
 Outputs such as chapters, those in press, and not listed on pubmed wont be pulled via this method, nor will the multiple variations of "Kidney Health Service" that one may enter during submission process. 
 Finally, note the change in the name to KHS is recent, so prior to that , affiliation based entries will not be found.
 If you want to be included here and have non KHS work noted, send Eoin your ORCID to improve completeness.

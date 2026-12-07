@@ -7,7 +7,7 @@ output:
 ---
 ## KDIGO Guidelines
 
-[Full guidelines here](https://pubmed.ncbi.nlm.nih.gov/39848759/)
+Full guidelines ([KDIGO, KI, 2025](https://pubmed.ncbi.nlm.nih.gov/39848759/))
 
 The visual abstract on [NephJC](https://www.nephjc.com/news/2025/kdigo-adpkd-va) is really excellent, reproduced here, credit to NephJc and Cristina Popa.
 

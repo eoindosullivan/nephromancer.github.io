@@ -14,7 +14,7 @@ output:
 
 ## PENUT
 
-[PENUT trial](Hingorani S, et al CJASN 2022; 17:1129-1138)
+PENUT trial ([Hingorani et al, CJASN, 2022](https://pubmed.ncbi.nlm.nih.gov/35853728/))
 
 *Renal outcomes in prem babies \<28 weeks*
 
@@ -25,7 +25,7 @@ Gestational age (odds ratio, 0.94; 95% confidence interval, 0.89 to 0.99), birth
 # HTN
 
 -   2-8% of global pregnancy
--   Typically uses 140/90 as diagnostic threshold – measured twice 4 hours apart
+-   Typically uses 140/90 as diagnostic threshold, measured twice 4 hours apart
 -   pre 20 weeks = chronic
 -   post 20 weeks = gestational ( with no proteinuria and features of preeclampsia)
     -   probably on a spectrum with pre-eclampsia
@@ -33,9 +33,9 @@ Gestational age (odds ratio, 0.94; 95% confidence interval, 0.89 to 0.99), birth
     -   Elevated CVS risk
     -   Should be on Aspirin too
 
-Guidelines superceeded by ACOG practice advisory post CHAP - **start Rx at 140/90**
+Guidelines superseded by ACOG practice advisory post CHAP: **start Rx at 140/90**
 
-Pathophysiology driven by various anti-angiogenic factors released from the placenta ( soluble FLT-1) - this is normal and required progression of pregnancy to help spiral arteries egress in preparation for non catastrophic detachment during delivery but if the pendulum swings too far can generate HTN/ endothelial damage and long term poorer CVS/Renal outcomes
+Pathophysiology driven by various anti-angiogenic factors released from the placenta ( soluble FLT-1), this is normal and required progression of pregnancy to help spiral arteries egress in preparation for non catastrophic detachment during delivery but if the pendulum swings too far can generate HTN/ endothelial damage and long term poorer CVS/Renal outcomes
 
 ![](images/Rx_bp_pregnancy.png)
 
@@ -44,7 +44,7 @@ Pathophysiology driven by various anti-angiogenic factors released from the plac
 
 ## CHAP
 
-[Treatment for Mild Chronic Hypertension during Pregnancy](https://www.nejm.org/doi/10.1056/NEJMoa2201295)
+Treatment for mild chronic hypertension during pregnancy ([Tita et al, NEJM, 2022](https://www.nejm.org/doi/10.1056/NEJMoa2201295))
 
 
 -   open-label, multicenter, randomized trial
@@ -56,7 +56,7 @@ Pathophysiology driven by various anti-angiogenic factors released from the plac
 
 **Excluded**
 
--   CKD, Diabetics with no complications
+-   CKD, diabetics with end-organ complications, severe hypertension, multiple pregnancy
 
 **Treatment**
 
@@ -75,16 +75,16 @@ Pathophysiology driven by various anti-angiogenic factors released from the plac
 -   n = 2408 women, >60% black, *very* high BMI | primary-outcome Rx vs Ctrl (30.2% vs. 37.0%), for an adjusted RR of 0.82 (95% confidence interval [CI], 0.74 to 0.92; P<0.001).
 -   NNT 14.7
 -   Preeclampsia:  24.4% and 31.1%, respectively (risk ratio, 0.79; 95% CI, 0.69 to 0.89), and the incidence of preterm birth was 27.5% and 31.4% (risk ratio, 0.87; 95% CI, 0.77 to 0.99
--   small for gestational age, maternal, neonatal adverse events - no difference
+-   small for gestational age, maternal, neonatal adverse events: no difference
 -   sub groups: age, diabetes, BMI, race, gestational vs chronic htn
--   the chronic HTN who were off meds at pregnancy seem to be important in outcome here but caution as its just a subgroup analysis and no p vals / CIs are wide and overlapping
+-   the chronic HTN who were off meds at pregnancy seem to be important in outcome here but caution as it's just a subgroup analysis and no p vals / CIs are wide and overlapping
 
 
 **Limitations** 
 
 - only 25% on aspirin at enrollment! should had been 100% given they are high risk (simply by HTN alone)
--   smallish difference in achieved BP  - a bit inconsistent with effect size noted (Mean BP in the active treatment group was 129.5/79.1 mmHg vs 132.6/81.5 mmHg in the standard treatment group, for a difference of 3.1 mmHg in the systolic BP and 2.3 mmHg in the diastolic BP.)
--   Gold standard measurement of BP - ?how clinically relevant is this?
+-   smallish difference in achieved BP, a bit inconsistent with effect size noted (Mean BP in the active treatment group was 129.5/79.1 mmHg vs 132.6/81.5 mmHg in the standard treatment group, for a difference of 3.1 mmHg in the systolic BP and 2.3 mmHg in the diastolic BP.)
+-   Gold standard measurement of BP: ?how clinically relevant is this?
 
 **Take home**
 
@@ -98,7 +98,7 @@ new-onset hypertension, which occurs most often after 20
 
 weeks of gestation and frequently near term
 
-\*\*i.e. if its \<20 weeks think about kidney disease rather than pre eclampsia\*\*
+**i.e. if it's \<20 weeks, think about kidney disease rather than pre-eclampsia**
 
 **Blood pressure**
 
@@ -113,7 +113,7 @@ Systolic blood pressure of 160 mm Hg or more or diastolic blood pressure of 110 
 **Proteinuria**
 
 -   300 mg or more per 24 hour urine collection (or this amount extrapolated from a timed collection) or
--   Protein/creatinine ratio of 0.3 mg/dL or more or
+-   Protein/creatinine ratio of 0.3 mg/mg (about 30 mg/mmol) or more or
 -   Dipstick reading of 2+ (used only if other quantitative methods not available)
     -   1+ false positive 71% of times
     -   3+ false positive 7%
@@ -162,14 +162,14 @@ Transient oligouria is common
 
 Typically, third trimester, but 30% of cases can be post partum
 
-Can be atypical - 15% of the patients lack either hypertension or proteinuria
+Can be atypical: 15% of the patients lack either hypertension or proteinuria
 
 -   **LDH elevated \>600 IU/L or more**
 -   **AST/ALT twice upper limit of normal**
 -   **Plts\< 100**
 -   RUQ pain in 90% of cases, nausea and vomiting in 50%
 
-##Exclampsia
+## Eclampsia
 
 Convulsive manifestation of severe HTN
 
@@ -183,7 +183,7 @@ Not this often doesn’t behave as a linear progression and patients can present
 
 # Drugs
 
-## Asprin
+## Aspirin
 
 CKD = high risk = Aspirin
 

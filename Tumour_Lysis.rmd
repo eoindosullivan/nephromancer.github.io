@@ -13,7 +13,7 @@ output:
 -   Often has a drop in calcium as phos-binds to it
 -   Malignant cells have 4x the phosphate of non-malignant counterparts
 -   Hyperphos is less common in the spontaneous tumour lysis setting as the growing cells can take up released phosphate so end up establishing an equilibrium
--   Can have high K – consider pseudokyperk in leukaemia/highly cellular disease
+-   Can have high K, consider pseudohyperkalaemia in leukaemia/highly cellular disease
 -   Can manifest with AKI, cardiac arrhythmia, or seizure.
 
 **Classic tumours: Fast growing, highly cellular**
@@ -31,7 +31,7 @@ output:
 -   Uric acid is poorly soluble in water, precipitates in an acidic environment (like distal tubules and collecting ducts).
 -   Calcium-phosphate crystals can also precipitate out into tubules.
 -   **Epitaxy:** Uric acid crystals and calcium phosphate crystals form a seed layer for each other. Calcium phosphate coats the otherwise soluble uric acid. Thus, the pathological crystals are mixed.
--   AKI - \> higher concentrations -\> more crystallisation -\>vicious cycle
+-   AKI -\> higher concentrations -\> more crystallisation -\>vicious cycle
 
 #### Non crystal injury
 
@@ -46,7 +46,7 @@ Prophylactic hydration and rasburicase is best option
 -   Very careful and frequent labs. HDU/ITU possibly.
 -   Treat K+ medically if possible, RRT on the table
 -   volume resuscitate with N.Saline
-    -   2 ml/kg/hour or atleast [3 litres](https://www.karger.com/Article/FullText/509934) per day
+    -   2 ml/kg/hour or at least 3 litres per day ([Matuszkiewicz-Rowinska & Malyszko, Kidney Blood Press Res, 2020](https://www.karger.com/Article/FullText/509934))
     -   Avoid calcium containing fluids
 -   Non calcium binder may have a role, like sevelamer
 -   Caution replacing calcium as may worsening Ca-Phos precipitation, let it ride low as feasible but treat if symptomatic
@@ -58,7 +58,7 @@ Prophylactic hydration and rasburicase is best option
 -   contraindicated in G6PD def
 -   in patients with G6PD deficiency, uric acid metabolism leads to hydrogen peroxide generation leading to methemoglobinemia and, in severe cases, Hemolysis 
 -   Haemolysis usually occurs 2 to 3 days after starting rasburicase
--   Monitor closely if no pre chemo genetic testing was done – especially Mediterranean/African ancestry
+-   Monitor closely if no pre chemo genetic testing was done, especially Mediterranean/African ancestry
 -   Note that the post-rasburicase uric acid level for monitoring needs to be processed urgently (ideally in a lithium heparin tube, and on ice) to stop the rasburicase from continuing to reduce uric acid in vitro
 
 **QHMAC**
