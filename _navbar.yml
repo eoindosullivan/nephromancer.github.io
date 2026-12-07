@@ -24,6 +24,8 @@ left:
         href: ./DKD.html
       - text: "Stones"
         href: ./Stones.html
+      - text: "Cardiology"
+        href: ./cardiology.html
   - text: "U&E"
     menu:
       - text: "H+ & HCO3"
@@ -124,6 +126,8 @@ left:
          href: ./IGG4.html
        - text: "Sjogrens and Systemic Sclerosis"
          href: ./Sjogrens.html
+       - text: "Autoimmune & Rheumatology"
+         href: ./rheum.html
        - text: "Wierd and excellent papers"
          href: ./Curios.html 
   - text: "Path"

@@ -1,0 +1,42 @@
+---
+title: "Autoimmune & rheumatological disease"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* A growing page on the autoimmune and rheumatological diseases that turn up in the kidney clinic. 
+* For the kidney-specific ones, see [ANCA](anca.html), [Anti-GBM](GBM.html), [Lupus](LUPUS.html), [IgG4](IGG4.html) and [Sjogrens and systemic sclerosis](Sjogrens.html).
+</div>
+<br>
+
+## Giant cell arteritis (GCA)
+
+Great recent review: Giant-cell arteritis ([Buttgereit et al, NEJM, 2026](https://www.nejm.org/doi/full/10.1056/NEJMra2605238))
+
+* Granulomatous vasculitis of large and medium arteries, almost exclusively in older adults (>50).
+* Suspected GCA needs urgent assessment. If the ischaemic risk is high (visual symptoms, jaw claudication), treat **before** you have diagnostic confirmation.
+* Imaging (temporal artery ultrasound, PET, CT/MR angiography) has changed diagnosis and shown how often the aorta and its branches are involved.
+* Glucocorticoids are still the cornerstone, but courses are long, toxic and relapses are common.
+* Steroid-sparing targeted therapy: IL-6 receptor inhibitors (tocilizumab) and JAK inhibitors.
+* Kidney relevance: renal artery involvement is rare (see the large vessel section of the [ANCA](anca.html) page). The bigger issues for us are steroid toxicity, infection risk and dosing drugs in older patients with CKD.
+
+## To come
+
+* Polymyalgia rheumatica
+* Rheumatoid arthritis and the kidney (AA amyloid, drug toxicity, MN with gold/penicillamine historically)
+* Sarcoidosis (hypercalcaemia, granulomatous interstitial nephritis)
+* Inflammatory myositis
+* Drugs: kidney dosing of DMARDs and biologics
+
+<div class = "green">
+**Local tips**
+
+* Joint renal and rheumatology discussions are worth setting up early for multisystem disease. use vcasculitis mdt
+* Protocols are on the KHS intranet site.
+</div>
+<br>

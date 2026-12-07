@@ -42,7 +42,7 @@ output:
 -   Abnormal IgA is galactose-deficient (Gd-IgA1) and consequently recognised by anti-glycan IgG or IgA1 antibodies
 -   These immune complexes deposit in the mesangium, causing injury
 -   APRIL and BAFF are the cytokines that keep the IgA-producing B cells and plasma cells going. That's the target of the new drugs (sibeprenlimab, atacicept, povetacicept).
--   Complement (alternative and lectin pathways) amplifies the damage. That's the target of iptacopan.
+-   Complement (alternative and lectin pathways) amplifies the damage. That's the target of iptacopan (factor B) and ravulizumab (C5).
 
 # Risk Stratification
 
@@ -262,7 +262,7 @@ By the end of the trial, the initial drop in proteinuria had returned to baselin
 -   Final (2 years): chronic eGFR slope better with sparsentan (-2.7 vs -3.8 mL/min/yr, difference 1.1). The total slope difference was smaller
 -   Replaces the ARB, don't add it on top. Watch for fluid retention and LFTs. Teratogenic.
 
-**ALIGN** ([Heerspink et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/39460694/)): atrasentan (selective endothelin A antagonist) added to RAASi. Proteinuria down 36% more than placebo at 36 weeks. eGFR data pending. A bit more fluid retention.
+**ALIGN**: atrasentan (selective endothelin A antagonist) added to RAASi. Interim: proteinuria down 36% more than placebo at 36 weeks ([Heerspink et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/39460694/)). Final 2.5-year results: eGFR fell 7.5 vs 9.9 mL/min, a 2.4 mL/min difference that just missed significance (p=0.057). Total eGFR slope was better by 1.4 mL/min/yr, and a small exploratory group already on an SGLT2i did well too (difference 9.1 mL/min). Fluid retention 14% vs 12% ([Heerspink et al, Lancet, 2026](https://pubmed.ncbi.nlm.nih.gov/42242268/)). So it works on proteinuria, with a probable but modest eGFR benefit.
 
 ## The new wave: APRIL/BAFF and complement
 
@@ -272,6 +272,7 @@ These target the immune drive directly. The phase 3 trials report proteinuria fi
 -   **Atacicept** (APRIL + BAFF, weekly SC): proteinuria down 42% more than placebo at 36 weeks ([Lafayette et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/41196369/)). eGFR slope -0.6 vs -5.6 mL/min/yr through 2 years ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42911181/))
 -   **Povetacicept** (APRIL + BAFF): proteinuria down ~50% more than placebo at 36 weeks, Gd-IgA1 down 77% ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42912669/)). eGFR data pending.
 -   **Iptacopan** (oral factor B inhibitor, alternative complement): proteinuria down 38% at 9 months ([Perkovic et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/39453772/)). Final 2-year data: eGFR slope -3.1 vs -6.1 mL/min/yr, kidney failure composite 21% vs 34% ([Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/41910396/)). Needs meningococcal (and pneumococcal) vaccination.
+-   **Ravulizumab** (anti-C5, IV every 8 weeks): proteinuria down 43% more than placebo at 34 weeks (-46.6% vs -5.6%). Fewer serious adverse events than placebo (4.6% vs 9.0%) and no meningococcal infections in the interim analysis (I CAN, [Barratt et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42912700/)). eGFR data pending. Vaccinate first.
 
 My take: the APRIL/BAFF drugs look like the biggest shift in IgAN treatment in decades, as they hit the disease mechanism with apparently little toxicity. Access and cost in Australia will be the limiting factor for a while. Trials are the best route for now.
 
@@ -347,11 +348,12 @@ Nephrotic syndrome in IgAN is rare, 5-15% ([Han et al, Clin Exp Med, 2019](https
 | [DAPA-CKD IgA subgroup](https://pubmed.ncbi.nlm.nih.gov/33878338/) | 2021 | 270 IgAN in DAPA-CKD | Dapagliflozin cut kidney outcomes | SGLT2i for everyone |
 | [NefIgArd](https://pubmed.ncbi.nlm.nih.gov/37591292/) | 2023 | 364, proteinuria ≥1 g on RAASi | 9 months of Nefecon: eGFR ~5 mL/min better at 2 years | First drug approved to target the disease |
 | [PROTECT](https://pubmed.ncbi.nlm.nih.gov/37931634/) | 2023 | 404, proteinuria ≥1 g | Sparsentan vs irbesartan: more proteinuria reduction, better chronic eGFR slope | Swap the ARB for sparsentan if available |
-| [ALIGN](https://pubmed.ncbi.nlm.nih.gov/39460694/) | 2025 | 340 on max RAASi | Atrasentan cut proteinuria by 36% vs placebo | Another ERA option, eGFR data pending |
+| [ALIGN](https://pubmed.ncbi.nlm.nih.gov/42242268/) | 2025/26 | 340 on max RAASi (+ 64 on SGLT2i, exploratory) | Proteinuria down 36% vs placebo at 36 weeks. At 2.5 years, eGFR difference 2.4 mL/min (p=0.057), slope better by 1.4 mL/min/yr | An ERA option, eGFR benefit modest |
 | [APPLAUSE-IgAN](https://pubmed.ncbi.nlm.nih.gov/39453772/) | 2025/26 | 443-477 on max RAASi | Iptacopan: proteinuria down 38%, eGFR slope -3.1 vs -6.1 at 2 years | Complement inhibition works. Vaccinate first |
 | [VISIONARY](https://pubmed.ncbi.nlm.nih.gov/42911185/) | 2026 | 510 | Sibeprenlimab: proteinuria down 51%, eGFR flat over 2 years (+0.3 vs -4.2) | APRIL inhibition looks disease-modifying |
 | [ORIGIN 3](https://pubmed.ncbi.nlm.nih.gov/42911181/) | 2026 | 431 | Atacicept: proteinuria down 42%, eGFR slope -0.6 vs -5.6 | Same story with APRIL + BAFF |
 | [Povetacicept phase 3](https://pubmed.ncbi.nlm.nih.gov/42912669/) | 2026 | 557 (interim on 199) | Proteinuria down ~50% vs placebo, Gd-IgA1 down 77% | eGFR data to come |
+| [I CAN (ravulizumab)](https://pubmed.ncbi.nlm.nih.gov/42912700/) | 2026 | 485 (interim on 352), eGFR ≥30 | Proteinuria down 43% vs placebo at 34 weeks, no meningococcal infections | Terminal complement inhibition works too. eGFR data to come |
 
 <div class = "green">
 **Local tips**

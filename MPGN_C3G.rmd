@@ -107,7 +107,7 @@ Best review: [Sethi & Fervenza, NEJM, 2012](https://www.nejm.org/doi/full/10.105
 
 -   Some of these have very distant infections which might be associated with complement mutations or residual auto antibodies
 
-# G3G Treatment
+# C3G Treatment
 
 If associated with Ig/MRUS, clone directed treatment
 
@@ -118,6 +118,21 @@ Haematological remission gives best chance of good renal outcomes and evidence s
 Excluding the monoclonal related disease then IS seems ineffective
 
 [Ravindran et al, Mayo Clin Proc, 2018](https://pubmed.ncbi.nlm.nih.gov/30077216/)
+
+## complement inhibitors for C3G
+
+ two positive phase 3 trials targeting complement directly ([NephJC summary](https://www.nephjc.com/news/valiant-c3g)).
+
+* **Pegcetacoplan** (C3 inhibitor, SC twice weekly): VALIANT included C3G **and** primary immune-complex MPGN, adolescents and adults, and recurrence after transplant. Proteinuria fell 68% vs placebo at 26 weeks, and 49% vs 3% met the composite of stable eGFR plus ≥50% proteinuria reduction. The biopsy activity score didn't differ significantly. No serious encapsulated bacterial infections ([Fakhouri et al, NEJM, 2025](https://pubmed.ncbi.nlm.nih.gov/41337715/)).
+* **Iptacopan** (oral factor B inhibitor, 200 mg bd): APPEAR-C3G in adults with C3G and low serum C3, on top of RAASi and immunosuppression. Proteinuria fell 35% vs placebo at 6 months. No meningococcal infections ([Kavanagh et al, Lancet, 2025](https://pubmed.ncbi.nlm.nih.gov/41016405/)).
+* Both need meningococcal (and pneumococcal) vaccination first, and antibiotic prophylaxis per local protocol.
+* Still to come: long-term eGFR outcomes, which patients benefit most (e.g. DDD vs C3GN, low vs normal C3), and how long to treat.
+*  Clone-directed therapy remains first line if there's a monoclonal protein.
+
+| Trial | Year | Population | Results | So what? |
+|---|---|---|---|---|
+| [VALIANT](https://pubmed.ncbi.nlm.nih.gov/41337715/) | 2025 | 124 C3G or primary IC-MPGN, age ≥12, incl. post-transplant recurrence | Pegcetacoplan: proteinuria down 68% vs placebo at 26 weeks, composite renal endpoint 49% vs 3% | First effective targeted therapy, works in IC-MPGN too |
+| [APPEAR-C3G](https://pubmed.ncbi.nlm.nih.gov/41016405/) | 2025 | 74 adults with C3G and low C3 | Iptacopan: proteinuria down 35% vs placebo at 6 months | Oral option. eGFR data needed |
 
 # C3G Outcomes
 

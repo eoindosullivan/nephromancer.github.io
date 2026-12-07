@@ -80,7 +80,7 @@ output:
 
 No large RCTs, it's too rare. Most of what we do comes from cohorts.
 
-| Study | Year | Population | Result (1 line) | So what? |
+| Study | Year | Population | Results | So what? |
 |---|---|---|---|---|
 | [Levy et al](https://pubmed.ncbi.nlm.nih.gov/11388816/) | 2001 | 71 patients, Hammersmith, PEX + CYC + pred | Creat <500: 95% kidney survival at 1 yr. Dialysis-dependent: 8%. Dialysis + 100% crescents: 0% | Severity at presentation predicts everything. Treat early. |
 | [McAdoo et al](https://pubmed.ncbi.nlm.nih.gov/28506760/) | 2017 | 37 double positives vs 568 AAV and 41 anti-GBM | Double positives present like anti-GBM (severe kidney, lungs) but relapse like ANCA | Treat acutely like anti-GBM, maintain like AAV |

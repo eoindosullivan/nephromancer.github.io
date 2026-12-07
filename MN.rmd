@@ -18,6 +18,18 @@ dont need spikes on bx, subepithelial deposits on the EM will do
 -   Can recur in transplant.
 -   Probably an autoimmune disease rather than paraprotein disease.
 
+## Treatment: obinutuzumab (MAJESTY)
+
+Obinutuzumab is a type II, glycoengineered anti-CD20 antibody. It depletes B cells more deeply than rituximab, which makes sense in MN where incomplete B cell depletion and anti-drug antibodies may explain some rituximab failures.
+
+* **MAJESTY:** 142 adults with primary MN randomised to IV obinutuzumab or oral tacrolimus. Complete remission at 2 years was 37% vs 6%. Complete or partial remission and complete remission at 76 weeks also favoured obinutuzumab. No difference in sustained eGFR decline. Serious adverse events and infection rates were similar ([Fervenza et al, NEJM, 2026](https://pubmed.ncbi.nlm.nih.gov/42246654/)).
+* The comparator was tacrolimus, not rituximab, so we still don't have head to head data against rituximab.
+* Reasonable to consider in rituximab-resistant disease or high-risk MN. Check access and PBS status.
+
+| Trial | Year | Population | Results | So what? |
+|---|---|---|---|---|
+| [MAJESTY](https://pubmed.ncbi.nlm.nih.gov/42246654/) | 2026 | 142 adults with primary MN | Obinutuzumab vs tacrolimus: complete remission at 2 years 37% vs 6%, similar safety | A new anti-CD20 option. No rituximab comparison yet |
+
 ## MISC
 
 Idiopathic membranous can antigen switch (e.g. IgG1 early and IgG4 later in disease)

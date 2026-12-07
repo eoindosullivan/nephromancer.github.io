@@ -1,0 +1,52 @@
+---
+title: "Cardiology for the nephrologist"
+output: 
+  html_document:
+    includes:
+       in_header: GA_Script.html
+---
+
+<div class = "blue">
+**TLDR**
+
+* Most of our patients die of cardiovascular disease, not kidney failure.
+* BP lowering helps across the whole risk spectrum, even in people at low predicted risk (BPLTTC 2026).
+* A page I'll keep adding to with new trials and guidleines. For heart failure see [CCF](CCF.html), and for BP see [HTN](HTN.html).
+</div>
+<br>
+
+## Blood pressure targets
+
+The SBP <120 vs <140 question is still being worked out, population by population.
+
+* **Who benefits from lowering?** Pretty much everyone with raised BP. The 2026 BPLTTC individual patient data meta-analysis (51 trials, 357,440 people) found fewer major CV events across all risk deciles, including predicted 5-year risk <4%. The absolute benefit is much bigger at high risk (number needed to treat 38 in the highest decile vs 255 in the lowest).
+* **Harms:** more hypotension/bradycardia, kidney events and falls with treatment, with the same relative increase at every risk level.
+* **After stroke/TIA:** target <120 reduced major CV events (OPTIMAL-STROKE), at the cost of more kidney events (≥50% eGFR fall or kidney failure).
+* **Type 2 diabetes:** target <120 didn't reduce major CV events (OPTIMAL-DIABETES), echoing ACCORD BP. 
+* **CKD:** KDIGO still suggests SBP <120 if tolerated, based on SPRINT (see the [CKD checklist](CKDchecklist.html)). Measure it properly, and individualise in the frail and the falls-prone.
+
+## Lipids
+
+* Statin + ezetimibe for CKD not on dialysis (SHARP). Don't start statins de novo in dialysis patients.
+* **Deprescribing:** in people aged 70+ with multimorbidity and no CV disease, stopping a statin was noninferior for MI, stroke or death at 2 years (STREAM). But events were 12.7% vs 9.2% and serious adverse events were a little higher. Reasonable to discuss in those with limited life expectancy, high pill burden or side effects. Not a blanket recommendation.
+
+## Trials
+
+| Trial | Year | Population | Result | So what? |
+|---|---|---|---|---|
+| [OPTIMAL-STROKE](https://pubmed.ncbi.nlm.nih.gov/43001741/) | 2026 | 4368 with prior ischaemic stroke or TIA, Brazil | SBP <120 vs <140: fewer major CV events (10.9% vs 13.5%, HR 0.79). More kidney events | Aim lower after stroke, watch the eGFR |
+| [OPTIMAL-DIABETES](https://pubmed.ncbi.nlm.nih.gov/43001746/) | 2026 | 9476 with T2D and high CV risk, Brazil | SBP <120 vs <140: no significant reduction (6.0% vs 6.7%, HR 0.90) | No clear CV gain from <120 in diabetes |
+| [STREAM](https://pubmed.ncbi.nlm.nih.gov/43001742/) | 2026 | 1880 aged 70+ with ≥2 chronic conditions, statin for primary prevention | Stopping vs continuing: noninferior at 2 years, but events 12.7% vs 9.2% | Deprescribing is reasonable to discuss, not routine |
+| [BPLTTC risk spectrum](https://pubmed.ncbi.nlm.nih.gov/43084787/) | 2026 | IPD meta-analysis, 51 trials, 357,440 people | BP lowering reduced major CV events across all risk deciles, including <4% 5-year risk | Treat raised BP even at low risk, absolute benefit scales with risk |
+
+<div class = "green">
+**Local tips**
+
+* Joint cardiorenal decisions (BP targets, statins, anticoagulation) are worth documenting clearly for the GP.
+* Protocols are on the KHS intranet site.
+</div>
+<br>
+
+## Key papers & resources
+
+* See also [CCF](CCF.html), [HTN](HTN.html), [Anticoagulation](anticoagulation.html), [CKD checklist](CKDchecklist.html)

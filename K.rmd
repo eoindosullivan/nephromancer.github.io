@@ -248,7 +248,7 @@ Pseudohyperkalaemia is common. Be suss if the K doesn't fit the story.
 
 ## Trials
 
-| Trial | Year | Population | Result (1 line) | So what? |
+| Trial | Year | Population | Results | So what? |
 |---|---|---|---|---|
 | [AMBER](https://pubmed.ncbi.nlm.nih.gov/31533906/) | 2019 | CKD (eGFR 25-45) + resistant HTN | Patiromer let more people stay on spironolactone | Binders enable MRA |
 | [DIALIZE](https://pubmed.ncbi.nlm.nih.gov/31201218/) | 2019 | 196 HD patients with predialysis hyperK | SZC kept predialysis K normal | Works in HD |

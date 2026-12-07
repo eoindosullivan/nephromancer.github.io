@@ -9,7 +9,7 @@ output:
         - language.html
 ---
 <center>
-  <img src="images/nephronexus_logo.jpg" alt="Nephronexus Logo" style="max-height:120px;">
+  <img src="images/Nephronexus_logo.jpg" alt="Nephronexus Logo" style="max-height:120px;">
 </center>
 
 <style>

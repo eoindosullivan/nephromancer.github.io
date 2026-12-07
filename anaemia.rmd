@@ -8,6 +8,19 @@ output:
 
 # Anaemia
 
+<div class = "blue">
+**KDIGO 2026 anaemia guideline: what's new** ([Babitt et al, KI, 2026](https://pubmed.ncbi.nlm.nih.gov/41485807/), [full guideline](https://pubmed.ncbi.nlm.nih.gov/41485812/), [NephJC summary](http://www.nephjc.com/news/kdigo-anemia))
+
+* The first full update since 2012.
+* New terms: "absolute" iron deficiency is now **systemic iron deficiency**, and "functional" iron deficiency is now **iron-restricted erythropoiesis**.
+* IV iron preferred over oral in HD. In non-dialysis CKD, choose oral or IV based on the patient, severity and practicalities. Switch to IV if oral hasn't worked within about 3 months.
+* Hold iron if ferritin >700 or TSAT ≥40%, and during active infection.
+* Fix correctable causes before starting an ESA. ESA rather than a HIF-PHI first line. Individualise the Hb at which you start.
+* **Hb target <115 g/L on ESA.** The only strong recommendation in the guideline.
+* HIF-PHIs for selected patients (ESA hyporesponsive, intolerant, or can't have injections). Avoid them in transplant recipients, active cancer, recent CV events or thrombosis, PKD and proliferative retinopathy.
+</div>
+<br>
+
 # Iron
 
 * Screen annually in CKD G3, biannually in CKD G4
@@ -95,6 +108,7 @@ Tips
 |----------------------------------------------------------------------------------------------------------------|------|-------------------------|-----------------------------|
 | [KDOQI](https://www.ajkd.org/article/S0272-6386(13)00978-5/fulltext#secd6439371e118)                           | 2013 | 90-115 g/L              | Tsats \<30, Ferr \<500 ug/L |
 | [KDIGO](https://kdigo.org/wp-content/uploads/2016/10/KDIGO-2012-Anemia-Guideline-English.pdf)                  | 2012 | 100-115 g/L             | Tsats \<30, Ferr \<500 ug/L |
+| [KDIGO](https://pubmed.ncbi.nlm.nih.gov/41485812/)                                                             | 2026 | <115 g/L on ESA         | Hold if Ferr \>700 or Tsats ≥40 |
 | [CARI](https://www.cariguidelines.org/guidelines/dialysis/biochemical-and-haematological-targets/haemoglobin/) | 2010 | 100-120 g/L             |                             |
 | [Renal Assoc.](https://bmcnephrol.biomedcentral.com/articles/10.1186/s12882-017-0688-1#Sec41)                  | 2017 | 100-120 g/L (aim 110)  | Tsats \<20. Ferr 200-500  |
 | [European BP](https://pubmed.ncbi.nlm.nih.gov/20591813/)                                                       | 2010 | 110-120 g/L             |                             |

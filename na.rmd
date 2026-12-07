@@ -244,7 +244,7 @@ NSAIDs may help by reducing reducing the diuretic effect of renal prostaglandins
 
 # Trials
 
-| Trial | Year | Population | Result (1 line) | So what? |
+| Trial | Year | Population | Results | So what? |
 |---|---|---|---|---|
 | [SALSA](https://pubmed.ncbi.nlm.nih.gov/33104189/) | 2021 | 178 symptomatic, Na ≤125, Korea | Rapid boluses vs slow infusion of 3%: same overcorrection, less re-lowering, faster to target | Bolus 3% for symptoms |
 | [Refardt (inpatient)](https://pubmed.ncbi.nlm.nih.gov/32019783/) | 2020 | 88 inpatients with SIADH, Na <130 | Empagliflozin + fluid restriction: Na up 10 vs 7 at day 4 | SGLT2i works as an add-on |

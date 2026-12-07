@@ -91,7 +91,7 @@ Not fully understood, and probably several things at once:
 
 ## Trials
 
-| Trial | Year | Population | Result (1 line) | So what? |
+| Trial | Year | Population | Results | So what? |
 |---|---|---|---|---|
 | [Ko et al, NB-UVB](https://pubmed.ncbi.nlm.nih.gov/21668425/) | 2011 | Refractory uraemic pruritus | Narrowband UVB didn't significantly reduce itch intensity vs control | Phototherapy evidence is weak |
 | [Solak et al](https://pubmed.ncbi.nlm.nih.gov/22909343/) | 2012 | 40 HD patients, crossover | Gabapentin and pregabalin both improved itch and neuropathic pain | Gabapentinoids work |

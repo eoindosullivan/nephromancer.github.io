@@ -37,7 +37,7 @@ KDIGO 2024 in a nutshell:
 
 **Grey zones / not well studied**
 
-* Kidney transplant: mostly observational data, looks safe and probably helpful. Many units now use them, especially for PTDM, HF or proteinuria. RCTs ongoing.
+* Kidney transplant: mostly observational data, looks safe and probably helpful. Many units now use them, especially for PTDM, HF or proteinuria. INFINITI (the first RCT, small and mechanistic) showed they're safe in transplant recipients and still cause the protective GFR dip, but with muted natriuresis and no clear BP drop. Outcome trials are ongoing.
 * Dialysis: RENAL LIFECYCLE (dapagliflozin in advanced CKD, dialysis and transplant) is underway. Watch this space.
 * ADPKD: excluded from the big trials. Theoretical concern about vasopressin (more water excretion -> more ADH -> cyst growth). Not routinely used.
 * Type 1 diabetes: DKA risk much higher. Only with endocrinology on board.
@@ -82,6 +82,7 @@ KDIGO 2024 in a nutshell:
 | [HF meta-analysis](https://pubmed.ncbi.nlm.nih.gov/36041474/) | 2022 | 5 trials (DAPA-HF, EMPEROR-Reduced/Preserved, DELIVER, SOLOIST) | Fewer CV deaths and HF hospitalisations across the EF range | Any HF = flozin |
 | [EMPA-KIDNEY long-term](https://pubmed.ncbi.nlm.nih.gov/39453837/) | 2025 | 4891 followed up for 2 years after the trial stopped | Benefit persisted after stopping the drug (overall HR 0.79) | Legacy effect, every year on it counts. Start early. |
 | [CONFIDENCE](https://pubmed.ncbi.nlm.nih.gov/40470996/) | 2025 | ~800 T2D + CKD, finerenone vs empagliflozin vs both | Combination cut ACR ~30% more than either alone, no safety surprises | Start both together rather than one at a time |
+| [INFINITI](https://pubmed.ncbi.nlm.nih.gov/41385300/) | 2025 | 52 stable kidney transplant recipients, dapagliflozin vs placebo, 12 weeks | Expected GFR dip (mGFR down ~3.5 at 12 weeks), no SBP reduction, no change in proximal Na handling. Safe: no UTIs/genital infections, 1 AKI, no CNI level changes | Safe in transplant, but the physiology is different. Await outcome trials |
 
 <div class = "green">
 **Local tips**

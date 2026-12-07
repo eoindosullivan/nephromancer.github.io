@@ -84,7 +84,7 @@ In practice, outside the critically ill (ICRAKI) the mode matters much less than
 
 ## Trials
 
-| Trial | Year | Population | Result (1 line) | So what? |
+| Trial | Year | Population | Results | So what? |
 |---|---|---|---|---|
 | [HEMODIAFE](https://pubmed.ncbi.nlm.nih.gov/16876666/) | 2006 | 360 ICU AKI with MODS | CVVHDF vs intermittent HD: same 60-day survival | Modality doesn't change mortality |
 | [ATN](https://pubmed.ncbi.nlm.nih.gov/18492867/) | 2008 | 1124 ICU AKI | Intensive vs less intensive RRT: same 60-day mortality (53.6% vs 51.5%) | More dose isn't better |

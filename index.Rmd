@@ -31,11 +31,13 @@ Please note that official KHS resources such as procedures, policies and forms a
 * New pages: [H+ & HCO3](acidbase.html), [Mg](mg.html), [CCF](CCF.html), [Anti-GBM](GBM.html), [Flozins](flozins.html), [PD](PD.html), [Home HD](HomeHD.html), [HD Access](HDaccess.html), [CVVH](CVVH.html), [PEX](PEX.html), [CKD checklist](CKDchecklist.html), [Conservative care](conservative.html) and [Pruritus](pruritus.html).
 * Rewritten with TLDRs, trial tables and local tips: [Na](na.html), [K](K.html), [ANCA](anca.html), [DKD](DKD.html) and [IgAN](IGAN.html) (now with the 2025-26 APRIL/BAFF and complement trials).
 * All trial links checked against PubMed and references tidied site-wide.
+* New [Cardiology](cardiology.html) (OPTIMAL-STROKE, OPTIMAL-DIABETES, STREAM) and [Autoimmune & Rheumatology](rheum.html) pages, plus ravulizumab (I CAN) on the [IgAN](IGAN.html) page.
+* Complement inhibitors for [C3G](MPGN_C3G.html), obinutuzumab for [MN](MN.html) (MAJESTY), KDIGO 2026 [anaemia](anaemia.html) and INFINITI on [Flozins](flozins.html).
 
 
 &nbsp;
 <hr />
-<p style="text-align: center;">By Eoin O'Sullivan</a></p>
+<p style="text-align: center;">By <a href="https://eoinosullivan.com.au">Eoin O'Sullivan</a></p>
 <p style="text-align: center;"><span style="color: #808080;"><em></em></span></p>
 
 &nbsp;
